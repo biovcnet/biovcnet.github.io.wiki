@@ -11,7 +11,9 @@ There are many ways to access NCBI. One of the most versatile is the set of [Ent
 - [Rentrez Package](https://cran.r-project.org/web/packages/rentrez/index.html)
 
 
-## IMG
+## [IMG](https://img.jgi.doe.gov/cgi-bin/m/main.cgi)
+
+IMG is especially rich in metadata (including some trait data) - though large batch downloads can be tricky depending on how you want to query the database.
 
 # Transcriptomes
 
