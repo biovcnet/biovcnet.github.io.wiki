@@ -31,10 +31,17 @@ Features:
 - Drag and drop from your local computer to the file navigation pane to upload.
 - You can arrange the windows (panes) however you want. 
 - Easily edit a notebook by using multiple views of it to easily drag and drop cells between parts of the notebook.
+- Custom viewers rendering interactive visualizations many types of data.
 - Extensions to add functionality. Example is the one you can use to save your notebook or continue working soon if your session dies, see [here](https://github.com/biovcnet/biovcnet.github.io/wiki/MyBinder#safety-net-for-the-ephemeral-nature-of-sessions).
 - Features line and cell magic commands that expand on IPython abilities.
 - supports markdown and code as cells.
 - Includes the classic notebook as an interface you can use, see [here](https://github.com/biovcnet/biovcnet.github.io/wiki/MyBinder#swtiching-interfaces).
+
+[JupyterLab Documentation](https://jupyterlab.readthedocs.io/en/stable/)
+
+[Video demo of JupyterLab](https://youtu.be/A5YyoCKxEOU)
+
+[JupyterLab hands-on demo](https://mybinder.org/v2/gh/jupyterlab/jupyterlab-demo/try.jupyter.org?urlpath=lab)
 
 Classic Jupyter notebook
 ========================
@@ -49,5 +56,7 @@ Features:
 - You can use the terminal as if the notebook interface wasn't available. Can use the Python or IPython consoles there.
 - Extensions to add functionality.
 
+
+An introduction to the notebook concept and the the classic notebook interface is [here](https://mybinder.org/v2/gh/ipython/ipython-in-depth/master?filepath=binder/Index.ipynb).
 
 
