@@ -9,9 +9,13 @@ At its core, the URL for a link to trigger launching a session via MyBinder.org 
 
 All the badges you'll see around are simply make it easier to find what you should click to launch the session. The URL is what does the magic.
 
-Start up may take some time. Be patient.
+Start up may take some time. Be patient. 
+
+Even if you had a launch take place rather quickly, and go to launch again a short time later, you may it takes a long time. This may occur if any additional content had been added to the added that triggered the need for a new build or your were sent somewhere in the public federation of servers where this repo had not yet been built.
 
 Once things start, the notebook structure is largely meant to be self-explanatory. You can run a cell using the run icon or `shift-enter`.
+
+Keep in mind because these are running on remote machines and are temporary and isolated, you cannot really mess anything up. Even if you issue a command to delete all the files on the drive. You can just close that window and start another session.
 
 Terminals are availabe and you can author text files. Changing the text files to end in various extensions can be used for scripting. For example, you can edit the name of a file to end in `.py` to make a Python file.
 
@@ -48,7 +52,7 @@ FTP is blocked.  You can use `curl`, `wget`, or `git clone` for transfers during
 
 
 Basics of Using MyBinder as a Content Maker/For Training
-========================================================
+=============================================================
 
 The main point of the MyBinder.org service is to allow you to share links that will launch sessions where specified software, data, and scripts are available to a user to run. This is to make things more reproducible and lower the barriers between those sharing the resources and those using the resources by eliminating the need for complex installations.
 
@@ -60,7 +64,7 @@ You can point the MyBinder service at any Github repo (and several other reposit
 
 The MyBinder service will direct traffic to the various computational resources within the public Binderhub federation. The individual members are highlighted at the top of [the MyBinder.org landing page](https://mybinder.org/).
 
-Because these individual resources within the federation are meant to br
+Because these individual resources within the federation are not directly sharing, you'll notice a new round of building takes place again on any different resource to which you are directed. You can use the `show` toggle on the bar where it says `Build logs` if you want to monitor this process.
 
 
 
