@@ -4,7 +4,7 @@ Jupyter: basics
 Jupyter ecosystem overview
 ==========================
 
-![jupyter ecosystem overview](https://miro.medium.com/max/4005/1*lz2yH1jyAlILFF9hZNtFPg.jpeg)]
+![jupyter ecosystem overview](https://miro.medium.com/max/4005/1*lz2yH1jyAlILFF9hZNtFPg.jpeg)
 
 *This image was created by [Scriberia](http://www.scriberia.co.uk/) for [The Turing Way](https://zenodo.org/record/3695300#.XnvLVNNKhp8) community and is used under a CC-BY licence. [Zenodo record](https://zenodo.org/record/3695300#.XnvLVNNKhp8).*
 
