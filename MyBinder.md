@@ -5,13 +5,13 @@ Basics of Using MyBinder as a User
 ==================================
 
 
-At its core, the URL for a link to trigger launching a session via MyBinder.org poits at the MyBinder.org site and the source repository / content / archive. Optionally, it may point out a specific app/view to launch as well, such as RStudio or Voila. Often these are associated with 'badges' that allow highlighting the link to click to launch.
+At its core, the URL for a link to trigger launching a session via MyBinder.org points at the MyBinder.org site and the source repository / content / archive. Optionally, it may point out a specific app/view to launch as well, such as RStudio or Voila. Often these are associated with 'badges' that allow highlighting the link to click to launch.
 
 All the badges you'll see around are simply make it easier to find what you should click to launch the session. The URL is what does the magic.
 
 Start up may take some time. Be patient. 
 
-Even if you had a launch take place rather quickly, and go to launch again a short time later, you may it takes a long time. This may occur if any additional content had been added to the added that triggered the need for a new build or your were sent somewhere in the public federation of servers where this repo had not yet been built.
+	Even if you had a launch take place rather quickly, and go to launch again a short time later, you may find now it takes a long time. This may occur if any additional content had been added to the added that triggered the need for a new build or your were sent somewhere in the public federation of servers where this repo had not yet been built.
 
 Once things start, the notebook structure is largely meant to be self-explanatory. You can run a cell using the run icon or `shift-enter`.
 
@@ -31,7 +31,9 @@ Safety net for the ephemeral nature of sessions
 Tips to keep your session active
 --------------------------------
 
-Run any code within 10 minutes.
+Sessions will time out after ten minutes of activity. Remember in most sessions, you have [a safety net availabke](https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268?u=fomightez) if you produce something useful and want to continue.
+
+Run any code within 10 minutes to keep active.
 
 Running a terminal seems to keep things acitve.
 
@@ -71,7 +73,7 @@ Because these individual resources within the federation are not directly sharin
 The URL is the key
 ------------------
 
-At its core, the URL for a link to trigger launching a session via MyBinder.org poits at the MyBinder.org site and the source repository / content / archive. Optionally, it may point out a specific app/view to launch as well, such as RStudio or Voila. Often these are associated with 'badges' that allow highlighting the link to click to launch.
+At its core, the URL for a link to trigger launching a session via MyBinder.org points at the MyBinder.org site and the source repository / content / archive. Optionally, it may point out a specific app/view to launch as well, such as RStudio or Voila. Often these are associated with 'badges' that allow highlighting the link to click to launch.
 
 Examples of links to share:
 
@@ -192,7 +194,9 @@ Safety net for the ephemeral nature of sessions
 Tips to keep your session active
 --------------------------------
 
-Run any code within 10 minutes.
+Sessions will time out after ten minutes of activity. Remember in most sessions, you have [a safety net availabke](https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268?u=fomightez) if you produce something useful and want to continue.
+
+Run any code within 10 minutes to keep active.
 
 Running a terminal seems to keep things acitve.
 
