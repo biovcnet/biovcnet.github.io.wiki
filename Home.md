@@ -2,3 +2,5 @@ Welcome to the wiki for the [Bioinformatics Virtual Coordination Network (BVCN)]
 
 ### In development
 We are in the very early stages of organizing and developing the BVCN. Along with the [main site](https://biovcnet.github.io/), this wiki will be growing and changing into its more final form over the coming weeks. 
+
+Please see [here](https://biovcnet.github.io/_pages/get-involved/) if you'd like to be involved by either helping or participating or both!
