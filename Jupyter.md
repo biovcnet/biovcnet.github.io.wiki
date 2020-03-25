@@ -4,7 +4,7 @@ Jupyter: basics
 Jupyter ecosystem overview
 ==========================
 
-https://miro.medium.com/max/4005/1*lz2yH1jyAlILFF9hZNtFPg.jpeg
+![jupyter ecosystem overview](https://miro.medium.com/max/4005/1*lz2yH1jyAlILFF9hZNtFPg.jpeg)]
 
 *This image was created by [Scriberia](http://www.scriberia.co.uk/) for [The Turing Way](https://zenodo.org/record/3695300#.XnvLVNNKhp8) community and is used under a CC-BY licence. [Zenodo record](https://zenodo.org/record/3695300#.XnvLVNNKhp8).*
 
@@ -22,7 +22,7 @@ Allows sharing resources, environments, and notebooks. The BinderHub that underl
 JupyterLab
 ==========
 
-An integrated development environment (IDE) that is the 'next step' in Jupyter evolution. You can run and edit Jupyter notebooks in it. (*Plug: As it is more functional and the direction the project is heading, I'd suggest we use this interface for training and teaching notebook use and more when possible.**)
+An integrated development environment (IDE) that is the 'next step' in Jupyter evolution. You can run and edit Jupyter notebooks in it. (*Plug: As it is more functional and the direction the project is heading, I'd suggest we use this interface for training and teaching notebook use and more when possible.)
 
 Features:
 
