@@ -1,0 +1,53 @@
+Jupyter: basics
+================
+
+Jupyter ecosystem overview
+==========================
+
+https://miro.medium.com/max/4005/1*lz2yH1jyAlILFF9hZNtFPg.jpeg
+
+*This image was created by [Scriberia](http://www.scriberia.co.uk/) for [The Turing Way](https://zenodo.org/record/3695300#.XnvLVNNKhp8) community and is used under a CC-BY licence. [Zenodo record](https://zenodo.org/record/3695300#.XnvLVNNKhp8).*
+
+[Overview: The superheroes and the magic wand by Georgiana Dolocan](https://blog.jupyter.org/the-superheros-and-the-magic-wand-596acaab722a)
+
+
+
+
+JupyterHub
+==========
+
+Allows sharing resources, environments, and notebooks. The BinderHub that underlies MyBinder.org is a JupyterHub at its core.
+
+
+JupyterLab
+==========
+
+An integrated development environment (IDE) that is the 'next step' in Jupyter evolution. You can run and edit Jupyter notebooks in it. (*Plug: As it is more functional and the direction the project is heading, I'd suggest we use this interface for training and teaching notebook use and more when possible.**)
+
+Features:
+
+- You can also simultaneously use the terminal attached to a specific notebook.
+- You can use the terminal as if the notebook interface wasn't available. Can use the Python or IPython consoles there.
+- Drag and drop from your local computer to the file navigation pane to upload.
+- You can arrange the windows (panes) however you want. 
+- Easily edit a notebook by using multiple views of it to easily drag and drop cells between parts of the notebook.
+- Extensions to add functionality. Example is the one you can use to save your notebook or continue working soon if your session dies, see [here](https://github.com/biovcnet/biovcnet.github.io/wiki/MyBinder#safety-net-for-the-ephemeral-nature-of-sessions).
+- Features line and cell magic commands that expand on IPython abilities.
+- supports markdown and code as cells.
+- Includes the classic notebook as an interface you can use, see [here](https://github.com/biovcnet/biovcnet.github.io/wiki/MyBinder#swtiching-interfaces).
+
+Classic Jupyter notebook
+========================
+
+This evolved from the IPython notebook project. Beyond ability to use Python in the notebook, it adds ability to use Julia, R, and many other open source languages as computational kernels associated with a notebook. Includes a terminal. 
+
+Features:
+
+- supports markdown and code as cells.
+- Features line and cell magic commands that expand on IPython abilities.
+- Uploads and downloads from the dashboard.
+- You can use the terminal as if the notebook interface wasn't available. Can use the Python or IPython consoles there.
+- Extensions to add functionality.
+
+
+
