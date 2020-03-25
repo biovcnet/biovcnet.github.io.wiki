@@ -211,7 +211,7 @@ The mechanism under 'How-to: Getting your notebook after your Binder has stopped
 There are lots of others. I like:
 
  - [table of contents extension, jupyterlab/toc ](https://github.com/jupyterlab/jupyterlab-toc)
- - [session archiving tool, jupyter-archive](https://github.com/hadim/jupyter-archive)
+ - [file directory archiving tool, jupyter-archive](https://github.com/hadim/jupyter-archive)
  
 For those looking for demonstrations of those, they are available in sessions launched from [here](https://github.com/fomightez/bendit-binder).
 
