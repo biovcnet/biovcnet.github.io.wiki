@@ -117,6 +117,15 @@ Some of the configuration otions are quite complex. `postBuild` and `start` conf
 
 You can though use `%pip install` and `%conda install` within a notebook to add things to the temporary environment post session launch.
 
+The Binder team has made repositories with several examples of configurations. A lot of these are meant to also illustrate basics of common use, such as using with RStudio, with JupyterLab, etc.:
+
+[Example Binder Repositories](https://mybinder.readthedocs.io/en/latest/sample_repos.html)
+
+Because I note that the ones based on R, currently don't have direct links to the repositories, I point people [here](https://github.com/binder-examples) for the links to the R-based repostories and some more examples.
+
+All these are set up to be used as 'template' repositories so you can use that to make a copy for your own use as a basis.
+
+
 Configuring your repository
 ---------------------------
 
