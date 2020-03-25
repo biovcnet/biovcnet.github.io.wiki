@@ -11,7 +11,7 @@ All the badges you'll see around are simply make it easier to find what you shou
 
 Start up may take some time. Be patient. 
 
-	Even if you had a launch take place rather quickly, and go to launch again a short time later, you may find now it takes a long time. This may occur if any additional content had been added to the added that triggered the need for a new build or your were sent somewhere in the public federation of servers where this repo had not yet been built.
+Even if you had a launch take place rather quickly, and go to launch again a short time later, you may find now it takes a long time. This may occur if any additional content had been added to the added that triggered the need for a new build or your were sent somewhere in the public federation of servers where this repo had not yet been built.
 
 Once things start, the notebook structure is largely meant to be self-explanatory. You can run a cell using the run icon or `shift-enter`.
 
@@ -112,7 +112,7 @@ Configuration files allow you to control the environment
 You can point the MyBinder service at any Github repo (and several other repository / content / archive hosts) and it will build an image based on that and serve it to you with the contents. The environment will just be a default Python environment though. You'll want to use configuration files:  
 [Configuration files](https://mybinder.readthedocs.io/en/latest/config_files.html)
 
-You can actually mix and match many kinds. For example, I often use `apt.txt` to install via `apt-get` alongside use of `requirments.txt` to handle items that can be installed via pip.
+You can actually mix and match many kinds. For example, I often use `apt.txt` to install via `apt-get` alongside use of `requirements.txt` to handle items that can be installed via pip.
 
 Some of the configuration otions are quite complex. `postBuild` and `start` configuration files are available for running tasks before the container is launched and after the session starts, respectively. The most complex option is the use of a `Dockerfile`. This will override any other configuration files, and so cannot be combined. It is also suggested you try to use the other more convenient files for configuration when possible.
 
@@ -125,7 +125,7 @@ The Binder team has made repositories with several examples of configurations. A
 
 Because I note that the ones based on R, currently don't have direct links to the repositories, I point people [here](https://github.com/binder-examples) for the links to the R-based repostories and some more examples.
 
-All these are set up to be used as 'template' repositories so you can use that to make a copy for your own use as a basis.
+All these are set up to be used as 'template' repositories so that you can use that to make a copy for your own use as a basis.
 
 
 Configuring your repository
@@ -147,7 +147,7 @@ No use of FTP for transfer due to concerns about the potential for abuse. You ca
 These are full linux machines
 -----------------------------
 
-The sessions launched via MyBinder.org are actually remote instances linux-based Docker containers. I would suggest using JupyterLab when possible as it makes availability of the terminal more obvious adn more conveniently used. (I am planning to make a wiki page for JupyterLab alone.) RStudio connects to the terminal on its own.
+The sessions launched via MyBinder.org are actually remote instances linux-based Docker containers. I would suggest using JupyterLab when possible as it makes availability of the terminal more obvious adn more conveniently used, see [here](https://github.com/biovcnet/biovcnet.github.io/wiki/Jupyter#jupyterlab) for more on the features of JupyterLab. RStudio connects to the terminal on its own.
 
 Swtiching interfaces
 --------------------
@@ -219,5 +219,5 @@ For those looking for demonstrations of those, they are available in sessions la
 Quality of life suggestions
 --------------------------- 
 
-For complex builds, it is suggested you trigger a build for your repo after you have current work and want to share it. Preferably, do this in the zone in which most users may use it. This will lessen the initial launch times that users encounter. 
+For complex builds, it is suggested you trigger a build for your repository by clicking on the appropriate MyBinder link. This is meant to be done after you have updated your work and want to share the results. Preferably, do this in the zone in which most users may use it. This will help lessen the initial launch times that users encounter. 
 
