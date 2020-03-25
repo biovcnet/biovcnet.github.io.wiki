@@ -1,0 +1,206 @@
+Using MyBinder: basics
+=====================
+
+Basics of Using MyBinder as a User
+==================================
+
+
+At its core, the URL for a link to trigger launching a session via MyBinder.org poits at the MyBinder.org site and the source repository / content / archive. Optionally, it may point out a specific app/view to launch as well, such as RStudio or Voila. Often these are associated with 'badges' that allow highlighting the link to click to launch.
+
+All the badges you'll see around are simply make it easier to find what you should click to launch the session. The URL is what does the magic.
+
+Start up may take some time. Be patient.
+
+Once things start, the notebook structure is largely meant to be self-explanatory. You can run a cell using the run icon or `shift-enter`.
+
+Terminals are availabe and you can author text files. Changing the text files to end in various extensions can be used for scripting. For example, you can edit the name of a file to end in `.py` to make a Python file.
+
+Uploads and downloads between your local machine and the remote site are available. Downloads of anything useful are encouraged.
+
+**MyBinder.org instances are temporary!** The service will generally have a safety net for you; however, it is best to save anything you are working on back to your local computer often. A suggested usage pattern is to compose your code locally in a text editor or interactive development environment (IDE) (Not Microsoft Word or Wordpad) and place that code into the remote session in the form of a script or notebook cell. Keep in mind with JupyterLab, you can drag and drop from your local machine to the session file navigation panel.
+
+Safety net for the ephemeral nature of sessions
+-----------------------------------------------
+
+[How-to: Getting your notebook after your Binder has stopped](https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268?u=fomightez)
+
+Tips to keep your session active
+--------------------------------
+
+Run any code within 10 minutes.
+
+Running a terminal seems to keep things acitve.
+
+6 hours is the upper limit a session can run because the node it runs on will be culled no matter what.
+
+
+Other limitations you may run into
+----------------------------------
+
+Launched sessions have limited resources, see [here](https://mybinder.readthedocs.io/en/latest/faq.html#how-much-memory-am-i-given-when-using-binder).
+
+Security. Don't put anything there you don't wish being seen.
+Security/privacy: Privacy and security is taken seriously by the Binder team; however, "it is a free, public service that is open to the world, and you should never share sensitive or personal information within a Binder repository." See the [FAQ](https://mybinder.readthedocs.io/en/latest/faq.html#how-does-mybinder-org-ensure-user-privacy) for more information on these topics.
+
+FTP is blocked.  You can use `curl`, `wget`, or `git clone` for transfers during a running session. 
+
+
+
+
+Basics of Using MyBinder as a Content Maker/For Training
+========================================================
+
+The main point of the MyBinder.org service is to allow you to share links that will launch sessions where specified software, data, and scripts are available to a user to run. This is to make things more reproducible and lower the barriers between those sharing the resources and those using the resources by eliminating the need for complex installations.
+
+[Binder/MyBinder Documentation](https://mybinder.readthedocs.io/en/latest/)
+
+You can point the MyBinder service at any Github repo (and several other repository / content / archive hosts) and it will build an image based on that and serve it to you with the contents. The environment will just be a default Python environment though. You'll want to use configuration files:  
+[Configuration files](https://mybinder.readthedocs.io/en/latest/config_files.html)
+
+
+The MyBinder service will direct traffic to the various computational resources within the public Binderhub federation. The individual members are highlighted at the top of [the MyBinder.org landing page](https://mybinder.org/).
+
+Because these individual resources within the federation are meant to br
+
+
+
+The URL is the key
+------------------
+
+At its core, the URL for a link to trigger launching a session via MyBinder.org poits at the MyBinder.org site and the source repository / content / archive. Optionally, it may point out a specific app/view to launch as well, such as RStudio or Voila. Often these are associated with 'badges' that allow highlighting the link to click to launch.
+
+Examples of links to share:
+
+- https://mybinder.org/v2/gh/jupyterlab/jupyterlab-demo/master?urlpath=lab
+- https://mybinder.org/v2/gh/fomightez/circos-binder/master?filepath=index.ipynb
+- http://mybinder.org/v2/gh/binder-examples/r/master?urlpath=rstudio
+
+
+If you see a link to something that looks like `https://hub.gke.mybinder.org/user/binder-examples-jupyterlab-f1bgcpuz/lab`, that is a link to an individual session, and is not something you'd share, as it is most likely expired. In other words, you cannot just copy the URL of your launched session, share it, and expect others to be able to use your content. (**This is a very common pitfall.** [Example](https://twitter.com/Fomightez/status/1235280511070883840).)
+
+Examples of what not to share:
+
+- https://hub.gke.mybinder.org/user/binder-examples-jupyterlab-f1bgcpuz/lab
+- https://hub.gke.mybinder.org/user/dgoldri25-rhodium-eey5jgxy/tree
+- https://hub.gesis.mybinder.org/user/fomightez-circos-binder-puqb6hzo/notebooks/index.ipynb
+
+Distinguishing features of what not to share:
+
+- a string of alphanumerics towards the end.
+- `hub` and a reference to a member of the public Binderhub federation at the start.
+
+
+[The MyBinder.org landing page](https://mybinder.org/) can help with generating basic links. However, you'll need to customize for JupyterLab. It is best to find an example, such as [here](https://github.com/binder-examples/jupyterlab), examine the URL that is in the badge, and base the syntax pattern on it. See [here](https://github.com/binder-examples/jupyterlab#create-a-binder-link-that-points-to-jupyterlab) for more on this.
+
+All the badges you'll see around are make it easier to find what you should click to launch the session. The URL is what does the magic.   
+The Binder team provide a 'branded' badge to use. The links made by [The MyBinder.org landing page](https://mybinder.org/) offer the badges linked to the trigger URL in markdown or restructured text code that you can use in places that allow those forms of text.  Or you can customize a badge.
+
+[Make custom badges](https://mybinder.readthedocs.io/en/latest/howto/badges.html)
+
+
+
+
+Configuration files allow you to control the environment
+--------------------------------------------------------
+
+You can point the MyBinder service at any Github repo (and several other repository / content / archive hosts) and it will build an image based on that and serve it to you with the contents. The environment will just be a default Python environment though. You'll want to use configuration files:  
+[Configuration files](https://mybinder.readthedocs.io/en/latest/config_files.html)
+
+You can actually mix and match many kinds. For example, I often use `apt.txt` to install via `apt-get` alongside use of `requirments.txt` to handle items that can be installed via pip.
+
+Some of the configuration otions are quite complex. `postBuild` and `start` configuration files are available for running tasks before the container is launched and after the session starts, respectively. The most complex option is the use of a `Dockerfile`. This will override any other configuration files, and so cannot be combined. It is also suggested you try to use the other more convenient files for configuration when possible.
+
+
+You can though use `%pip install` and `%conda install` within a notebook to add things to the temporary environment post session launch.
+
+Configuring your repository
+---------------------------
+
+For most needs, you can do all steps needed via the Github browser-based interface. There is no need for local use of git in those cases to edit your GitHub repository.
+
+**Importantly, if you need to make an 'advanced' environment that requires `postBuild` and `start` configuration files, you'll need to move to using git local and push changes to your repostory**. The `postBuild` and `start` configuration files will look like you can edit them in the browser-based interface; however, editing that way destroys the permissions so that they cannot be executed as necessary. However, the error reports are vague when this is encountered and so I am pointing it out here.
+
+Getting data into your Binder
+----------------------------------
+
+[How to get data into your Binder](https://github.com/binder-examples/getting-data)
+
+No use of FTP for transfer due to concerns about the potential for abuse. You can use `curl`, `wget`, or `git clone` for transfers during a running session. 
+
+
+
+These are full linux machines
+-----------------------------
+
+The sessions launched via MyBinder.org are actually remote instances linux-based Docker containers. I would suggest using JupyterLab when possible as it makes availability of the terminal more obvious adn more conveniently used. (I am planning to make a wiki page for JupyterLab alone.) RStudio connects to the terminal on its own.
+
+Swtiching interfaces
+--------------------
+
+You can actually switch around between any available front-ends after a session launches. For example, all launches include Jupyter notebook in both the JupyterLab and classic interface. You can switch between these by using the URL. For more on that, see [here](https://github.com/binder-examples/jupyterlab#start-jupyterlab-after-you-start-your-binder).
+
+For the basic, common switch of JupyterLab to the classic notebook interface, there is actually a menu option: `Help` > `Launch Classic Notebook`.
+
+Dashboards and more are possible
+--------------------------------
+
+Because these are full remote instances, in addition to the tpyical Jupyter interfaces and RStudio, more complex offerings are possible such as dashboards (examples: [Voila](https://voila-gallery.org/) and [appmode](https://github.com/oschuett/appmode)) and even full graphical linux desktops, see [here](https://discourse.jupyter.org/t/webbrowser-module/2701/5?u=fomightez) for a description of a demo that can be run [here](https://github.com/fomightez/jupyter-desktop-server).
+
+
+
+
+
+Limitations
+-----------
+
+- **MyBinder.org instances are temporary!** The service will generally have a safety net for users. See below. 6 hours is the upper limit a session can run because the node it runs on will be culled no matter what.
+
+- Launched sessions have limited resources, see [here](https://mybinder.readthedocs.io/en/latest/faq.html#how-much-memory-am-i-given-when-using-binder).
+
+
+- Environments are repository based. In other words, for all items meant to be run in a single session, the configuration files should specify all requirrments. You can also specify some installs via use `%pip install` and `%conda install` within a notebook. While possible, this is not suggested for reproducibility as this may lead to certain parts not working if they are run out of order.
+
+- No use of `sudo` in a launched session. You are meant to handle complex installs in the building stage. You can, though, use `%pip install` and `%conda install` within a notebook to add things to the temporary environment.
+
+- No use of FTP for transfer due to concerns about the potential for abuse. You can use `curl`, `wget`, or `git clone` for transfers while sessions are running. Other options for linking to data are discussed [here](https://github.com/binder-examples/getting-data).
+
+- The number of concurrent sessions per repo is limited to 100 per repo. One work-around is to have multiple versions of the same repository. In a pinch, there are ways to **temporarily** route the launches to specific zones in the federation. Please feel free to discuss this with me (Wayne Decatur) if you feel or find you need this.
+
+- Security/privacy: Privacy and security is taken seriously by the Binder team; however, "it is a free, public service that is open to the world, and you should never share sensitive or personal information within a Binder repository." See the [FAQ](https://mybinder.readthedocs.io/en/latest/faq.html#how-does-mybinder-org-ensure-user-privacy) for more information on these topics.
+
+- There is presently no real-time collaboration. It is in the works for Jupyter, in general. Offering richer features like this is part of what JupyterLab is about and why I am suggesting this be used as the Jupyter notebook interface when possible.
+
+
+Safety net for the ephemeral nature of sessions
+-----------------------------------------------
+
+[How-to: Getting your notebook after your Binder has stopped](https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268?u=fomightez)
+
+Tips to keep your session active
+--------------------------------
+
+Run any code within 10 minutes.
+
+Running a terminal seems to keep things acitve.
+
+6 hours is the upper limit a session can run because the node it runs on will be culled no matter what.
+
+
+Other helpful advanced extensions
+---------------------------------
+
+The mechanism under 'How-to: Getting your notebook after your Binder has stopped' relies on an extension that runs in JupyterLab.
+
+There are lots of others. I like:
+
+ - [table of contents extension, jupyterlab/toc ](https://github.com/jupyterlab/jupyterlab-toc)
+ - [session archiving tool, jupyter-archive](https://github.com/hadim/jupyter-archive)
+ 
+For those looking for demonstrations of those, they are available in sessions launched from [here](https://github.com/fomightez/bendit-binder).
+
+
+Quality of life suggestions
+--------------------------- 
+
+For complex builds, it is suggested you trigger a build for your repo after you have current work and want to share it. Preferably, do this in the zone in which most users may use it. This will lessen the initial launch times that users encounter. 
+
