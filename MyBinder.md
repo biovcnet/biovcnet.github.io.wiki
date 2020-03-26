@@ -51,6 +51,14 @@ Security/privacy: Privacy and security is taken seriously by the Binder team; ho
 FTP is blocked.  You can use `curl`, `wget`, or `git clone` for transfers during a running session. 
 
 
+Sharing links
+-------------
+
+Hopefully, you'll be provided links that work to launch Binder sessions. What happens though if you want to point someone else at the notebooks or app you are viewing? You don't want to simply copy the URL of the session since it is temporary and only meant for you. You only want to share links that begin like this: `https://mybinder.org/v2/ ... `. See [here](https://github.com/biovcnet/biovcnet.github.io/wiki/MyBinder#the-url-is-the-key) for more information.
+
+
+----------
+
 
 
 Basics of Using MyBinder as a Content Maker/For Training
@@ -85,11 +93,11 @@ Examples of links to share:
 
 If you see a link to something that looks like `https://hub.gke.mybinder.org/user/binder-examples-jupyterlab-f1bgcpuz/lab`, that is a link to an individual session, and is not something you'd share, as it is most likely expired. In other words, you cannot just copy the URL of your launched session, share it, and expect others to be able to use your content. (**This is a very common pitfall.** [Example](https://twitter.com/Fomightez/status/1235280511070883840).)
 
-Examples of what not to share:
+<font color= "red">Examples of what not to share:
 
 - https://hub.gke.mybinder.org/user/binder-examples-jupyterlab-f1bgcpuz/lab
 - https://hub.gke.mybinder.org/user/dgoldri25-rhodium-eey5jgxy/tree
-- https://hub.gesis.mybinder.org/user/fomightez-circos-binder-puqb6hzo/notebooks/index.ipynb
+- https://hub.gesis.mybinder.org/user/fomightez-circos-binder-puqb6hzo/notebooks/index.ipynb</font>
 
 Distinguishing features of what not to share:
 
