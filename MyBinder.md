@@ -31,7 +31,7 @@ Safety net for the ephemeral nature of sessions
 Tips to keep your session active
 --------------------------------
 
-Sessions will time out after ten minutes of activity. Remember in most sessions, you have [a safety net availabke](https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268?u=fomightez) if you produce something useful and want to continue.
+Sessions will time out after ten minutes of activity. Remember in most sessions, you have [a safety net available](https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268?u=fomightez) if you produce something useful and want to continue.
 
 Run any code within 10 minutes to keep active.
 
@@ -194,7 +194,7 @@ Safety net for the ephemeral nature of sessions
 Tips to keep your session active
 --------------------------------
 
-Sessions will time out after ten minutes of activity. Remember in most sessions, you have [a safety net availabke](https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268?u=fomightez) if you produce something useful and want to continue.
+Sessions will time out after ten minutes of activity. Remember in most sessions, you have [a safety net available](https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268?u=fomightez) if you produce something useful and want to continue.
 
 Run any code within 10 minutes to keep active.
 
