@@ -293,10 +293,11 @@ The mechanism under 'How-to: Getting your notebook after your Binder has stopped
 There are lots of others. Probably handy in the context of the BVCN:
 
 - [Jupyter-RISE notebook-based slideshow](https://github.com/binder-examples/jupyter-rise) - auto-launching version served via MyBinder so users can have active version later. Useful for displaying code and more in talks.
+- [Visual Debugger for Jupyter](https://github.com/jupyterlab/debugger)
 - [table of contents extension, jupyterlab/toc ](https://github.com/jupyterlab/jupyterlab-toc)
 - [file directory archiving tool, jupyter-archive](https://github.com/hadim/jupyter-archive)
  
-For those looking for demonstrations of those, they are available in sessions launched from [here](https://github.com/fomightez/bendit-binder).
+For those looking for demonstrations of those last two, they are available in sessions launched from [here](https://github.com/fomightez/bendit-binder).
 
 
 Quality of life suggestions
