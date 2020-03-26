@@ -60,8 +60,9 @@ The main point of the MyBinder.org service is to allow you to share links that w
 
 [Binder/MyBinder Documentation](https://mybinder.readthedocs.io/en/latest/)
 
-You can point the MyBinder service at any Github repo (and several other repository / content / archive hosts) and it will build an image based on that and serve it to you with the contents. The environment will just be a default Python environment though. You'll want to use configuration files:  
-[Configuration files](https://mybinder.readthedocs.io/en/latest/config_files.html)
+You can point the MyBinder service at any Github repo (and several other repository / content / archive hosts) and it will build an image based on that and serve it to you with the contents. The environment will just be a default Python environment though. You'll want to use configuration files, see [here](https://mybinder.readthedocs.io/en/latest/config_files.html).
+
+Any change to the source site will trigger building a new image when someone points the MyBinder service at the source again. For GitHub repositories, a change is any commit.
 
 
 The MyBinder service will direct traffic to the various computational resources within the public Binderhub federation. The individual members are highlighted at the top of [the MyBinder.org landing page](https://mybinder.org/).
@@ -135,6 +136,10 @@ For most needs, you can do all steps needed via the Github browser-based interfa
 
 **Importantly, if you need to make an 'advanced' environment that requires `postBuild` and `start` configuration files, you'll need to move to using git local and push changes to your repostory**. The `postBuild` and `start` configuration files will look like you can edit them in the browser-based interface; however, editing that way destroys the permissions so that they cannot be executed as necessary. However, the error reports are vague when this is encountered and so I am pointing it out here.
 
+The tool that is building the environment behind-the-scenes looks for configuration files either in the root directory or in specially-named `binder` or `.binder` sub-directories. There is no way to make it look anywhere else at this time.
+
+Any change to the source site will trigger building a new image when someone points the MyBinder service at the source again. For GitHub repositories, a change is any commit.
+
 Getting data into your Binder
 ----------------------------------
 
@@ -179,7 +184,7 @@ Limitations
 
 - No use of FTP for transfer due to concerns about the potential for abuse. You can use `curl`, `wget`, or `git clone` for transfers while sessions are running. Other options for linking to data are discussed [here](https://github.com/binder-examples/getting-data).
 
-- The number of concurrent sessions per repo is limited to 100 per repo. One work-around is to have multiple versions of the same repository. In a pinch, there are ways to **temporarily** route the launches to specific zones in the federation. Please feel free to discuss this with me (Wayne Decatur) if you feel or find you need this.
+- The number of concurrent sessions per repo is limited to 100 per repo. I have talked to the Binder team and they'd by happy to bump that limit up for certain repositories if we coordinate with them ahead of time. (I'd [Wayne] would be happy to help with this.) I'll mention this in case time isn't left for coordination: One work-around is to have multiple versions of the same repository. In a pinch, there are ways to **temporarily** route the launches to specific zones in the federation. Please feel free to discuss this with me (Wayne Decatur) if you feel or find you need this.
 
 - Security/privacy: Privacy and security is taken seriously by the Binder team; however, "it is a free, public service that is open to the world, and you should never share sensitive or personal information within a Binder repository." See the [FAQ](https://mybinder.readthedocs.io/en/latest/faq.html#how-does-mybinder-org-ensure-user-privacy) for more information on these topics.
 
@@ -208,10 +213,11 @@ Other helpful advanced extensions
 
 The mechanism under 'How-to: Getting your notebook after your Binder has stopped' relies on an extension that runs in JupyterLab.
 
-There are lots of others. I like:
+There are lots of others. Probably handy in the context of the BVCN:
 
- - [table of contents extension, jupyterlab/toc ](https://github.com/jupyterlab/jupyterlab-toc)
- - [file directory archiving tool, jupyter-archive](https://github.com/hadim/jupyter-archive)
+- [Jupyter-RISE notebook-based slideshow](https://github.com/binder-examples/jupyter-rise) - auto-launching version served via MyBinder so users can have active version later. Useful for displaying code and more in talks.
+- [table of contents extension, jupyterlab/toc ](https://github.com/jupyterlab/jupyterlab-toc)
+- [file directory archiving tool, jupyter-archive](https://github.com/hadim/jupyter-archive)
  
 For those looking for demonstrations of those, they are available in sessions launched from [here](https://github.com/fomightez/bendit-binder).
 
@@ -220,4 +226,10 @@ Quality of life suggestions
 --------------------------- 
 
 For complex builds, it is suggested you trigger a build for your repository by clicking on the appropriate MyBinder link. This is meant to be done after you have updated your work and want to share the results. Preferably, do this in the zone in which most users may use it. This will help lessen the initial launch times that users encounter. 
+
+There are ways to separate content from the repository that builds the environment. This allows more convenient altering of the related content separately without triggering a rebuild of the underlying image with each update, see [here](https://discourse.jupyter.org/t/tip-embed-custom-github-content-in-a-binder-link-with-nbgitpuller/922) for discussion. I'd (Wayne) be happy to discuss options further with individuals as there are some choices to be made and one of them would be classified as advanced.
+
+Point folks at [nbviewer](https://nbviewer.jupyter.org/) for rendering static notebooks. The GitHub rendering has improved although it is not as reliable and doesn't render some aspects such as active javascript while nbviewer does.
+
+
 
