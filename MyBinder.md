@@ -93,11 +93,13 @@ Examples of links to share:
 
 If you see a link to something that looks like `https://hub.gke.mybinder.org/user/binder-examples-jupyterlab-f1bgcpuz/lab`, that is a link to an individual session, and is not something you'd share, as it is most likely expired. In other words, you cannot just copy the URL of your launched session, share it, and expect others to be able to use your content. (**This is a very common pitfall.** [Example](https://twitter.com/Fomightez/status/1235280511070883840).)
 
-<font color= "red">Examples of what not to share:
+```diff
+- Examples of what not to share:
+```
 
 - https://hub.gke.mybinder.org/user/binder-examples-jupyterlab-f1bgcpuz/lab
 - https://hub.gke.mybinder.org/user/dgoldri25-rhodium-eey5jgxy/tree
-- https://hub.gesis.mybinder.org/user/fomightez-circos-binder-puqb6hzo/notebooks/index.ipynb</font>
+- https://hub.gesis.mybinder.org/user/fomightez-circos-binder-puqb6hzo/notebooks/index.ipynb
 
 Distinguishing features of what not to share:
 
@@ -162,7 +164,7 @@ These are full linux machines
 
 The sessions launched via MyBinder.org are actually remote instances linux-based Docker containers. I would suggest using JupyterLab when possible as it makes availability of the terminal more obvious adn more conveniently used, see [here](https://github.com/biovcnet/biovcnet.github.io/wiki/Jupyter#jupyterlab) for more on the features of JupyterLab. RStudio connects to the terminal on its own.
 
-Swtiching interfaces
+Switching interfaces
 --------------------
 
 You can actually switch around between any available front-ends after a session launches. For example, all launches include Jupyter notebook in both the JupyterLab and classic interface. You can switch between these by using the URL. For more on that, see [here](https://github.com/binder-examples/jupyterlab#start-jupyterlab-after-you-start-your-binder).
