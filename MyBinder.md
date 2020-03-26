@@ -1,6 +1,29 @@
 Using MyBinder: basics
 =====================
 
+Table of Contents
+=================
+
+   * [Basics of Using MyBinder as a User](#basics-of-using-mybinder-as-a-user)
+      * [Safety net for the ephemeral nature of sessions](#safety-net-for-the-ephemeral-nature-of-sessions)
+      * [Tips to keep your session active](#tips-to-keep-your-session-active)
+      * [Other limitations you may run into](#other-limitations-you-may-run-into)
+      * [Sharing links](#sharing-links)
+      * [Featured Tour Stops](#featured-tour-stops)
+   * [Basics of Using MyBinder as a Content Maker/For Training](#basics-of-using-mybinder-as-a-content-makerfor-training)
+      * [The URL is the key](#the-url-is-the-key)
+      * [Configuration files allow you to control the environment](#configuration-files-allow-you-to-control-the-environment)
+      * [Configuring your repository](#configuring-your-repository)
+      * [Getting data into your Binder](#getting-data-into-your-binder)
+      * [These are full linux machines](#these-are-full-linux-machines)
+      * [Switching interfaces](#switching-interfaces)
+      * [Dashboards and more are possible](#dashboards-and-more-are-possible)
+      * [Limitations](#limitations)
+      * [Safety net for the ephemeral nature of sessions](#safety-net-for-the-ephemeral-nature-of-sessions-1)
+      * [Tips to keep your session active](#tips-to-keep-your-session-active-1)
+      * [Other helpful advanced extensions](#other-helpful-advanced-extensions)
+      * [Quality of life suggestions](#quality-of-life-suggestions)
+
 Basics of Using MyBinder as a User
 ==================================
 
