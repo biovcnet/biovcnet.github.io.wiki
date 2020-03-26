@@ -32,7 +32,7 @@ Features:
 - You can arrange the windows (panes) however you want. 
 - Easily edit a notebook by using multiple views of it to easily drag and drop cells between parts of the notebook.
 - Custom viewers rendering interactive visualizations many types of data.
-- Extensions to add functionality. Example is the one you can use to save your notebook or continue working soon if your session dies, see [here](https://github.com/biovcnet/biovcnet.github.io/wiki/MyBinder#safety-net-for-the-ephemeral-nature-of-sessions).
+- Extensions to add functionality. Example is the one you can use to save your notebook or continue working soon if your session dies, see [here](https://github.com/biovcnet/biovcnet.github.io/wiki/MyBinder#safety-net-for-the-ephemeral-nature-of-sessions). See more examples [here](https://github.com/biovcnet/biovcnet.github.io/wiki/MyBinder#other-helpful-advanced-extensions). JupyterLab enables fancier extensions than the classic notebook.
 - Features line and cell magic commands that expand on IPython abilities.
 - supports markdown and code as cells.
 - Cell folding and parts of cell folding that is respected upon subsequent viewings.
