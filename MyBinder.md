@@ -9,7 +9,7 @@ Table of Contents
       * [Tips to keep your session active](#tips-to-keep-your-session-active)
       * [Other limitations you may run into](#other-limitations-you-may-run-into)
       * [Sharing links](#sharing-links)
-      * [Featured Tour Stops](#featured-tour-stops)
+   * [Featured Tour Stops](#featured-tour-stops)
    * [Basics of Using MyBinder as a Content Maker/For Training](#basics-of-using-mybinder-as-a-content-makerfor-training)
       * [The URL is the key](#the-url-is-the-key)
       * [Configuration files allow you to control the environment](#configuration-files-allow-you-to-control-the-environment)
@@ -87,7 +87,7 @@ Hopefully, you'll be provided links that work to launch Binder sessions. What ha
 
 
 Featured Tour Stops
--------------------
+===================
 
 - [the MyBinder.org landing page](https://mybinder.org/)
 
