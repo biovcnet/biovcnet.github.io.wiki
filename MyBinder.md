@@ -44,12 +44,14 @@ Terminals are availabe and you can author text files. Changing the text files to
 
 Uploads and downloads between your local machine and the remote site are available. Downloads of anything useful are encouraged.
 
-**MyBinder.org instances are temporary!** The service will generally have a safety net for you; however, it is best to save anything you are working on back to your local computer often. A suggested usage pattern is to compose your code locally in a text editor or interactive development environment (IDE) (Not Microsoft Word or Wordpad) and place that code into the remote session in the form of a script or notebook cell. Keep in mind with JupyterLab, you can drag and drop from your local machine to the session file navigation panel.
+**MyBinder.org instances are temporary!** The service will generally have a safety net for you when using Jupyter; however, it is best to save anything you are working on back to your local computer often. A suggested usage pattern is to compose your code locally in a text editor or interactive development environment (IDE) (Not Microsoft Word or Wordpad) and place that code into the remote session in the form of a script or notebook cell. Keep in mind with JupyterLab, you can drag and drop from your local machine to the session file navigation panel.
 
 Safety net for the ephemeral nature of sessions
 -----------------------------------------------
+This is for Jupyter based sessions:
 
 [How-to: Getting your notebook after your Binder has stopped](https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268?u=fomightez)
+
 
 Tips to keep your session active
 --------------------------------
@@ -58,7 +60,8 @@ Sessions will time out after ten minutes of activity. Remember in most sessions,
 
 Run any code within 10 minutes to keep active.
 
-Running a terminal seems to keep things acitve.
+Running a terminal seems to keep things acitve.  
+RStudio seems to keep things active.
 
 6 hours is the upper limit a session can run because the node it runs on will be culled no matter what.
 
@@ -205,13 +208,15 @@ Because I note that the ones based on R, currently don't have direct links to th
 
 All these are set up to be used as 'template' repositories so that you can use that to make a copy for your own use as a basis.
 
+For R users, there is the [Holepunch project](https://karthik.github.io/holepunch/) that has developed an R package makes it easier to make R-based repositories that launch via MyBinder.
+
 
 Configuring your repository
 ---------------------------
 
 For most needs, you can do all steps needed via the Github browser-based interface. There is no need for local use of git in those cases to edit your GitHub repository.
 
-**Importantly, if you need to make an 'advanced' environment that requires `postBuild` and `start` configuration files, you'll need to move to using git local and push changes to your repostory**. The `postBuild` and `start` configuration files will look like you can edit them in the browser-based interface; however, editing that way destroys the permissions so that they cannot be executed as necessary. However, the error reports are vague when this is encountered and so I am pointing it out here.
+**Importantly, if you need to make an 'advanced' environment that requires `postBuild` and `start` configuration files, you'll need to move to using git local and push changes to your repostory**. The `postBuild` and `start` configuration files will look like you can edit them in the browser-based interface; however, editing that way destroys the permissions so that they cannot be executed as necessary. However, the error reports are vague when this is encountered, and so I am pointing it out here.
 
 The tool that is building the environment behind-the-scenes looks for configuration files either in the root directory or in specially-named `binder` or `.binder` sub-directories. There is no way to make it look anywhere else at this time.
 
@@ -250,7 +255,7 @@ Because these are full remote instances, in addition to the tpyical Jupyter inte
 Limitations
 -----------
 
-- **MyBinder.org instances are temporary!** The service will generally have a safety net for users. See below. 6 hours is the upper limit a session can run because the node it runs on will be culled no matter what.
+- **MyBinder.org instances are temporary!** The service will generally have a safety net for users of Jupyter. See below. 6 hours is the upper limit a session can run because the node it runs on will be culled no matter what.
 
 - Launched sessions have limited resources, see [here](https://mybinder.readthedocs.io/en/latest/faq.html#how-much-memory-am-i-given-when-using-binder).
 
@@ -271,6 +276,8 @@ Limitations
 Safety net for the ephemeral nature of sessions
 -----------------------------------------------
 
+This is for Jupyter-based sessions:
+
 [How-to: Getting your notebook after your Binder has stopped](https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268?u=fomightez)
 
 Tips to keep your session active
@@ -280,7 +287,8 @@ Sessions will time out after ten minutes of activity. Remember in most sessions,
 
 Run any code within 10 minutes to keep active.
 
-Running a terminal seems to keep things acitve.
+Running a terminal seems to keep things acitve.  
+Running RStudio seems to keep things active.
 
 6 hours is the upper limit a session can run because the node it runs on will be culled no matter what.
 
