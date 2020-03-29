@@ -119,7 +119,7 @@ Featured Tour Stops
 
      [![Binder](http://mybinder.org/badge.svg)](http://mybinder.org/v2/gh/binder-examples/jupyter-rise/master?filepath=index.ipynb)
 
-     Jupyter-RISE+R: [![Binder](http://mybinder.org/badge_logo.svg)](http://mybinder.org/v2/gh/fomightez/Jupyter-RISE-R/master?filepath=index.ipynb)  <-- Jupyter-RISE with an R kernel
+     Jupyter-RISE+R: [![Binder](http://mybinder.org/badge_logo.svg)](http://mybinder.org/v2/gh/fomightez/Jupyter-RISE-R/master?filepath=index.ipynb)  <-- Jupyter-RISE with an R kernel | [Repo link](https://github.com/fomightez/Jupyter-RISE-R)
 
 - [My Example Advanced Binder](https://github.com/fomightez/bendit-binder)
 
