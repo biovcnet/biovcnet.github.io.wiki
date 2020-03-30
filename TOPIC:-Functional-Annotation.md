@@ -3,9 +3,14 @@
 * [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/2.-Using-the-Command-line)
 
 # Overview
+This topic will cover how to predict opening reading frames for all three domains of life, the methodologies by functions can be assigned to proteins, and the intricacies of the specific tools and databases that can used for annotation with varying levels of specificity.
 
 # Tools (update 30 March 2020)
-* [Prodigal](https://github.com/hyattpd/Prodigal) - bacterial and archaeal gene prediction
-    * [Citation](https://doi.org/10.1093/bioinformatics/bts429)
+* Lesson 1
+    * [Prodigal](https://github.com/hyattpd/Prodigal) - bacterial and archaeal gene prediction
+        * [Citation](https://doi.org/10.1093/bioinformatics/bts429)
+* Lesson 2
+    * [BLAST+](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
+        * [Citation](https://doi.org/10.1186/1471-2105-10-421)
 
 # Extended resources and publications
