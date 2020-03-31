@@ -9,7 +9,7 @@ This topic will cover:
 * the intricacies of the specific tools and databases that can used for varying levels of specificity.
 
 # Lessons
-Lessons can be found at the following [BVCN Repository]()
+Lessons can be found at the following [BVCN Repository](https://github.com/biovcnet/topic-functional-annotation)
 
 # Tools (update 30 March 2020)
 * Lesson 1
