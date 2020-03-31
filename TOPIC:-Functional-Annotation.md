@@ -3,7 +3,10 @@
 * [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/2.-Using-the-Command-line)
 
 # Overview
-This topic will cover how to predict opening reading frames for all three domains of life, the methodologies by functions can be assigned to proteins, and the intricacies of the specific tools and databases that can used for annotation with varying levels of specificity.
+This topic will cover: 
+* how to predict opening reading frames for all three domains of life
+* the methodologies used to assign functions to proteins
+* the intricacies of the specific tools and databases that can used for varying levels of specificity.
 
 # Tools (update 30 March 2020)
 * Lesson 1
