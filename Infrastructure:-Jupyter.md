@@ -24,7 +24,7 @@ JupyterLab
 
 An integrated development environment (IDE) that is the 'next step' in Jupyter evolution. You can run and edit Jupyter notebooks in it. (**As it is more functional and the direction the project is heading, it has been suggested we focus on use of this interface for BVCN use when possible.**)
 
-While this software can certainly be installed and used locally, much of what we will use for sharing resources in the BVCN will rely on use of remote JupyterHub-based sharing of notebooks. In particular, JupyterLab can be conveniently used in your browser for active coding via sessions served remotely by MyBinder.org. As there are some differences between working there and locally on your own machine, we have provided [a quick introduction to using MyBinder.org](https://github.com/biovcnet/biovcnet.github.io/wiki/Infrastructure:-MyBinder#basics-of-using-mybinder-as-a-user).
+While this software can certainly be installed and used locally, much of what we will use for sharing resources in the BVCN will rely on use of remote JupyterHub-based sharing of notebooks. In particular, JupyterLab can be conveniently used in your browser for active coding via sessions served remotely by MyBinder.org. As there are some differences between working there and locally on your own machine, we have provided [a quick introduction to using Jupyter notebooks via MyBinder.org](https://github.com/biovcnet/biovcnet.github.io/wiki/Infrastructure:-MyBinder#basics-of-using-mybinder-as-a-user).
 
 Features:
 
@@ -51,7 +51,7 @@ Classic Jupyter notebook
 
 This evolved from the IPython notebook project. Beyond ability to use Python in the notebook, it adds ability to use Julia, R, and many other open source languages as computational kernels associated with a notebook. Includes a terminal. 
 
-While this software can certainly be installed and used locally, much of what we will use for sharing resources in the BVCN will rely on use of remote JupyterHub-based sharing of notebooks. In particular, classic Jupyter notebooks can be conveniently used in your browser for active coding via sessions served remotely by MyBinder.org. As there are some differences between working there and locally on your own machine, we have provided [a quick introduction to using MyBinder.org](https://github.com/biovcnet/biovcnet.github.io/wiki/Infrastructure:-MyBinder#basics-of-using-mybinder-as-a-user).
+While this software can certainly be installed and used locally, much of what we will use for sharing resources in the BVCN will rely on use of remote JupyterHub-based sharing of notebooks. In particular, classic Jupyter notebooks can be conveniently used in your browser for active coding via sessions served remotely by MyBinder.org. As there are some differences between working there and locally on your own machine, we have provided [a quick introduction to using Jupyter notebooks via MyBinder.org](https://github.com/biovcnet/biovcnet.github.io/wiki/Infrastructure:-MyBinder#basics-of-using-mybinder-as-a-user).
 
 Features:
 
