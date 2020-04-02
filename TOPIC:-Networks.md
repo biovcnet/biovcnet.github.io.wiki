@@ -45,3 +45,4 @@ Midway through the introductory set of lessons we will poll students to gauge in
 * [List of Netsci Tools](https://www.combine.umd.edu/network-science-tool-resources/)
 * [Networks Across Scales Course Website (UMD grad course)](http://www.hcbravo.org/networks-across-scales/)
 * [Netsci Readings (somewhat more advanced)](https://wiki.santafe.edu/index.php/Background_Readings_CSSS19#Networks)
+* [Robust Regression with Compositional Covariates](https://arxiv.org/abs/1909.04990) (may be useful for building networks with non-compositional covariates such as environmental measurements)
