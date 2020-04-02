@@ -24,10 +24,10 @@ This topic will cover:
     - A tour of igraph
 
 Midway through the introductory set of lessons we will poll students to gauge interest in special topics classes. These may include:
-* clustering
-* visualizing big networks
+* **clustering**
+* **visualizing big networks**
 * label propagation (predicting features/quantities on nodes using network structure)
-* time series data
+* **time series data**
 * random network models (e.g., barabasi-albert, erdos-reyni)
 * link prediction (inferring missing edges, adding new nodes, etc.)
 * bipartite networks
