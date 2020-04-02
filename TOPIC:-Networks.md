@@ -1,7 +1,7 @@
 # Prerequisites
 
 * Basic R competence (ability to install a package, execute example code)
-* For Lesson 1&2, a basic familiarity with 16s amplicon data
+* For Lesson 1&2, a basic familiarity with 16s amplicon data (not necessary for lessons 3+)
 
 # Overview
 
@@ -34,5 +34,15 @@ Midway through the introductory set of lessons we will poll students to gauge in
 * bipartite networks
 
 # Tools
+* Lesson 1
+    * [SparCC](https://doi.org/10.1371/journal.pcbi.1002687) (implemented in [SpiecEasi]())
+* Lesson 2
+    * [SpiecEasi](https://github.com/zdk123/SpiecEasi)
+        - ["Sparse and Compositionally Robust Inference of Microbial Ecological Networks"](https://doi.org/10.1371/journal.pcbi.1004226)
 
 # Extended Resources and Publications
+
+* [Network Science by Barabasi (free)](http://networksciencebook.com/)
+* [List of Netsci Tools](https://www.combine.umd.edu/network-science-tool-resources/)
+* [Networks Across Scales Course Website (UMD grad course)](http://www.hcbravo.org/networks-across-scales/)
+* [Netsci Readings (somewhat more advanced)](https://wiki.santafe.edu/index.php/Background_Readings_CSSS19#Networks)
