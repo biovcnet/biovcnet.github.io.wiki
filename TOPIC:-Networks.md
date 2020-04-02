@@ -20,8 +20,7 @@ This topic will cover:
     - Gephi + Cytoscape
 4. Analyzing your network with a gui
     - Gephi + Cytoscape	
-5. Network visualization in R
-6. Basic Network Analysis in R
+5. Basic Network Analysis and Visualization in R
     - A tour of igraph
 
 Midway through the introductory set of lessons we will poll students to gauge interest in special topics classes. These may include:
