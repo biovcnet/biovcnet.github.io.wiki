@@ -13,16 +13,16 @@ This topic will cover:
 # Lessons
 
 1. Building a network from abundance data: Part 1
-- Correlation and corrections for compositional data (SparCC)
+    - Correlation and corrections for compositional data (SparCC)
 2. Building a network from abundance data: Part 2
-- The graphical lasso, spieceasi
+    - The graphical lasso, spieceasi
 3. Looking at your network with a gui
-- Gephi + Cytoscape
+    - Gephi + Cytoscape
 4. Analyzing your network with a gui
-- Gephi + Cytoscape	
+    - Gephi + Cytoscape	
 5. Network visualization in R
 6. Basic Network Analysis in R
-- A tour of igraph
+    - A tour of igraph
 
 Midway through the introductory set of lessons we will poll students to gauge interest in special topics classes. These may include:
 * Clustering
