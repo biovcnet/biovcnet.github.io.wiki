@@ -23,6 +23,7 @@ Table of Contents
       * [Tips to keep your session active](#tips-to-keep-your-session-active-1)
       * [Other helpful advanced extensions](#other-helpful-advanced-extensions)
       * [Quality of life suggestions](#quality-of-life-suggestions)
+      * [To use for teaching basics](#to-use-for-teaching-basics)
 
 Basics of Using MyBinder as a User
 ==================================
