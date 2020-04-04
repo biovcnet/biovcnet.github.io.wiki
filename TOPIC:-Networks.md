@@ -40,9 +40,9 @@ Midway through the introductory set of lessons we will poll students to gauge in
         - ["Sparse and Compositionally Robust Inference of Microbial Ecological Networks"](https://doi.org/10.1371/journal.pcbi.1004226)
 
 # Extended Resources and Publications
-
-* [Network Science by Barabasi (free)](http://networksciencebook.com/)
+* Course: [Understanding and Exploring Network Epidemiology in the Time of Coronavirus](http://www.combine.umd.edu/network-epidemiology/)
+* Textbook (free):[Network Science by Barabasi](http://networksciencebook.com/)
 * [List of Netsci Tools](https://www.combine.umd.edu/network-science-tool-resources/)
-* [Networks Across Scales Course Website (UMD grad course)](http://www.hcbravo.org/networks-across-scales/)
+* Course Website (UMD grad course): [Networks Across Scales](http://www.hcbravo.org/networks-across-scales/)
 * [Netsci Readings (somewhat more advanced)](https://wiki.santafe.edu/index.php/Background_Readings_CSSS19#Networks)
-* [Robust Regression with Compositional Covariates](https://arxiv.org/abs/1909.04990) (may be useful for building networks with non-compositional covariates such as environmental measurements)
+* Tool: [Robust Regression with Compositional Covariates](https://arxiv.org/abs/1909.04990) (may be useful for building networks with non-compositional covariates such as environmental measurements)
