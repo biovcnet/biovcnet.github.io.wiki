@@ -1,5 +1,3 @@
-# TOPIC: R
-
 A repository for the lessons and tutorials for the R TOPIC channel of the BVCN.
 Each week we will debut a new lesson with a video tutorial and a set time for a live demonstration. Additionally, we will work to hold R Office hours each week to review the material, go into more detail on what we've learned, and try to answer any questions you may have.
 
