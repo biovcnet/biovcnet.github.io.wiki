@@ -25,3 +25,9 @@ All lesson materials can be found at the [BVCN GitHub repo for R](https://github
 2. Basics in R
      * Installing an R library
      * Understanding the R workflow
+
+## Extended list of resources in R
+* R cheatsheets for [data visualization](https://www.google.com/url?q=https://rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf&sa=D&ust=1586210523941000&usg=AFQjCNFv7y_P5S9rW8LKJceigwgvmnqiAQ) and [data wrangling](https://rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
+* [Riffomonas](http://www.riffomonas.org/minimalR/) from Pat Schloss's group
+* [R for data science](https://r4ds.had.co.nz/introduction.html)
+* [Mike Lee's analysis in R](https://astrobiomike.github.io/amplicon/dada2_workflow_ex#analysis-in-r)
