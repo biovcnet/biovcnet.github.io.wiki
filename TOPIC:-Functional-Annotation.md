@@ -11,12 +11,20 @@ This topic will cover:
 # Lessons
 Lessons can be found at the following [BVCN Repository](https://github.com/biovcnet/topic-functional-annotation)
 
-# Tools (update 30 March 2020)
+# Tools (update 8 April 2020)
 * Lesson 1
     * [Prodigal](https://github.com/hyattpd/Prodigal) - bacterial and archaeal gene prediction
         * [Citation](https://doi.org/10.1093/bioinformatics/bts429)
+    * [GeneMarkS-2](http://exon.gatech.edu/GeneMark/index.html)
+        * [Citation](https://doi.org/10.1101/gr.230615.117)
+    * [Braker](https://github.com/Gaius-Augustus/BRAKER)
+        * [Citation]()
+    * [Maker](http://www.yandell-lab.org/software/maker.html)
+        * [Citation]()
 * Lesson 2
     * [BLAST+](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
         * [Citation](https://doi.org/10.1186/1471-2105-10-421)
 
 # Extended resources and publications
+    * [Introduction to Braker2](https://bioinformaticsworkbook.org/dataAnalysis/GenomeAnnotation/Intro_to_Braker2.html)
+    * [MAKER Tutorial for WGS Assembly and Annotation](http://weatherby.genetics.utah.edu/MAKER/wiki/index.php/MAKER_Tutorial_for_WGS_Assembly_and_Annotation_Winter_School_2018#Ab_Initio_Gene_Prediction)
