@@ -26,5 +26,6 @@ Lessons can be found at the following [BVCN Repository](https://github.com/biovc
         * [Citation](https://doi.org/10.1186/1471-2105-10-421)
 
 # Extended resources and publications
+
     * [Introduction to Braker2](https://bioinformaticsworkbook.org/dataAnalysis/GenomeAnnotation/Intro_to_Braker2.html)
     * [MAKER Tutorial for WGS Assembly and Annotation](http://weatherby.genetics.utah.edu/MAKER/wiki/index.php/MAKER_Tutorial_for_WGS_Assembly_and_Annotation_Winter_School_2018#Ab_Initio_Gene_Prediction)
