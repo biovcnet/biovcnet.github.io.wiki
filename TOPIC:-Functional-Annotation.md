@@ -15,11 +15,11 @@ Lessons can be found at the following [BVCN Repository](https://github.com/biovc
 * Lesson 1
     * [Prodigal](https://github.com/hyattpd/Prodigal) - bacterial and archaeal gene prediction
         * [Citation](https://doi.org/10.1093/bioinformatics/bts429)
-    * [GeneMarkS-2](http://exon.gatech.edu/GeneMark/index.html)
+    * [GeneMarkS-2](http://exon.gatech.edu/GeneMark/index.html) - bacterial and archaeal gene prediction
         * [Citation](https://doi.org/10.1101/gr.230615.117)
-    * [Braker](https://github.com/Gaius-Augustus/BRAKER)
+    * [Braker](https://github.com/Gaius-Augustus/BRAKER) - Eukaryote gene prediction
         * [Citation]()
-    * [Maker](http://www.yandell-lab.org/software/maker.html)
+    * [Maker](http://www.yandell-lab.org/software/maker.html) - Eukaryote gene prediction
         * [Citation]()
 * Lesson 2
     * [BLAST+](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
