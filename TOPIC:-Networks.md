@@ -35,7 +35,8 @@ Midway through the introductory set of lessons we will poll students to gauge in
 # Tools
 * Lesson 1
     * [SparCC](https://doi.org/10.1371/journal.pcbi.1002687) (implemented in [SpiecEasi]())
- 
+    * [The compositionality problem](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004075) inherent in [microbiome data](https://www.frontiersin.org/articles/10.3389/fmicb.2017.02224/full?report=reader)
+
 * Lesson 2
     * [SpiecEasi](https://github.com/zdk123/SpiecEasi)
         - ["Sparse and Compositionally Robust Inference of Microbial Ecological Networks"](https://doi.org/10.1371/journal.pcbi.1004226)
