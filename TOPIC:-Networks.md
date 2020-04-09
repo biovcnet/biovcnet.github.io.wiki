@@ -13,7 +13,7 @@ This topic will cover:
 # Lessons
 
 1. Building a network from abundance data: Part 1
-    - Correlation and corrections for compositional data (SparCC)
+    - Correlation and corrections for compositional data (Spearman rho, CLR, and SparCC)
 2. Building a network from abundance data: Part 2
     - The graphical lasso, spieceasi
 3. Looking at your network with a gui
@@ -35,6 +35,7 @@ Midway through the introductory set of lessons we will poll students to gauge in
 # Tools
 * Lesson 1
     * [SparCC](https://doi.org/10.1371/journal.pcbi.1002687) (implemented in [SpiecEasi]())
+ 
 * Lesson 2
     * [SpiecEasi](https://github.com/zdk123/SpiecEasi)
         - ["Sparse and Compositionally Robust Inference of Microbial Ecological Networks"](https://doi.org/10.1371/journal.pcbi.1004226)
