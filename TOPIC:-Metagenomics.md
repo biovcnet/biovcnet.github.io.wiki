@@ -8,8 +8,7 @@ This topic will cover:
 * the methodologies used to perform metagenomic studies on the taxonomy, function, evolution, and ecology of microorganisms
 * the intricacies of the specific tools and databases that can used for varying levels of specificity.
 
-# Lessons
-Lessons can be found at the following [BVCN Repository](https://github.com/biovcnet/topic-metagenomics)
+# [Lesson Plans (subject to change)](https://github.com/biovcnet/topic-metagenomics)
 
 # Tools (update 9 April 2020)
 * Lesson 1
