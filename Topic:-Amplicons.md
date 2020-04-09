@@ -15,7 +15,7 @@ This BVCN topic will cover:
 
 
 # Lesson outlines & resources
-All lesson materials can be found at the [BVCN GitHub repo for R](https://github.com/biovcnet/topic-amplicons). 
+All lesson materials can be found at the [BVCN GitHub repo for amplicons](https://github.com/biovcnet/topic-amplicons). 
 
 ### **List of lessons**
 1. Introductory Material
