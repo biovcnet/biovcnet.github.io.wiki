@@ -31,3 +31,4 @@ All lesson materials can be found at the [BVCN GitHub repo for R](https://github
 * [Riffomonas](http://www.riffomonas.org/minimalR/) from Pat Schloss's group
 * [R for data science](https://r4ds.had.co.nz/introduction.html)
 * [Mike Lee's analysis in R](https://astrobiomike.github.io/amplicon/dada2_workflow_ex#analysis-in-r)
+* [List of keyboard shortcuts, Windows and Mac](https://support.rstudio.com/hc/en-us/articles/200711853-Keyboard-Shortcuts)
