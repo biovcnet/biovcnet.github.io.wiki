@@ -34,4 +34,6 @@ All lesson materials can be found at the [BVCN GitHub repo for amplicons](https:
 * Tutorials
      * [Riffomonas](http://www.riffomonas.org/minimalR/) from Pat Schloss's group
      * [Mike Lee's workflow using DADA2 and phyloseq in R](https://astrobiomike.github.io/amplicon/dada2_workflow_ex)
-     * 
+     * [Vegan tutorial](https://peat-clark.github.io/BIO381/veganTutorial.html)
+* GUI options
+     * [DNA Subway: Purple Line](https://dnasubway.cyverse.org/)
