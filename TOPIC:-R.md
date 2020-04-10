@@ -32,3 +32,15 @@ All lesson materials can be found at the [BVCN GitHub repo for R](https://github
 * [R for data science](https://r4ds.had.co.nz/introduction.html)
 * [Mike Lee's analysis in R](https://astrobiomike.github.io/amplicon/dada2_workflow_ex#analysis-in-r)
 * [List of keyboard shortcuts, Windows and Mac](https://support.rstudio.com/hc/en-us/articles/200711853-Keyboard-Shortcuts)
+
+
+## List of shortcut commands reviewed
+* Execute command in R: (Mac) COMMAND+ENTER and (PC) CONTROL+ENTER
+* Comment (```#```) or uncomment whole line
+
+## List of questions addressed during **R Office hours**
+
+* When you do cbind does it make it a dataframe and if not what is the difference between dataframes and cbinding?   
+**Answer**: cbind() makes a matrix, while data.frame() makes a dataframe, otherwise they behave very similarly. To add, if you cbind() numeric and character type columns, it will make everything a character (because matrices require all contents are the same data type.
+     * _Compare data frames and matrices_: Data frames and matrices are similar, but have some key differences. Matrices are basically a grid of things, those could be numbers or character strings. Data frames are technically lists, so each column can be a column of different data "types". Meaning, one column of a dataframe could be words (Factors) and other numbers.
+* For index locations in lists or matrices, the first item is index 1, is this correct? (vs. python with 0 indexing) **Answer**: yes!
