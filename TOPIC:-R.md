@@ -37,6 +37,7 @@ All lesson materials can be found at the [BVCN GitHub repo for R](https://github
 ## List of shortcut commands reviewed
 * Execute command in R: (Mac) COMMAND+ENTER and (PC) CONTROL+ENTER
 * Comment (```#```) or uncomment whole line
+* Insert ```->``` operator: (Mac) OPTION+- and (PC) ALT+-
 
 ## List of questions addressed during **R Office hours**
 
