@@ -12,7 +12,9 @@ This topic will cover:
 
 # Lessons
 
-1. Building a network from abundance data: Part 1
+See the course [github repository](https://github.com/biovcnet/NetworkScienceIntroduction) for all code and tutorials used in the video lessons.
+
+1. [Building a network from abundance data: Part 1](https://www.youtube.com/watch?v=flOeJn0_JSE)
     - Correlation and corrections for compositional data (Spearman rho, CLR, and SparCC)
 2. Building a network from abundance data: Part 2
     - The graphical lasso, spieceasi
