@@ -12,9 +12,15 @@ This topic will cover:
 
 # Tools (update 9 April 2020)
 * Lesson 1
-    * [bbtools](https://jgi.doe.gov/data-and-tools/bbtools/) - BBTools is a suite of fast, multithreaded bioinformatics tools designed for analysis of DNA and RNA sequence data
-        * [Citation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0185056)
     * [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - FastQC is a quality control tool for high throughput sequence data.
         * [Citation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
+    * [MultiQC](https://multiqc.info/) - MultiQC is a quality control summary tool for high throughput sequence data.
+        * [Citation](http://dx.doi.org/10.1093/bioinformatics/btw354)
+
+
+* Lesson 2
+    * [bbtools](https://jgi.doe.gov/data-and-tools/bbtools/) - BBTools is a suite of fast, multithreaded bioinformatics tools designed for analysis of DNA and RNA sequence data
+        * [Citation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0185056)
+
 
 # Extended resources and publications
