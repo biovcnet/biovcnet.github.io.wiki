@@ -30,6 +30,7 @@ All lesson materials can be found at the [BVCN GitHub repo for amplicons](https:
 Watch the entire session [here](https://www.youtube.com/watch?v=egkCswqQMWM&feature=youtu.be)
 
 Or just view the discussion on particular questions:
+
      * [How important is it to use ASVs over OTUs?](https://youtu.be/egkCswqQMWM?t=51)
        * [Callahan et al. 2017](https://www.nature.com/articles/ismej2017119)- values of AVS over OTUs
        * Summary of that paper’s main points at Happy Belly Bioinformatics [here](https://astrobiomike.github.io/misc/amplicon_and_metagen#a-note-on-otus-vs-asvs)
