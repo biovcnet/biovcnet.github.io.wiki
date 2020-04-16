@@ -26,7 +26,9 @@ All lesson materials can be found at the [BVCN GitHub repo for amplicons](https:
 2. Coffee Hour: an informal discussion among instructors about topics such as
      * What are your preferred workflows for analyzing amplicons?
      * What are your opinions on certain caveats associated with amplicon analyses?
+
 Watch the entire session [here](https://www.youtube.com/watch?v=egkCswqQMWM&feature=youtu.be)
+
 Or just view the discussion on particular questions:
      * [How important is it to use ASVs over OTUs?](https://youtu.be/egkCswqQMWM?t=51)
        * [Callahan et al. 2017](https://www.nature.com/articles/ismej2017119)- values of AVS over OTUs
