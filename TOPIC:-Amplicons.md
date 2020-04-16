@@ -18,7 +18,9 @@ This BVCN topic will cover:
 All lesson materials can be found at the [BVCN GitHub repo for amplicons](https://github.com/biovcnet/topic-amplicons). 
 
 ### **List of lessons**
+
 **1. Introductory Material**  
+
      * What are amplicons?
      * What are the different pipelines for processing amplicon data?
      * What are the available methods for producing count tables?
