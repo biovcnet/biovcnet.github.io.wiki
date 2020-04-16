@@ -16,7 +16,7 @@ See the course [github repository](https://github.com/biovcnet/NetworkScienceInt
 
 1. [Building a network from abundance data: Part 1](https://www.youtube.com/watch?v=flOeJn0_JSE)
     - Correlation and corrections for compositional data (Spearman rho, CLR, and SparCC)
-2. Building a network from abundance data: Part 2
+2. [Building a network from abundance data: Part 2](https://youtu.be/40I9pLlu0LA)
     - The graphical lasso, spieceasi
 3. Looking at your network with a gui
     - Gephi + Cytoscape
