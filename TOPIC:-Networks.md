@@ -14,15 +14,13 @@ This topic will cover:
 
 See the course [github repository](https://github.com/biovcnet/NetworkScienceIntroduction) for all code and tutorials used in the video lessons.
 
-1. [Building a network from abundance data: Part 1](https://www.youtube.com/watch?v=flOeJn0_JSE)
+1. [Building a network from abundance data: Part 1](https://www.youtube.com/watch?v=flOeJn0_JSE) ([RMarkdown](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/NetworkScience_SparCC.Rmd), [HTML](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/NetworkScience_SparCC.nb.html))
     - Correlation and corrections for compositional data (Spearman rho, CLR, and SparCC)
-2. [Building a network from abundance data: Part 2](https://youtu.be/40I9pLlu0LA)
+2. [Building a network from abundance data: Part 2](https://youtu.be/40I9pLlu0LA) ([RMarkdown](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/NetworkScience_glasso.Rmd), [HTML](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/NetworkScience_glasso.html))
     - The graphical lasso, spieceasi
-3. Looking at your network with a gui
-    - Gephi + Cytoscape
-4. Analyzing your network with a gui
-    - Gephi + Cytoscape	
-5. Basic Network Analysis and Visualization in R (may take place over two parts)
+3. [Visualizing and Analyzing at your network with a GUI](https://youtu.be/f67jKjOZJaQ) ([Text Walkthough](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/Cytoscape_tute.txt))
+    - Cytoscape
+5. Basic Network Visualization in R  ([RMarkdown](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/NetworkScience_igraphviz.Rmd), [HTML](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/NetworkScience_igraphviz.html))
     - A tour of igraph
 
 Midway through the introductory set of lessons we will poll students to gauge interest in special topics classes. These may include:
