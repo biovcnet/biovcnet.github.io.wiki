@@ -41,9 +41,16 @@ Midway through the introductory set of lessons we will poll students to gauge in
     * [SpiecEasi](https://github.com/zdk123/SpiecEasi)
         - ["Sparse and Compositionally Robust Inference of Microbial Ecological Networks"](https://doi.org/10.1371/journal.pcbi.1004226)
 
+* Lesson 3
+    * [Cytoscape](https://cytoscape.org/)
+
+* Lesson 4
+    * [igraph](https://igraph.org/r/)
+
 # Extended Resources and Publications
 * Course: [Understanding and Exploring Network Epidemiology in the Time of Coronavirus](http://www.combine.umd.edu/network-epidemiology/)
 * Textbook (free):[Network Science by Barabasi](http://networksciencebook.com/)
+* Textbook (not free but very popular): [Networks by Newman](https://global.oup.com/academic/product/networks-9780198805090?cc=us&lang=en&)
 * [List of Netsci Tools](https://www.combine.umd.edu/network-science-tool-resources/)
 * Course Website (UMD grad course): [Networks Across Scales](http://www.hcbravo.org/networks-across-scales/)
 * [Netsci Readings (somewhat more advanced)](https://wiki.santafe.edu/index.php/Background_Readings_CSSS19#Networks)
