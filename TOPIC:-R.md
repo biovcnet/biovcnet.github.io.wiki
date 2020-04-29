@@ -22,9 +22,13 @@ All lesson materials can be found at the [BVCN GitHub repo for R](https://github
      * Understand RStudio working environment
      * Basic syntax in R
      * Assigning a variable
-2. Basics in R
-     * Installing an R library
-     * Understanding the R workflow
+2. Dealing with data frames
+     * Basic data table manipulation
+     * Import test data into R from .csv format
+     * Applying basic functions to a data table
+3. Introduction to Tidyverse
+     * Overview of data frames, matrices, and tibbles
+     * Showing how to work with data tables in base R vs. Tidyverse
 
 ## Extended list of resources in R
 * R cheatsheets for [data visualization](https://www.google.com/url?q=https://rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf&sa=D&ust=1586210523941000&usg=AFQjCNFv7y_P5S9rW8LKJceigwgvmnqiAQ) and [data wrangling](https://rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
