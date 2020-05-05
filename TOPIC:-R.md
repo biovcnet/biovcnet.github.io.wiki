@@ -17,8 +17,6 @@
 
 All lesson materials can be found at the [BVCN GitHub repo for R](https://github.com/biovcnet/topic-R). Code can be directly run in RStudio Cloud with access to the BVCN RStudio Cloud workspace (_ask for access_).  
 
-# Lessons
-
 ---
 
 # Lesson 1 -- Introduction to R & access to RStudio Cloud
