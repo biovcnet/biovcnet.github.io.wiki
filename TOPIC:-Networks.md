@@ -17,9 +17,9 @@ See the course [github repository](https://github.com/biovcnet/NetworkScienceInt
 
 ---
 
-# Lesson 1 -- Building a network from abundance data
+## Lesson 1 -- Building a network from abundance data
 
-## Lesson 1.1: Correlation Networks and Compositional Data
+### Lesson 1.1: Correlation Networks and Compositional Data
 Date posted: 09 April 2020  
 Author(s): Dr. Jacob A. Cram  
 Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
@@ -36,7 +36,7 @@ Primary tools/programs used:
 - [SparCC](https://doi.org/10.1371/journal.pcbi.1002687) (implemented in [SpiecEasi]())
 - [The compositionality problem](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004075) inherent in [microbiome data](https://www.frontiersin.org/articles/10.3389/fmicb.2017.02224/full?report=reader)
 
-## Lesson 1.2: The Graphical Lasso
+### Lesson 1.2: The Graphical Lasso
 Date posted: 16 April 2020  
 Author(s): Dr. Jake L. Weissman  
 Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
@@ -53,9 +53,9 @@ Primary tools/programs used:
 
 ---
 
-# Lesson 2 -- Visualizing Your Network
+## Lesson 2 -- Visualizing Your Network
 
-## Lesson 2.1: Visualization With Cytoscape
+### Lesson 2.1: Visualization With Cytoscape
 Date posted: 23 April 2020  
 Author(s): Dr. Joy Buongiorno  
 Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
@@ -71,7 +71,7 @@ Primary tools/programs used:
 
 - [Cytoscape](https://cytoscape.org/)
 
-## Lesson 2.2: Visualization in R With igraph
+### Lesson 2.2: Visualization in R With igraph
 Date posted: 30 April 2020  
 Author(s): Dr. Jake L. Weissman  
 Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
