@@ -1,5 +1,5 @@
 * [**Home**](home)
-* **Topics**
+* [**Topics**](Topics)
   * [**Unix**](TOPIC%3A-Unix)
   * [**R**](TOPIC%3A-R)
   * [**Amplicons**](TOPIC%3A-Amplicons)
