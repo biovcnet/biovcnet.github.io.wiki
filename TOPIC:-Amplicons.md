@@ -21,9 +21,9 @@ This BVCN topic will cover:
 # Lesson 1 -- Introduction to Amplicons
 
 ## Lesson 1.1: Getting Started
-Date posted: 06 April 2020  
-Author(s): 
-Instructor(s):  
+Date posted: 11 April 2020  
+Author(s): Dr. Liz Suter and Dr. Sarah Hu  
+Instructor(s):  Dr. Liz Suter and Dr. Sarah Hu  
 
 * What are amplicons?
 * What are the different pipelines for processing amplicon data?
@@ -33,8 +33,8 @@ Instructor(s):
 
 ## Lesson 1.2: Coffee Hour
 Date posted: 06 April 2020  
-Author(s): 
-Instructor(s):  
+Author(s): Dr. Liz Suter, Dr. Ben Tully, Dr. Mike Lee, Dr. Ella Sieradzki, Dr. Chris Trivedi  
+Instructor(s):  Dr. Liz Suter, Dr. Ben Tully, Dr. Mike Lee, Dr. Ella Sieradzki, Dr. Chris Trivedi  
 
 An informal discussion among instructors about topics such as:  
 
