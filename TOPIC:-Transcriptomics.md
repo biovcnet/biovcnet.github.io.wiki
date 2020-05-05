@@ -18,9 +18,9 @@ Lessons can be found at the following [BVCN Repository](https://github.com/biovc
 
 ---
 
-# Lesson 1 -- Introduction to Transcriptomics
+## Lesson 1 -- Introduction to Transcriptomics
 
-## Lesson 1.1
+### Introductory Material
 Date posted: 22 April 2020  
 Author(s): Arkadiy Garber  
 Instructor(s): Arkadiy Garber  
@@ -35,9 +35,9 @@ Instructor(s): Arkadiy Garber
 
 [Content](https://github.com/biovcnet/topic-transcriptomics/blob/master/Lesson-1-slides.pdf) | [Video presentation](https://www.youtube.com/watch?v=P6mB9CEVVR8&feature=youtu.be)
 
-# Lesson 2 -- rRNA depletion (wet lab and in silico)
+## Lesson 2 -- rRNA depletion (wet lab and in silico)
 
-## Lesson 2.1: Lecture
+### Introductory Material
 Date posted: 27 April 2020  
 Author(s): Arkadiy Garber  
 Instructor(s): Arkadiy Garber  
@@ -53,7 +53,7 @@ Instructor(s): Arkadiy Garber
 
 [Content](https://github.com/biovcnet/topic-transcriptomics/blob/master/Lesson-2-slides.pdf) | [Video presentation](https://www.youtube.com/watch?v=ZsXssq8b6o4&feature=youtu.be)
 
-## Lesson 2.2: Hands-On Tutorial
+### Interactive material
 Date posted: 27 April 2020  
 Author(s): Arkadiy Garber  
 Instructor(s): Arkadiy Garber  
