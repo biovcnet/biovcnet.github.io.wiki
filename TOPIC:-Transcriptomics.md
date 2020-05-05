@@ -58,7 +58,7 @@ Date posted: 27 April 2020
 Author(s): Arkadiy Garber  
 Instructor(s): Arkadiy Garber  
 
-[Video presentation](https://www.youtube.com/watch?v=GreyzZ5J0xo&feature=youtu.be) | [![Binder](https://mybinder.org/badge_logo.svg)](https://github.com/Arkadiy-Garber/bcvn-binder-sortmerna)
+[Video presentation](https://www.youtube.com/watch?v=GreyzZ5J0xo&feature=youtu.be) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Arkadiy-Garber/bcvn-binder-sortmerna/master?urlpath=lab)
 
 
 # Extended resources and publications
