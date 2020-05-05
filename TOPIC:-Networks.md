@@ -29,7 +29,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * Centered log-ratio transform
  * SparCC
 
-[Content](https://biovcnet.github.io/_pages/NetworkScience_glasso)| [Video presentation](https://youtu.be/40I9pLlu0LA)
+[Content](https://biovcnet.github.io/_pages/NetworkScience_Sparcc.nb) | [Video presentation](https://www.youtube.com/watch?v=flOeJn0_JSE&t=85s)
 Primary tools/programs used:
     - [SparCC](https://doi.org/10.1371/journal.pcbi.1002687) (implemented in [SpiecEasi]())
     - [The compositionality problem](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004075) inherent in [microbiome data](https://www.frontiersin.org/articles/10.3389/fmicb.2017.02224/full?report=reader)
@@ -44,6 +44,8 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * SpiecEasi
 
 [Content](https://biovcnet.github.io/_pages/NetworkScience_glasso)| [Video presentation](https://youtu.be/40I9pLlu0LA)
+Primary tools/programs used:
+- ["Sparse and Compositionally Robust Inference of Microbial Ecological Networks"](https://doi.org/10.1371/journal.pcbi.1004226)
 
 ---
 
@@ -60,6 +62,8 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * SparCC
 
 [Content](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/Cytoscape_tute.txt)| [Video presentation](https://youtu.be/f67jKjOZJaQ)
+Primary tools/programs used:
+- [Cytoscape](https://cytoscape.org/)
 
 ## Lesson 2.2: Visualization in R With igraph
 Date posted: 11 April 2020  
@@ -72,32 +76,8 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * SparCC
 
 [Content](https://biovcnet.github.io/_pages/NetworkScience_igraphviz)| [Video presentation](https://youtu.be/o81EAeW5yuU)
-
-
-
-Midway through the introductory set of lessons we will poll students to gauge interest in special topics classes. These may include:
-* **clustering**
-* **visualizing big networks**
-* label propagation (predicting features/quantities on nodes using network structure)
-* **time series data**
-* random network models (e.g., barabasi-albert, erdos-reyni)
-* link prediction (inferring missing edges, adding new nodes, etc.)
-* bipartite networks
-
-# Tools
-* Lesson 1
-    * [SparCC](https://doi.org/10.1371/journal.pcbi.1002687) (implemented in [SpiecEasi]())
-    * [The compositionality problem](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004075) inherent in [microbiome data](https://www.frontiersin.org/articles/10.3389/fmicb.2017.02224/full?report=reader)
-
-* Lesson 2
-    * [SpiecEasi](https://github.com/zdk123/SpiecEasi)
-        - ["Sparse and Compositionally Robust Inference of Microbial Ecological Networks"](https://doi.org/10.1371/journal.pcbi.1004226)
-
-* Lesson 3
-    * [Cytoscape](https://cytoscape.org/)
-
-* Lesson 4
-    * [igraph](https://igraph.org/r/)
+Primary tools/programs used:
+- [igraph](https://igraph.org/r/)
 
 # Extended Resources and Publications
 * Course: [Understanding and Exploring Network Epidemiology in the Time of Coronavirus](http://www.combine.umd.edu/network-epidemiology/)
