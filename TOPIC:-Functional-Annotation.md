@@ -1,8 +1,8 @@
 # TOPIC-Functional Annotation
 
 ## Suggested prerequisites for this topic
-* [A working Unix environment](https://github.com/biovcnet/biovcnet.github.io/wiki/1.-Setting-up-a-local-Linux-(or-Unix)-environment)
-* [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/2.-Using-the-Command-line)
+* [A working Unix environment](https://github.com/biovcnet/biovcnet.github.io/wiki/1.-Setting-up-a-local-Linux-(or-Unix)-environment) (though practice environments are available for lessons below)
+* [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-Unix#Lesson-1----An-introduction-to-the-Unix-like-command-line)
 
 # Overview
 * **[Lesson 1](#Lesson-1----How-to-predict-open-reading-frames-on-DNA)**: How to predict open reading frames on DNA?
