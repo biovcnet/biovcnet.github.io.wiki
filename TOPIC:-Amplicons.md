@@ -66,7 +66,7 @@ Discussion of particular questions can be found at the following times in the le
 	* [OSF](https://osf.io/)
 * [How do you treat your count tables to account for the way that high throughput sequencing ‘collects’ data (ie. as relative abundances rather than absolute counts)?](https://youtu.be/egkCswqQMWM?t=2908)
 
-Watch the entire session [here](https://www.youtube.com/watch?v=egkCswqQMWM&feature=youtu.be)
+Watch the entire [Video Presentation](https://www.youtube.com/watch?v=egkCswqQMWM&feature=youtu.be)
 
 
 # Extended Resources and Publications
