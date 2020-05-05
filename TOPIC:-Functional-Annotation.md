@@ -1,31 +1,116 @@
-# Prerequisites for topic
+# TOPIC-Functional Annotation
+
+## Suggested prerequisites for this topic
 * [A working Unix environment](https://github.com/biovcnet/biovcnet.github.io/wiki/1.-Setting-up-a-local-Linux-(or-Unix)-environment)
 * [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/2.-Using-the-Command-line)
 
 # Overview
-This topic will cover: 
-* how to predict opening reading frames for all three domains of life
-* the methodologies used to assign functions to proteins
-* the intricacies of the specific tools and databases that can used for varying levels of specificity.
+* **[Lesson 1](##Lesson-1----How-to-predict-open-reading-frames-on-DNA?)**: How to predict open reading frames on DNA?
+* **[Lesson 2](##Lesson-2----Inferring-function-from-homologous-matches)**: Inferring function from homologous matches
+* **[Lesson 3](##Lesson-3----Function-from-position-sensitive-models)**: Function from position-sensitive models
+
 
 # Lessons
-Lessons can be found at the following [BVCN Repository](https://github.com/biovcnet/topic-functional-annotation)
+## Lesson 1 -- How to predict open reading frames on DNA?
+### Introductory material
+Date posted: 9 April 2020  
+Author(s): Dr. Benjamin Tully  
+Instructor(s): Dr. Benjamin Tully  
+* Tools for predicting open reading frames for Bacteria and Archaea
+* Tools for predicting open reading frames for Eukaryotes
+* Converting open reading frames to predicted proteins
 
-# Tools (update 8 April 2020)
-* Lesson 1
-    * [Prodigal](https://github.com/hyattpd/Prodigal) - bacterial and archaeal gene prediction
-        * [Citation](https://doi.org/10.1093/bioinformatics/bts429)
-    * [GeneMarkS-2](http://exon.gatech.edu/GeneMark/index.html) - bacterial and archaeal gene prediction
-        * [Citation](https://doi.org/10.1101/gr.230615.117)
-    * [Braker](https://github.com/Gaius-Augustus/BRAKER) - Eukaryote gene prediction
-        * [Citation]()
-    * [Maker](http://www.yandell-lab.org/software/maker.html) - Eukaryote gene prediction
-        * [Citation]()
-* Lesson 2
-    * [BLAST+](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
-        * [Citation](https://doi.org/10.1186/1471-2105-10-421)
+[Content](https://github.com/biovcnet/topic-functional-annotation/blob/master/Lesson-1/Lesson-1.pdf) | [Video presentation](https://youtu.be/uGjjN-q7N2E)
+### Interactive material
+Date posted: 9 April 2020  
+Author(s): Dr. Benjamin Tully  
+Instructor(s): Dr. Benjamin Tully  
+* Use Prodigal to predict microbial proteins
 
-# Extended resources and publications
+[Content](https://github.com/biovcnet/topic-functional-annotation/blob/master/Lesson-1/README.md) | [Video presentation](https://youtu.be/on2fZveY8sU) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-functional-annotation/master?urlpath=lab)
+
+Primary tools/programs used:
+ * [Prodigal](https://github.com/hyattpd/Prodigal)
+ * [GeneMarkS-2](http://exon.gatech.edu/GeneMark/index.html)
+ * [Braker](https://github.com/Gaius-Augustus/BRAKER)
+ * [Maker](http://www.yandell-lab.org/software/maker.html)
+
+---
+
+## Lesson 2 -- Inferring function from homologous matches
+### Introductory material
+Date posted: 18 April 2020  
+Author(s): Dr. Benjamin Tully  
+Instructor(s): Dr. Benjamin Tully  
+* Difference between homolog and ortholog?
+* Tools for homology based functional annotation
+
+[Content](https://github.com/biovcnet/topic-functional-annotation/blob/master/Lesson-2/Lesson-2.pdf) | [Video presentation](https://youtu.be/sOFoytKXrHA)
+
+### Interactive material
+Date posted: 9 April 2020  
+Author(s): Dr. Benjamin Tully  
+Instructor(s): Dr. Benjamin Tully  
+* Use BLAST+ and DIAMOND
+* Interpret similarity based results  
+
+[Content](https://github.com/biovcnet/topic-functional-annotation/blob/master/Lesson-2/README.md) | [Video presentation](https://youtu.be/u81xc86ifM8) | [![Binder](https://mybinder.org/badge_logo.svg)](http://mybinder.org/v2/gh/biovcnet/functional-annotation-lesson-2-binder/master?urlpath=lab)  
+
+Primary tools/programs used:
+ * [BLAST+](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
+ * [DIAMOND](https://github.com/bbuchfink/diamond)
+
+---
+
+## Lesson 3 -- Function from position-sensitive models
+### Introductory material
+Date posted: 1 May 2020  
+Author(s): Dr. Benjamin Tully, Dr. Adelaide Rhodes  
+Instructor(s): Dr. Benjamin Tully  
+* How do position-sensitive models work?
+* How to use a position-sensitive model to interpret function
+
+[Content](https://github.com/biovcnet/topic-functional-annotation/blob/master/Lesson-3/Lesson-3.pdf) | [Video presentation](https://youtu.be/sIqPpmadiRg)
+
+### Interactive material
+Date posted: 1 May 2020  
+Author(s): Dr. Benjamin Tully, Dr. Adelaide Rhodes  
+Instructor(s): Dr. Benjamin Tully  
+* Use HMMER
+* Interpret HMM search results  
+
+[Content](https://github.com/biovcnet/topic-functional-annotation/blob/master/Lesson-3/README.md) | [Video presentation](https://youtu.be/sbDjLR0LvjU) | [![Binder](https://mybinder.org/badge_logo.svg)](http://mybinder.org/v2/gh/biovcnet/functional-annotation-lesson-3-binder/master?urlpath=lab)  
+
+Primary tools/programs used:
+ * [HMMER](http://hmmer.org/)
+
+---
+
+## Lesson 4 -- 
+### Introductory material
+Date posted:   
+Author(s):   
+Instructor(s):   
+* 
+* 
+
+[Content]() | [Video presentation]()
+
+### Interactive material
+Date posted:   
+Author(s):   
+Instructor(s):   
+* 
+*   
+
+[Content]() | [Video presentation]() | [![Binder](https://mybinder.org/badge_logo.svg)]()  
+
+Primary tools/programs used:
+ * 
+
+---
+
+ # Extended Resources and Publications
 
 * [Introduction to Braker2](https://bioinformaticsworkbook.org/dataAnalysis/GenomeAnnotation/Intro_to_Braker2.html)
 * [MAKER Tutorial for WGS Assembly and Annotation](http://weatherby.genetics.utah.edu/MAKER/wiki/index.php/MAKER_Tutorial_for_WGS_Assembly_and_Annotation_Winter_School_2018#Ab_Initio_Gene_Prediction)
