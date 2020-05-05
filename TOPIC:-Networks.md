@@ -1,4 +1,5 @@
-# Prerequisites
+# Networks
+## Suggested prerequisites for this topic
 
 * Basic R competence (ability to install a package, execute example code)
 * For Lesson 1&2, a basic familiarity with 16s amplicon data (not necessary for lessons 3+)
@@ -14,14 +15,65 @@ This topic will cover:
 
 See the course [github repository](https://github.com/biovcnet/NetworkScienceIntroduction) for all code and tutorials used in the video lessons.
 
-1. Building a network from abundance data: Part 1 ([Video](https://www.youtube.com/watch?v=flOeJn0_JSE), [Tutorial](https://biovcnet.github.io/_pages/NetworkScience_SparCC.nb))
-    - Correlation and corrections for compositional data (Spearman rho, CLR, and SparCC)
-2. Building a network from abundance data: Part 2 ([Video](https://youtu.be/40I9pLlu0LA), [Tutorial](https://biovcnet.github.io/_pages/NetworkScience_glasso))
-    - The graphical lasso, spieceasi
-3. Visualizing and Analyzing at your network with a GUI ([Video](https://youtu.be/f67jKjOZJaQ), [Tutorial](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/Cytoscape_tute.txt))
-    - Cytoscape
-5. Basic Network Visualization in R  ([Video](https://youtu.be/o81EAeW5yuU), [Tutorial](https://biovcnet.github.io/_pages/NetworkScience_igraphviz))
-    - A tour of igraph
+---
+
+# Lesson 1 -- Building a network from abundance data
+
+## Lesson 1.1: Correlation Networks and Compositional Data
+Date posted: 11 April 2020  
+Author(s): Dr. Jacob A. Cram  
+Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
+
+ * Building a correlation network from amplicon data
+ * Dealing with compositional data
+ * Centered log-ratio transform
+ * SparCC
+
+[Content](https://biovcnet.github.io/_pages/NetworkScience_glasso)| [Video presentation](https://youtu.be/40I9pLlu0LA)
+Primary tools/programs used:
+    - [SparCC](https://doi.org/10.1371/journal.pcbi.1002687) (implemented in [SpiecEasi]())
+    - [The compositionality problem](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004075) inherent in [microbiome data](https://www.frontiersin.org/articles/10.3389/fmicb.2017.02224/full?report=reader)
+
+## Lesson 1.2: The Graphical Lasso
+Date posted: 11 April 2020  
+Author(s): Dr. Jake L. Weissman  
+Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
+
+ * Issues with correlation networks
+ * The graphical lasso
+ * SpiecEasi
+
+[Content](https://biovcnet.github.io/_pages/NetworkScience_glasso)| [Video presentation](https://youtu.be/40I9pLlu0LA)
+
+---
+
+# Lesson 2 -- Visualizing Your Network
+
+## Lesson 2.1: Visualization With Cytoscape
+Date posted: 11 April 2020  
+Author(s): Dr. Joy Buongiorno  
+Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
+
+ * Building a correlation network from amplicon data
+ * Dealing with compositional data
+ * Centered log-ratio transform
+ * SparCC
+
+[Content](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/Cytoscape_tute.txt)| [Video presentation](https://youtu.be/f67jKjOZJaQ)
+
+## Lesson 2.2: Visualization in R With igraph
+Date posted: 11 April 2020  
+Author(s): Dr. Jake L. Weissman  
+Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
+
+ * Building a correlation network from amplicon data
+ * Dealing with compositional data
+ * Centered log-ratio transform
+ * SparCC
+
+[Content](https://biovcnet.github.io/_pages/NetworkScience_igraphviz)| [Video presentation](https://youtu.be/o81EAeW5yuU)
+
+
 
 Midway through the introductory set of lessons we will poll students to gauge interest in special topics classes. These may include:
 * **clustering**
