@@ -44,6 +44,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * SpiecEasi
 
 [Content](https://biovcnet.github.io/_pages/NetworkScience_glasso)| [Video presentation](https://youtu.be/40I9pLlu0LA)
+
 Primary tools/programs used:
 - ["Sparse and Compositionally Robust Inference of Microbial Ecological Networks"](https://doi.org/10.1371/journal.pcbi.1004226)
 
@@ -62,6 +63,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * SparCC
 
 [Content](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/Cytoscape_tute.txt)| [Video presentation](https://youtu.be/f67jKjOZJaQ)
+
 Primary tools/programs used:
 - [Cytoscape](https://cytoscape.org/)
 
@@ -76,6 +78,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * SparCC
 
 [Content](https://biovcnet.github.io/_pages/NetworkScience_igraphviz)| [Video presentation](https://youtu.be/o81EAeW5yuU)
+
 Primary tools/programs used:
 - [igraph](https://igraph.org/r/)
 
