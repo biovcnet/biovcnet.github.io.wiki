@@ -30,6 +30,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * SparCC
 
 [Content](https://biovcnet.github.io/_pages/NetworkScience_Sparcc.nb) | [Video presentation](https://www.youtube.com/watch?v=flOeJn0_JSE&t=85s)
+
 Primary tools/programs used:
     - [SparCC](https://doi.org/10.1371/journal.pcbi.1002687) (implemented in [SpiecEasi]())
     - [The compositionality problem](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004075) inherent in [microbiome data](https://www.frontiersin.org/articles/10.3389/fmicb.2017.02224/full?report=reader)
