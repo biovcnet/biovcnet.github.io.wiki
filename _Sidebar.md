@@ -8,7 +8,7 @@
   * [**Transcriptomics**](TOPIC%3A-Transcriptomics)
   * [**Networks**](TOPIC%3A-Networks)
   * [**Python**](TOPIC%3A-Python)
-* **Infrastructure Used**
+* [**Infrastructure Used**](infrastructure-used)
   * [**Jupyter**](Infrastructure%3A-Jupyter)
   * [**MyBinder**](Infrastructure%3A-MyBinder)
 * [**Get Involved!**](https://biovcnet.github.io/_pages/get-involved/)
