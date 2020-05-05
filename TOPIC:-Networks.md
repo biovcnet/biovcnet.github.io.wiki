@@ -32,6 +32,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
 [Content](https://biovcnet.github.io/_pages/NetworkScience_Sparcc.nb) | [Video presentation](https://www.youtube.com/watch?v=flOeJn0_JSE&t=85s)
 
 Primary tools/programs used:
+
     - [SparCC](https://doi.org/10.1371/journal.pcbi.1002687) (implemented in [SpiecEasi]())
     - [The compositionality problem](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004075) inherent in [microbiome data](https://www.frontiersin.org/articles/10.3389/fmicb.2017.02224/full?report=reader)
 
@@ -47,6 +48,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
 [Content](https://biovcnet.github.io/_pages/NetworkScience_glasso)| [Video presentation](https://youtu.be/40I9pLlu0LA)
 
 Primary tools/programs used:
+
 - ["Sparse and Compositionally Robust Inference of Microbial Ecological Networks"](https://doi.org/10.1371/journal.pcbi.1004226)
 
 ---
@@ -66,6 +68,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
 [Content](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/Cytoscape_tute.txt)| [Video presentation](https://youtu.be/f67jKjOZJaQ)
 
 Primary tools/programs used:
+
 - [Cytoscape](https://cytoscape.org/)
 
 ## Lesson 2.2: Visualization in R With igraph
