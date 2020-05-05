@@ -21,7 +21,7 @@ All lesson materials can be found at the [BVCN GitHub repo for R](https://github
 
 # Lesson 1 -- Introduction to R & access to RStudio Cloud
 
-## Lesson 1.1: Getting Started
+### Introductory material
 Date posted: 06 April 2020  
 Author(s): Dr. Sarah Hu, Dr. Liz Suter, Dr. Alexis Marshall  
 Instructor(s): Dr. Sarah Hu, Dr. Liz Suter, Dr. Alexis Marshall  
@@ -32,7 +32,7 @@ Instructor(s): Dr. Sarah Hu, Dr. Liz Suter, Dr. Alexis Marshall
 
 [Content](https://github.com/biovcnet/topic-R/blob/master/Lesson-1/Lesson01.R) | [Video presentation](https://www.youtube.com/watch?v=kicRl5UNE64&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=1)
 
-## Lesson 1.2: Hands-on Tutorial
+### Interactive material
 Date posted: 08 April 2020  
 Author(s): Dr. Sarah Hu, Dr. Liz Suter, Dr. Alexis Marshall  
 Instructor(s): Dr. Sarah Hu, Dr. Liz Suter, Dr. Alexis Marshall  
@@ -43,7 +43,7 @@ Instructor(s): Dr. Sarah Hu, Dr. Liz Suter, Dr. Alexis Marshall
 
 # Lesson 2 -- Dealing with data frames
 
-## Lesson 2.1: Getting Started
+### Introductory material
 Date posted: 11 April 2020  
 Author(s): Dr. Ella Sieradzki  
 Instructor(s): Dr. Ella Sieradzki  
@@ -54,7 +54,7 @@ Instructor(s): Dr. Ella Sieradzki
 
 [Content](https://github.com/biovcnet/topic-R/blob/master/Lesson-2/R-lesson02.R) | [Video presentation](https://www.youtube.com/watch?v=qWjo_o9QJBI&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=3) 
 
-## Lesson 2.2: Hands-on Tutorial
+### Interactive material
 Date posted: 20 April 2020  
 Author(s): Dr. Ella Sieradzki  
 Instructor(s): Dr. Ella Sieradzki  
@@ -65,7 +65,7 @@ Instructor(s): Dr. Ella Sieradzki
 
 # Lesson 3 -- Introduction to Tidyverse
 
-## Lesson 3.1: Getting Started
+### Introductory material
 Date posted: 22 April 2020  
 Author(s): Dr. Sarah Hu  
 Instructor(s): Dr. Sarah Hu  
@@ -75,7 +75,7 @@ Instructor(s): Dr. Sarah Hu
 
 [Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-3) | [Video presentation](https://www.youtube.com/watch?v=Oj0yRXrvm2Q&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=6) 
 
-## Lesson 3.2: Hands-on Tutorial
+### Interactive material
 Date posted: 22 April 2020  
 Author(s): Dr. Sarah Hu  
 Instructor(s): Dr. Sarah Hu   
