@@ -45,7 +45,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * The graphical lasso
  * SpiecEasi
 
-[Content](https://biovcnet.github.io/_pages/NetworkScience_glasso)| [Video presentation](https://youtu.be/40I9pLlu0LA)
+[Content](https://biovcnet.github.io/_pages/NetworkScience_glasso) | [Video presentation](https://youtu.be/40I9pLlu0LA)
 
 Primary tools/programs used:
 
@@ -65,7 +65,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * Centered log-ratio transform
  * SparCC
 
-[Content](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/Cytoscape_tute.txt)| [Video presentation](https://youtu.be/f67jKjOZJaQ)
+[Content](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/Cytoscape_tute.txt) | [Video presentation](https://youtu.be/f67jKjOZJaQ)
 
 Primary tools/programs used:
 
@@ -81,7 +81,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * Centered log-ratio transform
  * SparCC
 
-[Content](https://biovcnet.github.io/_pages/NetworkScience_igraphviz)| [Video presentation](https://youtu.be/o81EAeW5yuU)
+[Content](https://biovcnet.github.io/_pages/NetworkScience_igraphviz) | [Video presentation](https://youtu.be/o81EAeW5yuU)
 
 Primary tools/programs used:
 - [igraph](https://igraph.org/r/)
