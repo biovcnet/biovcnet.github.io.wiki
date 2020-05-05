@@ -23,8 +23,8 @@ All lesson materials can be found at the [BVCN GitHub repo for R](https://github
 
 ## Lesson 1.1: Getting Started
 Date posted: 06 April 2020  
-Author(s): 
-Instructor(s):  
+Author(s): Dr. Sarah Hu, Dr. Liz Suter, Dr. Alexis Marshall
+Instructor(s): Dr. Sarah Hu, Dr. Liz Suter, Dr. Alexis Marshall
 
  * Understand RStudio working environment
  * Basic syntax in R
@@ -34,8 +34,8 @@ Instructor(s):
 
 ## Lesson 1.2: Hands-on Tutorial
 Date posted: 08 April 2020  
-Author(s): 
-Instructor(s):  
+Author(s): Dr. Sarah Hu, Dr. Liz Suter, Dr. Alexis Marshall
+Instructor(s): Dr. Sarah Hu, Dr. Liz Suter, Dr. Alexis Marshall
 
 [Content](https://github.com/biovcnet/topic-R/blob/master/Lesson-1/Lesson01.R) | [Video presentation](https://www.youtube.com/watch?v=u6vgWyD351g&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=2)
 
@@ -45,8 +45,8 @@ Instructor(s):
 
 ## Lesson 2.1: Getting Started
 Date posted: 11 April 2020  
-Author(s): 
-Instructor(s):  
+Author(s): Dr. Ella Sieradzki
+Instructor(s): Dr. Ella Sieradzki
 
 * Basic data table manipulation
 * Import test data into R from .csv format
@@ -56,8 +56,8 @@ Instructor(s):
 
 ## Lesson 2.2: Hands-on Tutorial
 Date posted: 20 April 2020  
-Author(s): 
-Instructor(s):  
+Author(s): Dr. Ella Sieradzki
+Instructor(s): Dr. Ella Sieradzki
 
 [Content](https://github.com/biovcnet/topic-R/blob/master/Lesson-2/R-lesson02.R) | [Video presentation](https://www.youtube.com/watch?v=_rep0HhPA-Y&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=4) 
 
@@ -67,8 +67,8 @@ Instructor(s):
 
 ## Lesson 3.1: Getting Started
 Date posted: 22 April 2020  
-Author(s): 
-Instructor(s):  
+Author(s): Dr. Sarah Hu
+Instructor(s): Dr. Sarah Hu
 
 * Overview of data frames, matrices, and tibbles
 * Showing how to work with data tables in base R vs. Tidyverse
@@ -77,8 +77,8 @@ Instructor(s):
 
 ## Lesson 3.2: Hands-on Tutorial
 Date posted: 22 April 2020  
-Author(s): 
-Instructor(s):  
+Author(s): Dr. Sarah Hu
+Instructor(s): Dr. Sarah Hu 
 
 [Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-3) | [Video presentation](https://www.youtube.com/watch?v=_VVdPsnTrO4&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=7) 
 
