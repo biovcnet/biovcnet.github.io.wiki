@@ -1,8 +1,11 @@
-# Prerequisites for topic
+# Transcriptomics
+## Suggested prerequisites for this topic
+
 * [A working Unix environment](https://github.com/biovcnet/biovcnet.github.io/wiki/1.-Setting-up-a-local-Linux-(or-Unix)-environment)
 * [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/2.-Using-the-Command-line)
 
 # Overview
+
 This topic will cover: 
 * An overview of transcriptomics and metatranscriptomics
 * Lessons covering various applications, including:
@@ -10,11 +13,52 @@ This topic will cover:
     * Recovery/removal of rRNA from metatranscriptomic data
 
 # Lessons
+
 Lessons can be found at the following [BVCN Repository](https://github.com/biovcnet/topic-transcriptomics)
 
-# Tools
+---
 
-    
+# Lesson 1 -- Introduction to Transcriptomics
+
+## Lesson 1.1
+Date posted: 22 April 2020  
+Author(s): Arkadiy Garber  
+Instructor(s): Arkadiy Garber  
+
+* What is a transcriptome?
+* Case studies using transcriptomics:
+  * Differential gene expression
+  * Gene expression by community (metatranscriptomics)
+  * Combining metatranscriptomics and metagenomics
+* General transcriptomic pipeline overview
+* Transcript assemblers and read aligners
+
+[Content](https://github.com/biovcnet/topic-transcriptomics/blob/master/Lesson-1-slides.pdf) | [Video presentation](https://www.youtube.com/watch?v=P6mB9CEVVR8&feature=youtu.be)
+
+# Lesson 2 -- Introduction to Transcriptomics
+
+## Lesson 2.1
+Date posted: 27 April 2020  
+Author(s): Arkadiy Garber  
+Instructor(s): Arkadiy Garber  
+
+* Why remove rRNA from you RNA samples?
+* Various wet-lab rRNA depletion methods:
+  * NEBNext rRNA depletion using RNase H
+  * NEBNext mRNA enrichment using magnetic beads
+  * DIY method using probes and streptavidin-coated magnetic beads
+  * DASH: using Cas9 to remove unwatned high-abundance sequences
+  * Illumina RiboZero kits
+* Brief SortMeRNA intro
+
+[Content](https://github.com/biovcnet/topic-transcriptomics/blob/master/Lesson-2-slides.pdf) | [Video presentation](https://www.youtube.com/watch?v=ZsXssq8b6o4&feature=youtu.be)
+
+## Lesson 2.2: Hands-On Tutorial
+Date posted: 27 April 2020  
+Author(s): Arkadiy Garber  
+Instructor(s): Arkadiy Garber  
+
+[Video presentation](https://www.youtube.com/watch?v=GreyzZ5J0xo&feature=youtu.be) | [![Binder](https://mybinder.org/badge_logo.svg)](https://github.com/Arkadiy-Garber/bcvn-binder-sortmerna)
 
 
 # Extended resources and publications
