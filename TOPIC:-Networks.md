@@ -13,7 +13,7 @@ This topic will cover:
 
 # Lessons
 
-See the course [github repository](https://github.com/biovcnet/NetworkScienceIntroduction) for all code and tutorials used in the video lessons.
+See the course [github repository](https://github.com/biovcnet/NetworkScienceIntroduction) for all code used in the video lessons and tutorials.
 
 ---
 
