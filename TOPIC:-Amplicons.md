@@ -1,12 +1,12 @@
-A repository for the lessons and tutorials for the Amplicons TOPIC channel of the BVCN.
-
-## Prerequisites for topic
+# Amplicons 
+## Suggested prerequisites for this topic
 
 * [Experience with R](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-R)
 * [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/2.-Using-the-Command-line)
 
 
 # Overview
+
 This BVCN topic will cover:
 
 * the different approaches for analyzing amplicon data
@@ -14,31 +14,34 @@ This BVCN topic will cover:
 * statistical and data visualization techniques for analyzing amplicon data
 
 
-# Lesson outlines & resources
-All lesson materials can be found at the [BVCN GitHub repo for amplicons](https://github.com/biovcnet/topic-amplicons). 
+# Lessons
 
-### **List of lessons**
+---
 
-**1. Introductory Material**  
+# Lesson 1 -- Introduction to Amplicons
+
+## Lesson 1.1: Getting Started
+Date posted: 06 April 2020  
+Author(s): 
+Instructor(s):  
 
 * What are amplicons?
 * What are the different pipelines for processing amplicon data?
 * What are the available methods for producing count tables?
 
-Watch the video [here](https://www.youtube.com/watch?v=XDdmSb2BvqY&feature=youtu.be)
+[Content](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson01/AmpliconsLesson1.pdf) | [Video presentation](https://www.youtube.com/watch?v=XDdmSb2BvqY&feature=youtu.be)
 
+## Lesson 1.2: Coffee Hour
+Date posted: 06 April 2020  
+Author(s): 
+Instructor(s):  
 
-
-
-**2.  Coffee Hour:** an informal discussion among instructors about topics such as  
+An informal discussion among instructors about topics such as:  
 
 * What are your preferred workflows for analyzing amplicons?
 * What are your opinions on certain caveats associated with amplicon analyses?
 
-Watch the entire session [here](https://www.youtube.com/watch?v=egkCswqQMWM&feature=youtu.be)
-
-
-Or just view the discussion for particular questions:  
+Discussion of particular questions can be found at the following times in the lesson:  
 
 * [How important is it to use ASVs over OTUs?](https://youtu.be/egkCswqQMWM?t=51)
   	* [Callahan et al. 2017](https://www.nature.com/articles/ismej2017119)- values of AVS over OTUs
@@ -63,23 +66,10 @@ Or just view the discussion for particular questions:
 	* [OSF](https://osf.io/)
 * [How do you treat your count tables to account for the way that high throughput sequencing ‘collects’ data (ie. as relative abundances rather than absolute counts)?](https://youtu.be/egkCswqQMWM?t=2908)
 
+Watch the entire session [here](https://www.youtube.com/watch?v=egkCswqQMWM&feature=youtu.be)
 
 
-
-
-**3.** 
-
-**4.**
-
-.
-
-.
-
- 
-
-
-
-## Additional Resources
+# Extended Resources and Publications
 * [QIIME2](https://qiime2.org/), [mothur](https://mothur.org/), [DADA2](https://benjjneb.github.io/dada2/index.html), [phyloseq](https://joey711.github.io/phyloseq/), and [vegan](https://cran.r-project.org/web/packages/vegan/vignettes/intro-vegan.pdf) documentation
 * Tutorials
      * [Riffomonas](http://www.riffomonas.org/minimalR/) from Pat Schloss's group
