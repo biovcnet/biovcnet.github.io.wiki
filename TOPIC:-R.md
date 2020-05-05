@@ -30,14 +30,14 @@ Instructor(s):
  * Basic syntax in R
  * Assigning a variable
 
-[Content]() | [Video presentation](https://www.youtube.com/watch?v=kicRl5UNE64&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=1) | [![Binder](https://mybinder.org/badge_logo.svg)]()
+[Content](https://github.com/biovcnet/topic-R/blob/master/Lesson-1/Lesson01.R) | [Video presentation](https://www.youtube.com/watch?v=kicRl5UNE64&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=1)
 
 ## Lesson 1.2: Hands-on Tutorial
 Date posted: 08 April 2020  
 Author(s): 
 Instructor(s):  
 
-[Content]() | [Video presentation](https://www.youtube.com/watch?v=u6vgWyD351g&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=2) | [![Binder](https://mybinder.org/badge_logo.svg)]()
+[Content](https://github.com/biovcnet/topic-R/blob/master/Lesson-1/Lesson01.R) | [Video presentation](https://www.youtube.com/watch?v=u6vgWyD351g&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=2)
 
 ---
 
@@ -52,15 +52,14 @@ Instructor(s):
 * Import test data into R from .csv format
 * Applying basic functions to a data table
 
-[Content]() | [Video presentation](https://www.youtube.com/watch?v=qWjo_o9QJBI&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=3) | [![Binder](https://mybinder.org/badge_logo.svg)]()
+[Content](https://github.com/biovcnet/topic-R/blob/master/Lesson-2/R-lesson02.R) | [Video presentation](https://www.youtube.com/watch?v=qWjo_o9QJBI&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=3) 
 
 ## Lesson 2.2: Hands-on Tutorial
 Date posted: 20 April 2020  
 Author(s): 
 Instructor(s):  
 
-[Content]() | [Video presentation](https://www.youtube.com/watch?v=_rep0HhPA-Y&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=4) | [![Binder](https://mybinder.org/badge_logo.svg)]()
-
+[Content](https://github.com/biovcnet/topic-R/blob/master/Lesson-2/R-lesson02.R) | [Video presentation](https://www.youtube.com/watch?v=_rep0HhPA-Y&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=4) 
 ---
 
 # Lesson 3 -- Introduction to Tidyverse
@@ -73,14 +72,14 @@ Instructor(s):
 * Overview of data frames, matrices, and tibbles
 * Showing how to work with data tables in base R vs. Tidyverse
 
-[Content]() | [Video presentation](https://www.youtube.com/watch?v=Oj0yRXrvm2Q&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=6) | [![Binder](https://mybinder.org/badge_logo.svg)]()
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-3) | [Video presentation](https://www.youtube.com/watch?v=Oj0yRXrvm2Q&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=6) 
 
 ## Lesson 3.2: Hands-on Tutorial
 Date posted: 22 April 2020  
 Author(s): 
 Instructor(s):  
 
-[Content]() | [Video presentation](https://www.youtube.com/watch?v=_VVdPsnTrO4&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=7) | [![Binder](https://mybinder.org/badge_logo.svg)]()
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-3) | [Video presentation](https://www.youtube.com/watch?v=_VVdPsnTrO4&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=7) 
 
 # Extended Resources and Publications
 * R cheatsheets for [data visualization](https://www.google.com/url?q=https://rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf&sa=D&ust=1586210523941000&usg=AFQjCNFv7y_P5S9rW8LKJceigwgvmnqiAQ) and [data wrangling](https://rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
