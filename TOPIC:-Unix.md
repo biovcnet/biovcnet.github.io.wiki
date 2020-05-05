@@ -1,4 +1,4 @@
-# Prerequisites for topic
+# Suggested prerequisites for topic
 None! This is where it all begins 🙂
 
 # Overview
