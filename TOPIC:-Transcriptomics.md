@@ -22,8 +22,8 @@ Lessons can be found at the following [BVCN Repository](https://github.com/biovc
 
 ### Introductory Material
 Date posted: 22 April 2020  
-Author(s): Arkadiy Garber  
-Instructor(s): Arkadiy Garber  
+Author(s): Dr. Arkadiy Garber  
+Instructor(s): Dr. Arkadiy Garber  
 
 * What is a transcriptome?
 * Case studies using transcriptomics:
@@ -39,8 +39,8 @@ Instructor(s): Arkadiy Garber
 
 ### Introductory Material
 Date posted: 27 April 2020  
-Author(s): Arkadiy Garber  
-Instructor(s): Arkadiy Garber  
+Author(s): Dr. Arkadiy Garber  
+Instructor(s): Dr. Arkadiy Garber  
 
 * Why remove rRNA from you RNA samples?
 * Various wet-lab rRNA depletion methods:
@@ -55,8 +55,8 @@ Instructor(s): Arkadiy Garber
 
 ### Interactive material
 Date posted: 27 April 2020  
-Author(s): Arkadiy Garber  
-Instructor(s): Arkadiy Garber  
+Author(s): Dr. Arkadiy Garber  
+Instructor(s): Dr. Arkadiy Garber  
 
 [Video presentation](https://www.youtube.com/watch?v=GreyzZ5J0xo&feature=youtu.be) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Arkadiy-Garber/bcvn-binder-sortmerna/master?urlpath=lab)
 
