@@ -1,18 +1,20 @@
-## Prerequisites for topic
-This is where it all begins 🙂
+# Prerequisites for topic
+None! This is where it all begins 🙂
 
 # Overview
-* main goal of BVCN topic
+* [Lesson 1](#Lesson-1----Introduction-to-the-Unix-like-command-line): Provide foundational information on how to work at a Unix-like command-line
+* [Lesson 2](#Lesson-2----Introduction-to-Conda): An introduction to package and environment management with [Conda](https://conda.io/docs/)
+
+# Lessons
 
 ---
 
-# Lesson 1 -- Introduction to the Command Line
-
+# Lesson 1 -- Introduction to the Unix-like command-line
 Getting familiar with working at a "Unix-like" command line is one of the most foundational skillsets we can develop for bioinformatics (and much more than bioinformatics). 
 
 Many of the most common bioinformatics approaches these days happen in this text-based environment, and having a solid foundation here can make everything we're trying to learn and do much easier. This [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) at [Happy Belly Bioinformatics](https://astrobiomike.github.io/) holds a set of 5 introductory, heavily annotated tutorials to help us get from being completely new to this wonderful world up to being great friends with it 🙂
 
-## Lesson 1a: Getting Started
+## Lesson 1.1: Getting Started
 Date posted: 11 April 2020  
 Author(s): Dr. Michael D. Lee  
 Instructor(s): Dr. Benjamin Tully  
@@ -24,7 +26,7 @@ Instructor(s): Dr. Benjamin Tully
 
 [Content](https://astrobiomike.github.io/unix/getting-started) | [Video presentation](https://www.youtube.com/watch?v=LFaxL66gL98) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AstrobioMike/binder-unix-intro/master?urlpath=lab)
 
-## Lesson 1b: Working with files and directories
+## Lesson 1.2: Working with files and directories
 Date posted: 11 April 2020  
 Author(s): Dr. Michael D. Lee  
 Instructor(s): Dr. Benjamin Tully  
@@ -36,7 +38,7 @@ Instructor(s): Dr. Benjamin Tully
 
 [Content](https://astrobiomike.github.io/unix/working-with-files-and-dirs) | [Video presentation](https://www.youtube.com/watch?v=GtzgN0UKziA) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AstrobioMike/binder-unix-intro/master?urlpath=lab)
 
-## Lesson 1c: Redirectors and wildcards
+## Lesson 1.3: Redirectors and wildcards
 Date posted: 11 April 2020  
 Author(s): Dr. Michael D. Lee  
 Instructor(s): Dr. Benjamin Tully  
@@ -47,7 +49,7 @@ Instructor(s): Dr. Benjamin Tully
 
 [Content](https://astrobiomike.github.io/unix/wild-redirectors) | [Video presentation](https://www.youtube.com/watch?v=dqXYziFQnm0) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AstrobioMike/binder-unix-intro/master?urlpath=lab)
 
-## Lesson 1d: Six glorious commands
+## Lesson 1.4: Six glorious commands
 Date posted: 12 April 2020  
 Author(s): Dr. Michael D. Lee  
 Instructor(s): Dr. Benjamin Tully  
@@ -56,9 +58,21 @@ Instructor(s): Dr. Benjamin Tully
 
 [Content](https://astrobiomike.github.io/unix/six-glorious-commands) | [Video presentation](https://www.youtube.com/watch?v=H7-ec9lBnAA) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AstrobioMike/binder-unix-intro/master?urlpath=lab)
 
+## Lesson 1.5: Variables and for loops
+Date posted: 12 April 2020  
+Author(s): Dr. Michael D. Lee  
+Instructor(s): Dr. Benjamin Tully  
+
+ * Variables
+ * For loops
+
+[Content](https://astrobiomike.github.io/unix/for-loops) | [Video presentation](https://www.youtube.com/watch?v=QAxnGJEZ2_M) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AstrobioMike/binder-unix-intro/master?urlpath=lab)
+
 ---
 
 # Lesson 2 -- Introduction to Conda
 Date posted: XX May 2020  
 Author(s): Dr. Michael D. Lee  
 Instructor(s): Dr. Benjamin Tully  
+
+[Content](https://astrobiomike.github.io/unix/conda-intro) | [Video presentation]() | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AstrobioMike/binder-conda-intro/master?urlpath=lab)
