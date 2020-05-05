@@ -2,14 +2,14 @@
 None! This is where it all begins 🙂
 
 # Overview
-* **[Lesson 1](#Lesson-1----Introduction-to-the-Unix-like-command-line)**: Provide foundational information on how to work at a Unix-like command-line
-* **[Lesson 2](#Lesson-2----Introduction-to-Conda)**: An introduction to package and environment management with [Conda](https://conda.io/docs/)
+* **[Lesson 1](#Lesson-1----An-introduction-to-the-Unix-like-command-line)**: An introduction to the Unix-like command-line
+* **[Lesson 2](#Lesson-2----An-introduction-to-Conda)**: An introduction to package and environment management with [Conda](https://conda.io/docs/)
 
 # Lessons
 
 ---
 
-# Lesson 1 -- Introduction to the Unix-like command-line
+# Lesson 1 -- An introduction to the Unix-like command-line
 Getting familiar with working at a "Unix-like" command line is one of the most foundational skillsets we can develop for bioinformatics (and much more than bioinformatics). 
 
 Many of the most common bioinformatics approaches these days happen in this text-based environment, and having a solid foundation here can make everything we're trying to learn and do much easier. This [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) at [Happy Belly Bioinformatics](https://astrobiomike.github.io/) holds a set of 5 introductory, heavily annotated tutorials to help us get from being completely new to this wonderful world up to being great friends with it 🙂
@@ -70,7 +70,7 @@ Instructor(s): Dr. Benjamin Tully
 
 ---
 
-# Lesson 2 -- Introduction to Conda
+# Lesson 2 -- An introduction to Conda
 Date posted: XX May 2020  
 Author(s): Dr. Michael D. Lee  
 Instructor(s): Dr. Benjamin Tully  
