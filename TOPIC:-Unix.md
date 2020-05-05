@@ -75,4 +75,6 @@ Date posted: XX May 2020
 Author(s): Dr. Michael D. Lee  
 Instructor(s): Dr. Benjamin Tully  
 
-[Content](https://astrobiomike.github.io/unix/conda-intro) | [Video presentation]() | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AstrobioMike/binder-conda-intro/master?urlpath=lab)
+[Conda](https://conda.io/docs/) is a package and environment manager that is by far the easiest way to handle installing most of the tools we want to use in bioinformatics. This lesson covers the fundamentals of installing and using Conda.  
+
+[Content](https://astrobiomike.github.io/unix/conda-intro) | Video presentation - coming soon | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AstrobioMike/binder-conda-intro/master?urlpath=lab)
