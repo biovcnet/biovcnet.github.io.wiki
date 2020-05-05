@@ -35,9 +35,9 @@ Instructor(s): Arkadiy Garber
 
 [Content](https://github.com/biovcnet/topic-transcriptomics/blob/master/Lesson-1-slides.pdf) | [Video presentation](https://www.youtube.com/watch?v=P6mB9CEVVR8&feature=youtu.be)
 
-# Lesson 2 -- Introduction to Transcriptomics
+# Lesson 2 -- rRNA depletion (wet lab and in silico)
 
-## Lesson 2.1
+## Lesson 2.1: Lecture
 Date posted: 27 April 2020  
 Author(s): Arkadiy Garber  
 Instructor(s): Arkadiy Garber  
