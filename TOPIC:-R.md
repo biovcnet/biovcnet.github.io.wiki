@@ -60,6 +60,7 @@ Author(s):
 Instructor(s):  
 
 [Content](https://github.com/biovcnet/topic-R/blob/master/Lesson-2/R-lesson02.R) | [Video presentation](https://www.youtube.com/watch?v=_rep0HhPA-Y&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=4) 
+
 ---
 
 # Lesson 3 -- Introduction to Tidyverse
