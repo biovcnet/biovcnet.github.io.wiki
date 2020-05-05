@@ -5,13 +5,13 @@
 * [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/2.-Using-the-Command-line)
 
 # Overview
-* **[Lesson 1](#Lesson-1----How-to-predict-open-reading-frames-on-DNA?)**: How to predict open reading frames on DNA?
+* **[Lesson 1](#Lesson-1----How-to-predict-open-reading-frames-on-DNA)**: How to predict open reading frames on DNA?
 * **[Lesson 2](#Lesson-2----Inferring-function-from-homologous-matches)**: Inferring function from homologous matches
 * **[Lesson 3](#Lesson-3----Function-from-position-sensitive-models)**: Function from position-sensitive models
 
 
 # Lessons
-## Lesson 1 -- How to predict open reading frames on DNA?
+## Lesson 1 -- How to predict open reading frames on DNA
 ### Introductory material
 Date posted: 9 April 2020  
 Author(s): Dr. Benjamin Tully  
