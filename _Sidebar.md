@@ -4,7 +4,7 @@
   * [**R**](TOPIC%3A-R)
   * [**Amplicons**](TOPIC%3A-Amplicons)
   * [**Metagenomics**](TOPIC%3A-Metagenomics)
-  * [**Functional**](TOPIC%3A-Annotation)
+  * [**Functional Annotation**](TOPIC%3A-Functional-Annotation)
   * [**Transcriptomics**](TOPIC%3A-Transcriptomics)
   * [**Networks**](TOPIC%3A-Networks)
   * [**Python**](TOPIC%3A-Python)
