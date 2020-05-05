@@ -2,8 +2,8 @@
 None! This is where it all begins 🙂
 
 # Overview
-* [Lesson 1](#Lesson-1----Introduction-to-the-Unix-like-command-line): Provide foundational information on how to work at a Unix-like command-line
-* [Lesson 2](#Lesson-2----Introduction-to-Conda): An introduction to package and environment management with [Conda](https://conda.io/docs/)
+* **[Lesson 1](#Lesson-1----Introduction-to-the-Unix-like-command-line)**: Provide foundational information on how to work at a Unix-like command-line
+* **[Lesson 2](#Lesson-2----Introduction-to-Conda)**: An introduction to package and environment management with [Conda](https://conda.io/docs/)
 
 # Lessons
 
