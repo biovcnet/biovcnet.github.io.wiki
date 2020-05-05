@@ -32,7 +32,7 @@ Instructor(s):  Dr. Liz Suter and Dr. Sarah Hu
 [Content](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson01/AmpliconsLesson1.pdf) | [Video presentation](https://www.youtube.com/watch?v=XDdmSb2BvqY&feature=youtu.be)
 
 ## Lesson 1.2: Coffee Hour
-Date posted: 06 April 2020  
+Date posted: 15 April 2020  
 Author(s): Dr. Liz Suter, Dr. Ben Tully, Dr. Mike Lee, Dr. Ella Sieradzki, Dr. Chris Trivedi  
 Instructor(s):  Dr. Liz Suter, Dr. Ben Tully, Dr. Mike Lee, Dr. Ella Sieradzki, Dr. Chris Trivedi  
 
