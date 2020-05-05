@@ -19,7 +19,7 @@ All lesson materials can be found at the [BVCN GitHub repo for R](https://github
 
 ---
 
-# Lesson 1 -- Introduction to R & access to RStudio Cloud
+## Lesson 1 -- Introduction to R & access to RStudio Cloud
 
 ### Introductory material
 Date posted: 06 April 2020  
@@ -41,7 +41,7 @@ Instructor(s): Dr. Sarah Hu, Dr. Liz Suter, Dr. Alexis Marshall
 
 ---
 
-# Lesson 2 -- Dealing with data frames
+## Lesson 2 -- Dealing with data frames
 
 ### Introductory material
 Date posted: 11 April 2020  
@@ -63,7 +63,7 @@ Instructor(s): Dr. Ella Sieradzki
 
 ---
 
-# Lesson 3 -- Introduction to Tidyverse
+## Lesson 3 -- Introduction to Tidyverse
 
 ### Introductory material
 Date posted: 22 April 2020  
