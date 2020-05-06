@@ -91,7 +91,8 @@ Instructor(s): Dr. Philip Leftwich
 
 
 # Extended Resources and Publications
-* R cheatsheets for [data visualization](https://www.google.com/url?q=https://rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf&sa=D&ust=1586210523941000&usg=AFQjCNFv7y_P5S9rW8LKJceigwgvmnqiAQ) and [data wrangling](https://rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
+* R cheatsheets for [base R](https://rstudio.com/wp-content/uploads/2016/05/base-r.pdf)
+* Cheatsheet for Tidyverse: [ggplot2](https://www.google.com/url?q=https://rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf&sa=D&ust=1586210523941000&usg=AFQjCNFv7y_P5S9rW8LKJceigwgvmnqiAQ) and [data wrangling](https://rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
 * [Riffomonas](http://www.riffomonas.org/minimalR/) from Pat Schloss's group
 * [R for data science](https://r4ds.had.co.nz/introduction.html)
 * From [Happy Belly Bioinformatics](https://astrobiomike.github.io/):
