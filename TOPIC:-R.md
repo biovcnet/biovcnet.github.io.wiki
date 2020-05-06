@@ -84,6 +84,8 @@ Instructor(s): Dr. Sarah Hu
 Date posted: 6 May 2020  
 Author(s): Dr. Philip Leftwich  
 Instructor(s): Dr. Philip Leftwich  
+* Using RMarkdown format to plan chunks of code
+* Tutorial on how R handles empty (NA) data cells
 
 [Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-4) | [Video presentation](https://youtu.be/iTS5OEqt6M8)
 
