@@ -1,5 +1,3 @@
-# TOPIC-Python
-
 ## Suggested prerequisites for this topic
 
 If the user is interested in natively installing python on their computer, please see
