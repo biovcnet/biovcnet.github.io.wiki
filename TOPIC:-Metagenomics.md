@@ -75,7 +75,7 @@ Primary tools/programs used:
 
 ### Interactive material -- Taxonomic Classification and Adapter Trimming using k-mers
 Date posted:  
-Author(s): Dr. Ella Sieradzki 
+Author(s): Dr. Ella Sieradzki  
 Instructor(s): Dr. Ella Sieradzki  
 
 [Bash script](https://github.com/biovcnet/topic-metagenomics/blob/master/Lesson-2/Demo2.2_trimmomatic) | [Video presentation](https://www.youtube.com/watch?v=Q4UU6k13090) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-qc/master?urlpath=lab)
@@ -132,7 +132,7 @@ Instructor(s):  Dr. Luis Valentin and Dr. Ella Sieradzki
 ### Interactive material -- Mapping reads with bbtools
 Date posted:  
 Author(s):  Dr. Ella Sieradzki  
-Instructor(s):  Dr. Ella Sieradzki 
+Instructor(s):  Dr. Ella Sieradzki  
  
 [Bash script](https://github.com/biovcnet/topic-metagenomics/blob/master/Lesson-4/bbmap_tutorial.sh) | [Video presentation](https://youtu.be/RU-kU8Ei6Gk) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-assembly/master?urlpath=lab)
 
