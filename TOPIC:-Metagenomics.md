@@ -16,7 +16,7 @@ This topic will cover:
 ## Lesson 1 --  What is metagenomics?
 
 ### Introductory material
-Date posted:  
+Date posted:  15 April 2020  
 Author(s):  Dr. Eric Collins
 Instructor(s):  Dr. Eric Collins
 * What kinds of questions can metagenomics be used to answer?
@@ -33,7 +33,7 @@ Primary tools/programs used:
 
 
 ### Interactive material -- Quality Control using FastQC and MultiQC
-Date posted:  
+Date posted:  15 April 2020  
 Author(s): Dr. Alexis Marshall  
 Instructor(s): Dr. Alexis Marshall  
 
@@ -48,7 +48,7 @@ Primary tools/programs used:
 ## Lesson 2 -- Taxonomic Classification using k-mers
 
 ### Introductory material
-Date posted:  
+Date posted:  18 April 2020  
 Author(s):  Dr. Eric Collins  
 Instructor(s):  Dr. Eric Collins  
 * The power of k-mers
@@ -62,7 +62,7 @@ Primary tools/programs used:
 
 
 ### Interactive material -- Taxonomic Classification and Adapter Trimming using k-mers
-Date posted:  
+Date posted:  18 April 2020  
 Author(s): Dr. Eric Collins  
 Instructor(s): Dr. Eric Collins    
 
@@ -74,7 +74,7 @@ Primary tools/programs used:
 * krona
 
 ### Interactive material -- Taxonomic Classification and Adapter Trimming using k-mers
-Date posted:  
+Date posted:  20 April 2020  
 Author(s): Dr. Ella Sieradzki  
 Instructor(s): Dr. Ella Sieradzki  
 
@@ -90,7 +90,7 @@ Primary tools/programs used:
 ## Lesson 3 -- Taxonomic Classification using MinHash sketches
 
 ### Introductory material
-Date posted:  
+Date posted:  22 April 2020  
 Author(s):  Dr. Eric Collins  
 Instructor(s):  Dr. Eric Collins  
 
@@ -102,7 +102,7 @@ Instructor(s):  Dr. Eric Collins
 [Content](https://github.com/biovcnet/topic-metagenomics/raw/master/Lesson-3/Metagenomics_Lesson_3.pdf) | [Video presentation](https://www.youtube.com/watch?v=6LfPzwe9dO8)
 
 ### Interactive material -- Taxonomic Classification using sourmash and sendsketch, and quality trimming using bbduk
-Date posted:  
+Date posted:  23 April 2020  
 Author(s):  Dr. Eric Collins  
 Instructor(s):  Dr. Eric Collins  
 
@@ -130,7 +130,7 @@ Instructor(s):  Dr. Luis Valentin and Dr. Ella Sieradzki
 
 
 ### Interactive material -- Mapping reads with bbtools
-Date posted:  
+Date posted:  27 April 2020  
 Author(s):  Dr. Ella Sieradzki  
 Instructor(s):  Dr. Ella Sieradzki  
  
@@ -142,7 +142,7 @@ Primary tools/programs used:
 * bbsplit
 
 ### Interactive material -- Taxonomic classification of reads
-Date posted:  
+Date posted:  05 May 2020  
 Author(s):  Dr. Ella Sieradzki  
 Instructor(s):  Dr. Ella Sieradzki  
 
