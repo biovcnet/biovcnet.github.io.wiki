@@ -71,7 +71,7 @@ Date posted:  30 April 2020
 Author(s):  Dr. Ben Tully   
 Instructor(s):  Dr. Ben Tully   
 
-[Content](https://github.com/biovcnet/python/tree/master/Lesson2) | [![Binder](https://mybinder.org/v2/gh/biovcnet/pythonBinderContent-L2/master?urlpath=lab)
+[Content](https://github.com/biovcnet/python/tree/master/Lesson2) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/pythonBinderContent-L2/master?urlpath=lab)
 
 ## Lesson 3 -- Syntax
 
