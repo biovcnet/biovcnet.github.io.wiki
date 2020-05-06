@@ -6,7 +6,7 @@
 * **[Lesson 1](#Lesson-1----How-to-predict-open-reading-frames-on-DNA)**: How to predict open reading frames on DNA?
 * **[Lesson 2](#Lesson-2----Inferring-function-from-homologous-matches)**: Inferring function from homologous matches
 * **[Lesson 3](#Lesson-3----Function-from-position-sensitive-models)**: Function from position-sensitive models
-
+* **[Lesson 4](#Lesson-4----HMM-based-annotation---FeGene-Introduction)**: HMM-based annotation - FeGene Introduction
 
 # Lessons
 ## Lesson 1 -- How to predict open reading frames on DNA
@@ -84,27 +84,27 @@ Primary tools/programs used:
 
 ---
 
-## Lesson 4 -- 
+## Lesson 4 -- HMM-based annotation - FeGene Introduction 
 ### Introductory material
-Date posted:   
-Author(s):   
-Instructor(s):   
-* 
-* 
+Date posted: 5 May 2020   
+Author(s): Arkadiy Garber   
+Instructor(s): Arkadiy Garber   
+* Describe the process for making HMM to detected iron-related proteins
+* How FeGenie works
 
-[Content]() | [Video presentation]()
+[Content](https://github.com/biovcnet/topic-functional-annotation/blob/master/Lesson-4/FeGenie%20intro%20and%20tutorial.pdf) | [Video presentation](https://www.youtube.com/watch?v=sp5ZDcHaYOc)
 
 ### Interactive material
-Date posted:   
-Author(s):   
-Instructor(s):   
-* 
-*   
+Date posted: 5 May 2020   
+Author(s): Arkadiy Garber   
+Instructor(s): Arkadiy Garber   
+* Demonstration of how FeGenie identifies iron-related proteins
 
-[Content]() | [Video presentation]() | [![Binder](https://mybinder.org/badge_logo.svg)]()  
+[Content](https://github.com/biovcnet/topic-functional-annotation/blob/master/Lesson-4/README.md) | [Video presentation](https://www.youtube.com/watch?v=WV0GAGSD4kc) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Arkadiy-Garber/bvcn-binder-FeGenie/master?urlpath=lab)  
 
 Primary tools/programs used:
- * 
+ * [FeGenie](https://github.com/Arkadiy-Garber/FeGenie)
+    * [Citation](https://www.frontiersin.org/articles/10.3389/fmicb.2020.00037/full)
 
 ---
 
