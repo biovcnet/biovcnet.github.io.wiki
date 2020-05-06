@@ -1,4 +1,3 @@
-# TOPIC-R
 ## Suggested prerequisites for this topic
 
 * Access to R, lessons will be taught through [RStudio Cloud](https://rstudio.cloud/)
