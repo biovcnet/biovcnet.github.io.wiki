@@ -7,20 +7,14 @@
 
 # Overview
 
-This BVCN topic will cover:
-
-* the different approaches for analyzing amplicon data
-* how to construct count tables, alignment files, and extract taxonomy from sequencing files
-* statistical and data visualization techniques for analyzing amplicon data
+* **[Lesson 1](#lesson-1----introduction-to-amplicons)**: Introduction to Amplicons
+* **[Lesson 2](#lesson-2----a-longer-discussion-of-amplicons)**: A longer discussion of Amplicons
 
 
 # Lessons
+## Lesson 1 -- Introduction to Amplicons
 
----
-
-# Lesson 1 -- Introduction to Amplicons
-
-## Lesson 1.1: Getting Started
+### Introductory Material
 Date posted: 11 April 2020  
 Author(s): Dr. Liz Suter and Dr. Sarah Hu  
 Instructor(s):  Dr. Liz Suter and Dr. Sarah Hu  
@@ -33,9 +27,9 @@ Instructor(s):  Dr. Liz Suter and Dr. Sarah Hu
 
 ---
 
-# Lesson 2 -- A Longer Discussion of Amplicons
+## Lesson 2 -- A Longer Discussion of Amplicons
 
-## Lesson 2.1: Coffee Hour
+### Coffee Hour
 Date posted: 15 April 2020  
 Author(s): Dr. Liz Suter, Dr. Ben Tully, Dr. Mike Lee, Dr. Ella Sieradzki, Dr. Chris Trivedi  
 Instructor(s):  Dr. Liz Suter, Dr. Ben Tully, Dr. Mike Lee, Dr. Ella Sieradzki, Dr. Chris Trivedi  
