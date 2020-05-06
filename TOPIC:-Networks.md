@@ -1,4 +1,3 @@
-# Networks
 ## Suggested prerequisites for this topic
 
 * [Some familiarity with R](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-R)
