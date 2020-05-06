@@ -126,7 +126,7 @@ Instructor(s):  Dr. Luis Valentin and Dr. Ella Sieradzki
 * Choosing a metagenomic read mapper
 * The Burrows-Wheeler transform and using bowtie2
 
-[Content]((https://github.com/biovcnet/topic-metagenomics/raw/master/Lesson-4/Metagenomics_Lesson_4.pdf) | [Video presentation]()
+[Content](https://github.com/biovcnet/topic-metagenomics/raw/master/Lesson-4/Metagenomics_Lesson_4.pdf)
 
 
 ### Interactive material -- Mapping reads with bbtools
