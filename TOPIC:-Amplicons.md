@@ -1,4 +1,3 @@
-# Amplicons 
 ## Suggested prerequisites for this topic
 
 * [Experience with R](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-R)
