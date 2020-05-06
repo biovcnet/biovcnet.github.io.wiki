@@ -1,36 +1,26 @@
 # Metagenomics
 ## Suggested prerequisites for this topic
 * [A working Unix environment](https://github.com/biovcnet/biovcnet.github.io/wiki/1.-Setting-up-a-local-Linux-(or-Unix)-environment)
-* [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/2.-Using-the-Command-line)
+* [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-Unix)
 
 # Overview
-This topic will cover:
-* how to use shotgun metagenomic sequencing technologies to answer biological questions
-* the methodologies used to perform metagenomic studies on the taxonomy, function, evolution, and ecology of microorganisms
-* the intricacies of the specific tools and databases that can used for varying levels of specificity.
+
+* **[Lesson 1](#lesson-1-----what-is-metagenomics): What is metagenomics?
+* **[Lesson 2](#lesson-2----taxonomic-classification-using-k-mers): Taxonomic classification using k-mers
+* **[Lesson 3](#lesson-3----taxonomic-classification-using-minhash-sketches): Taxonomic Classification using MinHash sketches
+* **[Lesson 4](#lesson-4----read-mapping-and-read-taxonomic-classification): Read mapping and read taxonomic classification
 
 # Lessons
-
----
-
 ## Lesson 1 --  What is metagenomics?
-
 ### Introductory material
 Date posted:  15 April 2020  
-Author(s):  Dr. Eric Collins
+Author(s):  Dr. Eric Collins  
 Instructor(s):  Dr. Eric Collins
 * What kinds of questions can metagenomics be used to answer?
 * Is metagenomics right for me?
 * Yay! You got data! Now what?
 
 [Content](https://github.com/biovcnet/topic-metagenomics/raw/master/Lesson-1/Metagenomics_Lesson_1.pdf) | [Video presentation](https://youtu.be/EkmuvRQ2tWw)
-
-Primary tools/programs used:
-* [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - FastQC is a quality control tool for high throughput sequence data.
-    * [Citation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
-* [MultiQC](https://multiqc.info/) - MultiQC is a quality control summary tool for high throughput sequence data.
-    * [Citation](http://dx.doi.org/10.1093/bioinformatics/btw354)
-
 
 ### Interactive material -- Quality Control using FastQC and MultiQC
 Date posted:  15 April 2020  
@@ -40,8 +30,10 @@ Instructor(s): Dr. Alexis Marshall
 [Bash script](https://github.com/biovcnet/topic-metagenomics/blob/master/Lesson-1/Demo1.1_fastqc_multiqc.sh) | [Video presentation](https://www.youtube.com/watch?v=7jRTyfdIXLo) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-qc/master?urlpath=lab)
 
 Primary tools/programs used:
-* fastqc
-* multiqc
+* [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - FastQC is a quality control tool for high throughput sequence data.
+    * [Citation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
+* [MultiQC](https://multiqc.info/) - MultiQC is a quality control summary tool for high throughput sequence data.
+    * [Citation](http://dx.doi.org/10.1093/bioinformatics/btw354)
 
 ---
 
@@ -56,11 +48,6 @@ Instructor(s):  Dr. Eric Collins
 
 [Content](https://github.com/biovcnet/topic-metagenomics/raw/master/Lesson-2/Metagenomics%20Lesson%202.pdf) | [Video presentation](https://www.youtube.com/watch?v=MpScSM_d3Vo)
 
-Primary tools/programs used:
-* [bbtools](https://jgi.doe.gov/data-and-tools/bbtools/) - BBTools is a suite of fast, multithreaded bioinformatics tools designed for analysis of DNA and RNA sequence data
-    * [Citation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0185056)
-
-
 ### Interactive material -- Taxonomic Classification and Adapter Trimming using k-mers
 Date posted:  18 April 2020  
 Author(s): Dr. Eric Collins  
@@ -69,9 +56,11 @@ Instructor(s): Dr. Eric Collins
 [Bash script](https://github.com/biovcnet/topic-metagenomics/blob/master/Lesson-2/Demo2.1_kraken2_bbduk_krona.sh) | [Video presentation](https://www.youtube.com/watch?v=HqPiWvjIrew) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-qc/master?urlpath=lab)
 
 Primary tools/programs used:
-* kraken2
-* bbduk
-* krona
+* [bbtools](https://jgi.doe.gov/data-and-tools/bbtools/) - BBTools is a suite of fast, multithreaded bioinformatics tools designed for analysis of DNA and RNA sequence data
+    * [Citation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0185056)
+* [kraken2](https://github.com/DerrickWood/kraken2)
+    * [Citation](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1891-0)
+* [krona](https://github.com/marbl/Krona/wiki)
 
 ### Interactive material -- Taxonomic Classification and Adapter Trimming using k-mers
 Date posted:  20 April 2020  
@@ -81,9 +70,9 @@ Instructor(s): Dr. Ella Sieradzki
 [Bash script](https://github.com/biovcnet/topic-metagenomics/blob/master/Lesson-2/Demo2.2_trimmomatic) | [Video presentation](https://www.youtube.com/watch?v=Q4UU6k13090) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-qc/master?urlpath=lab)
 
 Primary tools/programs used:
-* fastqc
-* multiqc
-* trimmomatic
+* [fastqc](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
+* [multiqc](https://multiqc.info/)
+* [trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
 
 ---
 
@@ -109,9 +98,8 @@ Instructor(s):  Dr. Eric Collins
 [Bash Script](https://github.com/biovcnet/topic-metagenomics/blob/master/Lesson-3/Demo3.1_sourmash_bbduk_sendsketch.sh) | [Video presentation](https://www.youtube.com/watch?v=RJC0gvWxqF4) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-qc/master?urlpath=lab)
 
 Primary tools/programs used:
-* sourmash
-* sendsketch
-* bbduk
+* [sourmash](https://sourmash.readthedocs.io/en/latest/)
+* bbtools
 
 ---
 
@@ -137,75 +125,19 @@ Instructor(s):  Dr. Ella Sieradzki
 [Bash script](https://github.com/biovcnet/topic-metagenomics/blob/master/Lesson-4/bbmap_tutorial.sh) | [Video presentation](https://youtu.be/RU-kU8Ei6Gk) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-assembly/master?urlpath=lab)
 
 Primary tools/programs used:
-* bbmap
-* bbwrap
-* bbsplit
+* bbtools
 
 ### Interactive material -- Taxonomic classification of reads
-Date posted:  05 May 2020  
+Date posted:  5 May 2020  
 Author(s):  Dr. Ella Sieradzki  
 Instructor(s):  Dr. Ella Sieradzki  
 
 [Video presentation](https://www.youtube.com/watch?v=AKWYVTga0Ug&list=PL4K-daRUS2A9kPIMSuEIOODwt5YK3OMuv&index=14) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-assembly/master?urlpath=lab)
 
 Primary tools/programs used:
-* Kaiju
-* Centrifuge
+* [Kaiju](http://kaiju.binf.ku.dk/)
+* [Centrifuge](https://ccb.jhu.edu/software/centrifuge/manual.shtml)
 
 ---
-
-# Planned Lessons
-
----
-
-## Lesson 5 -- Assembly
-* [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-assembly/master?urlpath=lab)
-* How does sequence assembly work?
-* What is a deBruijn graph?
-* Choosing an assembler
-* Demo using tadpole, megahit, SPAdes, etc.
-* + Error correction using BayesHammer/SPAdes, tadpole, etc.
-
-## Lesson 6 -- Assembly Quality and Statistics
-* [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-assembly/master?urlpath=lab)
-* How do you determine the quality of an assembly?
-* Choosing an assembly quality metric
-* Demo using QUAST, etc.
-
-## Lesson 7 -- Assembly Visualization
-* What is an assembly graph useful for?
-* Demo using Bandage
-
-## Lesson 8 -- Binning
-* How does metagenomic binning work?
-* Choosing a metagenomic binner
-* Demo using metabat2, CONCOCT, etc.
-
-## Lesson 9 -- Evaluating bins
-* What are single-copy core genes?
-* Choosing a bin evaluation tool
-* Demo using CheckM, etc.
-
-## Lesson 10 -- Phylogenomics
-* What are single-copy core genes?
-* Basics of sequence alignment
-* Basics of phylogenetic tree construction
-* Demo using GToTree, GTDBtk, etc.
-
-## Lesson 11 -- Workflows (Putting it all together)
-* A review of existing workflows
-* Why you probably shouldn’t invent your own workflow
-* What to do when you inevitably decide to invent your own workflow anyway
-* Demo using SnakeMake, Nextflow, etc.
-
-## Lesson 12 -- Workflows: Online Portals
-* Anvi’o
-* MGnify
-* MG-RAST
-* Galaxy
-* JGI
-* Cyverse
-* KBase
-* etc
 
 # Extended resources and publications
