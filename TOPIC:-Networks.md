@@ -21,7 +21,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * Centered log-ratio transform
  * SparCC
 
-[Content](https://biovcnet.github.io/_pages/NetworkScience_Sparcc.nb) | [Video presentation](https://www.youtube.com/watch?v=flOeJn0_JSE&t=85s)
+[Content](https://biovcnet.github.io/_pages/NetworkScience_SparCC.nb) | [Video presentation](https://www.youtube.com/watch?v=flOeJn0_JSE&t=85s)
 
 Primary tools/programs used:
 
