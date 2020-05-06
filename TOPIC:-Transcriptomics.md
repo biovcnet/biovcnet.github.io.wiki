@@ -1,4 +1,3 @@
-# Transcriptomics
 ## Suggested prerequisites for this topic
 
 * [A working Unix environment](https://github.com/biovcnet/biovcnet.github.io/wiki/1.-Setting-up-a-local-Linux-(or-Unix)-environment) (though practice environments are available for lessons below)
