@@ -6,19 +6,11 @@
 
 # Overview
 
-This topic will cover:
-* Building co-occurrence networks from abundance data (e.g., amplicon data)
-* Basic network visualization and analysis, both in a GUI (e.g., cytoscape) and in R
-* Advanced topics in network analysis (based on student interest)
+* **[Lesson 1](#lesson-1----building-a-network-from-abundance-data)**: Building a network from abundance data
+* **[Lesson 2](#lesson-2----visualizing-your-network)**: Visualizing Your Network
 
 # Lessons
-
-See the course [github repository](https://github.com/biovcnet/NetworkScienceIntroduction) for all code used in the video lessons and tutorials.
-
----
-
 ## Lesson 1 -- Building a network from abundance data
-
 ### Lesson 1.1: Correlation Networks and Compositional Data
 Date posted: 09 April 2020  
 Author(s): Dr. Jacob A. Cram  
