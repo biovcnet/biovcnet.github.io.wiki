@@ -5,10 +5,10 @@
 
 # Overview
 
-* **[Lesson 1](#lesson-1-----what-is-metagenomics): What is metagenomics?
-* **[Lesson 2](#lesson-2----taxonomic-classification-using-k-mers): Taxonomic classification using k-mers
-* **[Lesson 3](#lesson-3----taxonomic-classification-using-minhash-sketches): Taxonomic Classification using MinHash sketches
-* **[Lesson 4](#lesson-4----read-mapping-and-read-taxonomic-classification): Read mapping and read taxonomic classification
+* **[Lesson 1](#lesson-1-----what-is-metagenomics)**: What is metagenomics?
+* **[Lesson 2](#lesson-2----taxonomic-classification-using-k-mers)**: Taxonomic classification using k-mers
+* **[Lesson 3](#lesson-3----taxonomic-classification-using-minhash-sketches)**: Taxonomic Classification using MinHash sketches
+* **[Lesson 4](#lesson-4----read-mapping-and-read-taxonomic-classification)**: Read mapping and read taxonomic classification
 
 # Lessons
 ## Lesson 1 --  What is metagenomics?
