@@ -32,7 +32,7 @@ Advanced:
 
 Lessons can be found at the following [repository](https://github.com/biovcnet/python)
 
---
+---
 
 ## Lesson 1 -- Introduction to Python 
 
