@@ -8,6 +8,8 @@
 * **[Lesson 1](#lesson-1----introduction-to-r--access-to-rstudio-cloud)**: Introduction to R & Acces to Rstudio Cloud
 * **[Lesson 2](#lesson-2----dealing-with-data-frames)**: Dealing with Data Frames
 * **[Lesson 3](#lesson-3----introduction-to-tidyverse)**: Introduction to Tidyverse
+* **[Lesson 4](#Lesson-4----Dealing-with-NA)**: Dealing with NA
+
 
 # Lessons
 
@@ -73,6 +75,18 @@ Author(s): Dr. Sarah Hu
 Instructor(s): Dr. Sarah Hu   
 
 [Video presentation](https://www.youtube.com/watch?v=_VVdPsnTrO4&list=PL4K-daRUS2A9noShSQjLfFGnaXg7YelrO&index=7) 
+
+---
+
+## Lesson 4 -- Dealing with NA
+
+### Interactive material
+Date posted: 6 May 2020  
+Author(s): Dr. Philip Leftwich  
+Instructor(s): Dr. Philip Leftwich  
+
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-4) | [Video presentation](https://youtu.be/iTS5OEqt6M8)
+
 
 # Extended Resources and Publications
 * R cheatsheets for [data visualization](https://www.google.com/url?q=https://rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf&sa=D&ust=1586210523941000&usg=AFQjCNFv7y_P5S9rW8LKJceigwgvmnqiAQ) and [data wrangling](https://rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
