@@ -6,24 +6,16 @@
 
 # Overview
 
-This topic will cover: 
-* An overview of transcriptomics and metatranscriptomics
-* Lessons covering various applications, including:
-    * Wetlab and _in silico_ rRNA depletion
-    * Recovery/removal of rRNA from metatranscriptomic data
+* **[Lesson 1](#lesson-1----introduction-to-transcriptomics)**: Introduction to Transcriptomics
+* **[Lesson 2](#lesson-2----rrna-depletion-wet-lab-and-in-silico)**: rRNA depletion methods
 
 # Lessons
-
-Lessons can be found at the following [BVCN Repository](https://github.com/biovcnet/topic-transcriptomics)
-
----
-
 ## Lesson 1 -- Introduction to Transcriptomics
 
 ### Introductory Material
 Date posted: 22 April 2020  
-Author(s): Dr. Arkadiy Garber  
-Instructor(s): Dr. Arkadiy Garber  
+Author(s): Arkadiy Garber  
+Instructor(s): Arkadiy Garber  
 
 * What is a transcriptome?
 * Case studies using transcriptomics:
@@ -39,8 +31,8 @@ Instructor(s): Dr. Arkadiy Garber
 
 ### Introductory Material
 Date posted: 27 April 2020  
-Author(s): Dr. Arkadiy Garber  
-Instructor(s): Dr. Arkadiy Garber  
+Author(s): Arkadiy Garber  
+Instructor(s): Arkadiy Garber  
 
 * Why remove rRNA from you RNA samples?
 * Various wet-lab rRNA depletion methods:
@@ -55,8 +47,8 @@ Instructor(s): Dr. Arkadiy Garber
 
 ### Interactive material
 Date posted: 27 April 2020  
-Author(s): Dr. Arkadiy Garber  
-Instructor(s): Dr. Arkadiy Garber  
+Author(s): Arkadiy Garber  
+Instructor(s): Arkadiy Garber  
 
 [Video presentation](https://www.youtube.com/watch?v=GreyzZ5J0xo&feature=youtu.be) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Arkadiy-Garber/bcvn-binder-sortmerna/master?urlpath=lab)
 
