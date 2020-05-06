@@ -1,7 +1,7 @@
 # Networks
 ## Suggested prerequisites for this topic
 
-* [Basic R competence](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-R)
+* [Some familiarity with R](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-R)
 * For Lesson 1 & 2 - a familiarity with 16S rRNA gene amplicon datasets (Not Required for Lessons 3+)
 
 # Overview
