@@ -1,23 +1,16 @@
-# R
+# TOPIC-R
 ## Suggested prerequisites for this topic
 
 * Access to R, lessons will be taught through [RStudio Cloud](https://rstudio.cloud/)
-* (_Optional_) [Command line experience](https://github.com/biovcnet/biovcnet.github.io/wiki/2.-Using-the-Command-line)
+* (_Optional_) [Command line experience](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-Unix)
 
 # Overview
 
-* the fundamentals of coding in the R language
-* methods for importing data to R and data wrangling
-* methods for data analysis
-* troubleshooting your own R code
-* how to generate graphs or figures in R
-* the use of R in the context of analyzing commonly encountered data types (e.g., amplicon sequence results, differential expression, etc.)
+* **[Lesson 1](#lesson-1----introduction-to-r--access-to-rstudio-cloud)**: Introduction to R & Acces to Rstudio Cloud
+* **[Lesson 2](#lesson-2----dealing-with-data-frames)**: Dealing with Data Frames
+* **[Lesson 3](#lesson-3----introduction-to-tidyverse)**: Introduction to Tidyverse
 
 # Lessons
-
-All lesson materials can be found at the [BVCN GitHub repo for R](https://github.com/biovcnet/topic-R). Code can be directly run in RStudio Cloud with access to the BVCN RStudio Cloud workspace (_ask for access_).  
-
----
 
 ## Lesson 1 -- Introduction to R & access to RStudio Cloud
 
