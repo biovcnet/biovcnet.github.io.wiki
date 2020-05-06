@@ -67,7 +67,7 @@ Instructor(s):  Dr. Ben Tully
 [Content](https://github.com/biovcnet/python/blob/master/Lesson2/Lesson-2-ShortIntro.pdf) | [Video presentation](https://www.youtube.com/watch?v=JNRT7OQcLhs&list=PL4K-daRUS2A8bx-w8KPfOLb9--DPZhxoy&index=3)
 
 ### Interactive material 
-Date posted:  30 April 2020
+Date posted:  30 April 2020  
 Author(s):  Dr. Ben Tully   
 Instructor(s):  Dr. Ben Tully   
 
