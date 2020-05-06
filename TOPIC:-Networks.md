@@ -52,10 +52,7 @@ Date posted: 23 April 2020
 Author(s): Dr. Joy Buongiorno  
 Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
 
- * Building a correlation network from amplicon data
- * Dealing with compositional data
- * Centered log-ratio transform
- * SparCC
+ * A tour of cytoscape's visualization capabilities
 
 [Content](https://github.com/biovcnet/NetworkScienceIntroduction/blob/master/Cytoscape_tute.txt) | [Video presentation](https://youtu.be/f67jKjOZJaQ)
 
@@ -68,10 +65,7 @@ Date posted: 30 April 2020
 Author(s): Dr. Jake L. Weissman  
 Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
 
- * Building a correlation network from amplicon data
- * Dealing with compositional data
- * Centered log-ratio transform
- * SparCC
+ * A tour of igraph's visualization capabilities
 
 [Content](https://biovcnet.github.io/_pages/NetworkScience_igraphviz) | [Video presentation](https://youtu.be/o81EAeW5yuU)
 
