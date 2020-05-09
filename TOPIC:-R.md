@@ -9,6 +9,7 @@
 * **[Lesson 2](#lesson-2----dealing-with-data-frames)**: Dealing with Data Frames
 * **[Lesson 3](#lesson-3----introduction-to-tidyverse)**: Introduction to Tidyverse
 * **[Lesson 4](#Lesson-4----Dealing-with-NA)**: Dealing with NA
+* **[Lesson 5](#Lesson-5----Introduction-to-Plotting-in-R)**: Introduction to Plotting
 
 
 # Lessons
@@ -88,6 +89,17 @@ Instructor(s): Dr. Philip Leftwich
 * Tutorial on how R handles empty (NA) data cells
 
 [Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-4) | [Video presentation](https://youtu.be/iTS5OEqt6M8)
+
+## Lesson 5 -- Introduction to Plotting in R
+
+### Interactive material
+Date posted: 9 May 2020  
+Author(s): Dr. Ella Sieradzki  
+Instructor(s): Dr. Ella Sieradzki  
+* Scatter plots in base R and ggplot2
+
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-5) | [Video presentation](https://youtu.be/uv972TDRflI)
+
 
 
 # Extended Resources and Publications
