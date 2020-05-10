@@ -7,6 +7,7 @@
 * **[Lesson 2](#Lesson-2----Inferring-function-from-homologous-matches)**: Inferring function from homologous matches
 * **[Lesson 3](#Lesson-3----Function-from-position-sensitive-models)**: Function from position-sensitive models
 * **[Lesson 4](#Lesson-4----HMM-based-annotation---FeGene-Introduction)**: HMM-based annotation - FeGene Introduction
+* **[Lesson 5](#Lesson-5----Targeted-HMM-based-annotation)**: Targeted HMM-based annotation
 
 # Lessons
 ## Lesson 1 -- How to predict open reading frames on DNA
@@ -105,6 +106,40 @@ Instructor(s): Arkadiy Garber
 Primary tools/programs used:
  * [FeGenie](https://github.com/Arkadiy-Garber/FeGenie)
     * [Citation](https://www.frontiersin.org/articles/10.3389/fmicb.2020.00037/full)
+
+---
+
+## Lesson 5 -- Targeted HMM-based annotation 
+### Introductory material
+Date posted: 9 May 2020   
+Author(s): Arkadiy Garber   
+Instructor(s): Arkadiy Garber   
+* Introduction to HMM resources
+* How to merge existing HMMs with MagicCave
+* How to build custom HMMs
+
+[Content](https://github.com/biovcnet/topic-functional-annotation/blob/master/Lesson-5/Lesson-5-Annotation-with-HMMs.pdf) | [Video presentation](https://www.youtube.com/watch?v=TUjxP_8d-MY)
+
+### Interactive material
+### Tutorial 1: MagicCave
+Date posted: 9 May 2020   
+Author(s): Arkadiy Garber   
+Instructor(s): Arkadiy Garber   
+* Demonstration of MagicCave for using existing HMM profiles
+
+[Content](https://github.com/biovcnet/topic-functional-annotation/tree/master/Lesson-5#walkthrough) | [Video presentation](https://www.youtube.com/watch?v=zhvHgVkURwg) | [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/biovcnet/bvcn-binder-magiclamp/master?urlpath=lab)  
+
+Primary tools/programs used:
+ * [MagicCave](https://github.com/Arkadiy-Garber/MagicCave)
+
+### Interactive material
+### Tutorial 2: HMM development and calibration, HmmGenie
+Date posted: 9 May 2020   
+Author(s): Arkadiy Garber   
+Instructor(s): Arkadiy Garber   
+* Designing and calibrating custom HMM profiles
+
+[Content](https://github.com/biovcnet/topic-functional-annotation/tree/master/Lesson-5#walkthrough-1) | [Video presentation](https://www.youtube.com/watch?v=LKX678JzRfU) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/bvcn-binder-hmmgenie/master?urlpath=lab)  
 
 ---
 
