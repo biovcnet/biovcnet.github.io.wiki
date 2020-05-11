@@ -74,14 +74,14 @@ Primary tools/programs used:
 
 ## Lesson 3 -- Analyzing Your Network
 
-### Lesson 2.1: Clustering with igraph
+### Lesson 3.1: Clustering with igraph
 Date posted: 07 May 2020  
 Author(s): Dr. Joy Buongiorno  
 Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
 
  * An introduction to network clustering with the igraph package in R
 
-[Content]() | [Video presentation](https://www.youtube.com/watch?v=cs27VeTzrtU&feature=youtu.be)
+[Content](https://biovcnet.github.io/_pages/NetworkScience_igraphcluster) | [Video presentation](https://www.youtube.com/watch?v=cs27VeTzrtU&feature=youtu.be)
 
 Primary tools/programs used:  
 - [igraph](https://igraph.org/r/)
