@@ -1,12 +1,13 @@
 ## Suggested prerequisites for this topic
 
 * [Some familiarity with R](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-R)
-* For Lesson 1 & 2 - a familiarity with 16S rRNA gene amplicon datasets (Not Required for Lessons 3+)
+* For Lesson 1 - a familiarity with 16S rRNA gene amplicon datasets (Not Required for Lessons 2+)
 
 # Overview
 
 * **[Lesson 1](#lesson-1----building-a-network-from-abundance-data)**: Building a network from abundance data
 * **[Lesson 2](#lesson-2----visualizing-your-network)**: Visualizing Your Network
+* **[Lesson 3](#lesson-3----analyzing-your-network)**: Visualizing Your Network
 
 # Lessons
 ## Lesson 1 -- Building a network from abundance data
@@ -69,6 +70,20 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
 [Content](https://biovcnet.github.io/_pages/NetworkScience_igraphviz) | [Video presentation](https://youtu.be/o81EAeW5yuU)
 
 Primary tools/programs used:
+- [igraph](https://igraph.org/r/)
+
+## Lesson 3 -- Analyzing Your Network
+
+### Lesson 2.1: Clustering with igraph
+Date posted: 07 May 2020  
+Author(s): Dr. Joy Buongiorno  
+Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
+
+ * An introduction to network clustering with the igraph package in R
+
+[Content]() | [Video presentation](https://www.youtube.com/watch?v=cs27VeTzrtU&feature=youtu.be)
+
+Primary tools/programs used:  
 - [igraph](https://igraph.org/r/)
 
 # Extended Resources and Publications
