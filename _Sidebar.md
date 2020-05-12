@@ -8,6 +8,7 @@
   * [**Transcriptomics**](TOPIC%3A-Transcriptomics)
   * [**Networks**](TOPIC%3A-Networks)
   * [**Python**](TOPIC%3A-Python)
+  * [**Population genetics and comparative genomics**](TOPIC%3A-Pop-gene-&-comparative-genomics)
   * [**Reproducibility Challenge**](https://alexanderlabwhoi.github.io/BVCNReproducibility/intro.html)
 * [**Infrastructure Used**](infrastructure-used)
   * [**Jupyter**](Infrastructure%3A-Jupyter)
