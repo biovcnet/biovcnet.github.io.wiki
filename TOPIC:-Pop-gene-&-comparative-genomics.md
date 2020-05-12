@@ -1,0 +1,42 @@
+## Suggested prerequisites for this topic
+* [A working Unix environment](https://github.com/biovcnet/biovcnet.github.io/wiki/1.-Setting-up-a-local-Linux-(or-Unix)-environment) (though practice environments are available for lessons below)
+* [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-Unix)
+
+# Overview
+
+* **[Lesson 1](#lesson-1-----comparative-genomics-using-dnds)**: Comparative Genomics using dN/dS
+
+# Lessons
+## Lesson 1 --  Comparative Genomics using dN/dS
+### Introductory material
+Date posted:  12 May 2020  
+Author(s):  Arkadiy Garber  
+Instructor(s):  Arkadiy Garber
+* Synonymous vs. nonsynonymous mutations:
+   * Estimating selection using dN/dS
+   * Limitations of dN/dS
+
+[Content](https://github.com/biovcnet/topic-pop-gen-and-comparative-genomics/tree/master/Lesson-1) | [Video presentation](https://www.youtube.com/watch?v=NtFuHFp0xB4)
+
+### Interactive material
+Date posted:  12 May 2020  
+Author(s):  Arkadiy Garber  
+Instructor(s):  Arkadiy Garber
+
+* Introduction to PAML
+   * PAML programs
+   * Input and output files
+   * Making a codon alignment
+   * The codeml.ctl file
+   * Running codeml
+
+[Content](https://github.com/biovcnet/topic-pop-gen-and-comparative-genomics/tree/master/Lesson-1) | [Video presentation](https://www.youtube.com/watch?v=stjJHfQ51sA) | [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/biovcnet/bvcn-binder-paml/master?urlpath=lab)
+
+Primary tools/programs used:
+* [PAML](http://abacus.gene.ucl.ac.uk/software/paml.html) 
+    
+
+---
+
+
+# Extended resources and publications
