@@ -10,7 +10,8 @@ Otherwise, see:
 # Overview
 
 * **[Lesson 1](#lesson-1----introduction-to-python)**: Introduction to Python
-* **[Lesson 2](#lesson-2----data-types)**: Python Data types
+* **[Lesson 2](#lesson-2----immutable-data-types)**: Immutable Data types
+* **[Lesson 3](#lesson-3----mutable-data-types)**: Mutable Data types
 
 ---
 
@@ -34,7 +35,9 @@ Instructor(s):  Ashley B. Cohen
 
 [Content](https://github.com/biovcnet/python/tree/master/Lesson1) | [Video presentation](https://www.youtube.com/watch?v=W5hliBhojUQ&list=PL4K-daRUS2A8bx-w8KPfOLb9--DPZhxoy&index=2) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/pythonBinderContent/master?urlpath=lab)
 
-## Lesson 2 -- Data types
+---
+
+## Lesson 2 -- Immutable Data types
 
 ### Introductory material
 Date posted:  30 April 2020
@@ -53,17 +56,25 @@ Instructor(s):  Dr. Ben Tully
 
 [Content](https://github.com/biovcnet/python/tree/master/Lesson2) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/pythonBinderContent-L2/master?urlpath=lab)
 
-## Lesson 3 -- Mutable data types
+---
 
-**TBD**
+## Lesson 3 -- Mutable Data types
 
-## Lesson 4 --  Data Structures
+### Interactive material
+### Part 1 - Strings and Lists 
+Date posted:  12 May 2020  
+Author(s):  Ashley Cohen   
+Instructor(s):  Ashley Cohen   
 
-**TBD**
+[Content](https://github.com/biovcnet/python/tree/master/Lesson3) | [Video Presentation](https://youtu.be/l5sMY28Sss0) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/pythonBinderContent-L2/master?urlpath=lab)
 
-## Lesson 5 -- Loop Structures and user input/output
+### Interactive material
+### Part 2 - Dictionaries 
+Date posted:  12 May 2020  
+Author(s):  Dr. Ben Tully   
+Instructor(s):  Dr. Ben Tully   
 
-**TBD**
+[Content](https://github.com/biovcnet/python/tree/master/Lesson3) | [Video Presentation](https://youtu.be/fqW9y-UGoUY) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/pythonBinderContent-L2/master?urlpath=lab)
 
 # **Extended Resources and Publications**
 
