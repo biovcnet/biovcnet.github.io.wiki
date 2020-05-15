@@ -12,6 +12,7 @@ Otherwise, see:
 * **[Lesson 1](#lesson-1----introduction-to-python)**: Introduction to Python
 * **[Lesson 2](#lesson-2----immutable-data-types)**: Immutable Data types
 * **[Lesson 3](#lesson-3----mutable-data-types)**: Mutable Data types
+* **[Lesson 4](#Lesson-4----Live-Coding-Demo-1)**: Live Coding Demo 1
 
 ---
 
@@ -75,6 +76,21 @@ Author(s):  Dr. Ben Tully
 Instructor(s):  Dr. Ben Tully   
 
 [Content](https://github.com/biovcnet/python/tree/master/Lesson3) | [Video Presentation](https://youtu.be/fqW9y-UGoUY) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/pythonBinderContent-L2/master?urlpath=lab)
+
+---
+
+## Lesson 4 -- Live Coding Demo 1
+
+### Interactive material
+### Parsing the header line of a FASTA file 
+Date posted:  12 May 2020  
+Author(s):  Ashley Cohen   
+Instructor(s):  Ashley Cohen   
+
+[Content](https://github.com/biovcnet/python/tree/master/Lesson4LiveDemo) | [Video Presentation](https://youtu.be/gTQSRuYdIzA) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/pythonL4LiveDemo/master?urlpath=lab)
+
+---
+
 
 # **Extended Resources and Publications**
 
