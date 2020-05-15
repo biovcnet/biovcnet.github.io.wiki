@@ -7,7 +7,7 @@
 
 * **[Lesson 1](#lesson-1----building-a-network-from-abundance-data)**: Building a network from abundance data
 * **[Lesson 2](#lesson-2----visualizing-your-network)**: Visualizing Your Network
-* **[Lesson 3](#lesson-3----analyzing-your-network)**: Visualizing Your Network
+* **[Lesson 3](#lesson-3----analyzing-your-network)**: Analyzing Your Network
 
 # Lessons
 ## Lesson 1 -- Building a network from abundance data
