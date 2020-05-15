@@ -8,6 +8,7 @@
 * **[Lesson 2](#lesson-2----taxonomic-classification-using-k-mers)**: Taxonomic classification using k-mers
 * **[Lesson 3](#lesson-3----taxonomic-classification-using-minhash-sketches)**: Taxonomic Classification using MinHash sketches
 * **[Lesson 4](#lesson-4----read-mapping-and-read-taxonomic-classification)**: Read mapping and read taxonomic classification
+* **[Lesson 5](#lesson-5----genome-and-metagenome-assembly)**: Genome and Metagenome Assembly
 
 # Lessons
 ## Lesson 1 --  What is metagenomics?
@@ -136,6 +137,27 @@ Instructor(s):  Dr. Ella Sieradzki
 Primary tools/programs used:
 * [Kaiju](http://kaiju.binf.ku.dk/)
 * [Centrifuge](https://ccb.jhu.edu/software/centrifuge/manual.shtml)
+
+---
+
+## Lesson 5 -- Genome and Metagenome Assembly
+
+### Introductory material
+Date posted:  14 May 2020  
+Author(s):  Dr. Eric Collins  
+Instructor(s):  Dr. Eric Collins  
+
+* Considerations for approaching assembly and necessary coverage
+* Differences between assembler types  
+
+[Content](https://github.com/biovcnet/topic-metagenomics/blob/master/Lesson-5/Metagenomics_Lesson_5_Assembly.pdf) | [Video presentation](https://youtu.be/Fr66vvLlJiU)
+
+### Interactive material -- Isolate Genome Assembly with SPAdes
+Date posted:  14 May 2020  
+Author(s):  Dr. Eric Collins  
+Instructor(s):  Dr. Eric Collins  
+
+[Bash Script](https://github.com/biovcnet/topic-metagenomics/blob/master/Lesson-5/Demo5.1_spades.sh) | [Video presentation](https://youtu.be/DO7X9bWi684) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-assembly/master?urlpath=lab)
 
 ---
 
