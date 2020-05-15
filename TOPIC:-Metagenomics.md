@@ -144,7 +144,7 @@ Primary tools/programs used:
 
 ### Introductory material
 Date posted:  14 May 2020  
-Author(s):  Dr. Eric Collins  
+Author(s):  Dr. Eric Collins and Dr. Ben Tully
 Instructor(s):  Dr. Eric Collins  
 
 * Considerations for approaching assembly and necessary coverage
