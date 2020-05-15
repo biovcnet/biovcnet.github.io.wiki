@@ -83,7 +83,7 @@ Instructor(s):  Dr. Ben Tully
 
 ### Interactive material
 ### Parsing the header line of a FASTA file 
-Date posted:  12 May 2020  
+Date posted:  14 May 2020  
 Author(s):  Ashley Cohen   
 Instructor(s):  Ashley Cohen   
 
