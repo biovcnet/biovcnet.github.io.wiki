@@ -43,6 +43,22 @@ Primary tools/programs used:
 
 - ["Sparse and Compositionally Robust Inference of Microbial Ecological Networks"](https://doi.org/10.1371/journal.pcbi.1004226)
 
+### Lesson 1.3: Building Time-Lagged Networks (From Time-Series Data)
+Date posted: 09 April 2020  
+Author(s): Dr. Jacob A. Cram  
+Instructor(s): Dr. Jacob A. Cram 
+
+* Building time-lagged networks in R (no LSA/eLSA needed)
+* Correcting for compositionality with SparCC when building time-lagged networks
+
+[Content](https://biovcnet.github.io/_pages/NetworkScience_timelag.nb) | [Video presentation](https://youtu.be/ZzSU2VDBGAc)
+
+Primary tools/programs used:
+
+- [SparCC](https://doi.org/10.1371/journal.pcbi.1002687)
+- [igraph](https://igraph.org/r/)
+
+
 ---
 
 ## Lesson 2 -- Visualizing Your Network
