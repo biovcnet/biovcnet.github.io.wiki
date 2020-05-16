@@ -40,3 +40,13 @@ Primary tools/programs used:
 
 
 # Extended resources and publications
+
+### Pop Gen In R
+* Lots of tutorials, especially for SNP data: [Population Genetics in R](https://popgen.nescent.org/index.html)
+* Again, another set of intro tutorials that look nice: [Population genetics and genomics in R](https://grunwaldlab.github.io/Population_Genetics_in_R/index.html)
+* [pegas](https://www.ncbi.nlm.nih.gov/pubmed/20080509)
+* [popgenome]()
+* For the MK test: [iMKT](https://imkt.uab.cat/rpackage.html)
+
+### Useful Papers
+* [Practical Approaches for Detecting Selection in Microbial Genomes](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1004739&type=printable)
