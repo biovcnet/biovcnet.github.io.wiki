@@ -52,5 +52,5 @@ Primary tools/programs used:
 * [Practical Approaches for Detecting Selection in Microbial Genomes](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1004739&type=printable)
 
 ### Textbooks/Lecture Notes
-* Free: [Population and Quantitative Genetics](https://github.com/cooplab/popgen-notes)
+* Free: [Population and Quantitative Genetics by Graham Coop](https://github.com/cooplab/popgen-notes)
 * Not Free (but very good, instructor's pick): [Molecular Population Genetics by Matt Hahn](https://global.oup.com/academic/product/molecular-population-genetics-9780878939657?cc=us&lang=en&)
