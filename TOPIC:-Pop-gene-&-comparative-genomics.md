@@ -53,5 +53,7 @@ Primary tools/programs used:
 
 ### Textbooks/Lecture Notes
 * Free: [Population and Quantitative Genetics by Graham Coop](https://github.com/cooplab/popgen-notes)
-* Not Free (but very good, instructor's pick): [Molecular Population Genetics by Matt Hahn](https://global.oup.com/academic/product/molecular-population-genetics-9780878939657?cc=us&lang=en&)
-(there are many good/short popgen textbooks, e.g., [by Gillespie](https://www.amazon.com/Population-Genetics-John-H-Gillespie/dp/0801880092), the two above are just two good ones with a nice focus on practical considerations)
+* Not Free (but very good, instructor's pick): [Molecular Population Genetics by Matt Hahn]  
+
+*(https://global.oup.com/academic/product/molecular-population-genetics-9780878939657?cc=us&lang=en&)
+(there are many good/short popgen textbooks, e.g., [by Gillespie](https://www.amazon.com/Population-Genetics-John-H-Gillespie/dp/0801880092), the two above are just two good ones with a nice focus on practical considerations)*
