@@ -10,7 +10,7 @@
 * **[Lesson 3](#lesson-3----introduction-to-tidyverse)**: Introduction to Tidyverse
 * **[Lesson 4](#Lesson-4----Dealing-with-NA)**: Dealing with NA
 * **[Lesson 5](#Lesson-5----Introduction-to-Plotting-in-R)**: Introduction to Plotting
-* **[Lesson 6](#Lesson-6----Plotting-&-Data-Wrangling-Part-II)**: Plotting & Data Wrangling Part II
+* **[Lesson 6](#lesson-6----plotting--data-wrangling-part-ii)**: Plotting & Data Wrangling Part II
 
 # Lessons
 
@@ -107,9 +107,9 @@ Instructor(s): Dr. Ella Sieradzki
 ## Lesson 6 -- Plotting & Data Wrangling Part II
 
 ### Interactive material
-Date posted: 13 May 2020  
-Author(s): Dr. Sarah Hu
-Instructor(s): Dr. Sarah Hu
+Date posted: 14 May 2020  
+Author(s): Dr. Sarah Hu  
+Instructor(s): Dr. Sarah Hu  
 * Bar plots and box plots with ggplot2
 * Plot annotations (e.g., colors, axis labels, etc.)
 * Tidyverse data wrangling review
