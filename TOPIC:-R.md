@@ -10,7 +10,7 @@
 * **[Lesson 3](#lesson-3----introduction-to-tidyverse)**: Introduction to Tidyverse
 * **[Lesson 4](#Lesson-4----Dealing-with-NA)**: Dealing with NA
 * **[Lesson 5](#Lesson-5----Introduction-to-Plotting-in-R)**: Introduction to Plotting
-
+* **[Lesson 6](#Lesson-6----Plotting-&-Data-Wrangling-Part-II)**: Plotting & Data Wrangling Part II
 
 # Lessons
 
@@ -90,6 +90,8 @@ Instructor(s): Dr. Philip Leftwich
 
 [Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-4) | [Video presentation](https://youtu.be/iTS5OEqt6M8)
 
+---
+
 ## Lesson 5 -- Introduction to Plotting in R
 
 ### Interactive material
@@ -100,6 +102,21 @@ Instructor(s): Dr. Ella Sieradzki
 
 [Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-5) | [Video presentation](https://youtu.be/uv972TDRflI)
 
+---
+
+## Lesson 6 -- Plotting & Data Wrangling Part II
+
+### Interactive material
+Date posted: 13 May 2020  
+Author(s): Dr. Sarah Hu
+Instructor(s): Dr. Sarah Hu
+* Bar plots and box plots with ggplot2
+* Plot annotations (e.g., colors, axis labels, etc.)
+* Tidyverse data wrangling review
+* Long-format data frame
+* Making a taxonomy bar plot
+
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-6) | [Video presentation](https://www.youtube.com/watch?v=Ot8helWh2uM&feature=youtu.be)
 
 
 # Extended Resources and Publications
