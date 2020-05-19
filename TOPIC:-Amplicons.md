@@ -71,7 +71,7 @@ Discussion of particular questions can be found at the following times in the le
 ## Lesson 3 -- Pipelines for 16S rRNA Analyses *under development*
 
 ### Lesson 3a -- QIIME2 + DADA2
-**For this Lesson you will need a [Cyverse account and run the JupyterLab+QIIME2 app in VICE/ Discovery Environment](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/setting.up.md)**
+**For this Lesson you will need a [Cyverse account and the JupyterLab+QIIME2 app in VICE/ Discovery Environment](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/setting.up.md)**
 
 Date posted:   
 Author(s): Dr. Liz Suter  
