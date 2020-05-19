@@ -31,8 +31,8 @@ Instructor(s):  Dr. Liz Suter and Dr. Sarah Hu
 
 ### Coffee Hour
 Date posted: 15 April 2020  
-Author(s): Dr. Liz Suter, Dr. Ben Tully, Dr. Mike Lee, Dr. Ella Sieradzki, Dr. Chris Trivedi  
-Instructor(s):  Dr. Liz Suter, Dr. Ben Tully, Dr. Mike Lee, Dr. Ella Sieradzki, Dr. Chris Trivedi  
+Author(s): Dr. Liz Suter, Dr. Ben Tully, Dr. Mike Lee, Dr. Ella Sieradzki, Dr. Chris Trivedi, Dr. Sarah Hu
+Instructor(s):  Dr. Liz Suter, Dr. Ben Tully, Dr. Mike Lee, Dr. Ella Sieradzki, Dr. Chris Trivedi, Dr. Sarah Hu
 
 An informal discussion among instructors about topics such as:  
 
