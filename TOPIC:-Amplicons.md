@@ -2,6 +2,7 @@
 
 * [Experience with R](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-R)
 * [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/2.-Using-the-Command-line)
+* [Setting Up Qiime2 in Cyverse](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/setting.up.md)
 
 
 # Overview
@@ -64,6 +65,18 @@ Discussion of particular questions can be found at the following times in the le
 	* [Zenodo](https://zenodo.org/)
 	* [OSF](https://osf.io/)
 * [How do you treat your count tables to account for the way that high throughput sequencing ‘collects’ data (ie. as relative abundances rather than absolute counts)?](https://youtu.be/egkCswqQMWM?t=2908)
+
+---
+**For this Lesson you will need a [Cyverse account with Qiime2 JupyterLab in VICE](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/setting.up.md)**
+
+## Lesson 3 -- Qiime2 Amplicon Analysis
+
+### Introductory Material
+Date posted:   
+Author(s): Dr. Liz Suter  
+Instructor(s):  Dr. Liz Suter
+
+---
 
 
 # Extended Resources and Publications
