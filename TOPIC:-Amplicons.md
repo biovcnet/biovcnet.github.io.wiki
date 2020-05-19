@@ -2,7 +2,7 @@
 
 * [Experience with R](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-R)
 * [Experience with the command line](https://github.com/biovcnet/biovcnet.github.io/wiki/2.-Using-the-Command-line)
-* [Setting Up Qiime2 in Cyverse](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/setting.up.md) | [Video tutorial]()
+* [Setting Up Qiime2 in Cyverse](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/setting.up.md) | [Video tutorial](https://youtu.be/zNdho4gwZ9M)
 
 
 # Overview
