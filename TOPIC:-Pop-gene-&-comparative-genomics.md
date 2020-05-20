@@ -11,7 +11,7 @@
 ### Introductory material
 Date posted:  12 May 2020  
 Author(s):  Arkadiy Garber  
-Instructor(s):  Arkadiy Garber
+Instructor(s):  Arkadiy Garber and Jake L. Weissman
 * Synonymous vs. nonsynonymous mutations:
    * Estimating selection using dN/dS
    * Limitations of dN/dS
@@ -37,6 +37,19 @@ Primary tools/programs used:
     
 
 ---
+
+## Lesson 2 --  An Extremely Brief Introduction to the McDonald-Kreitman Test for Selection
+### Introductory material
+Date posted:  20 May 2020  
+Author(s):  Jake L. Weissman  
+Instructor(s):  Jake L. Weissman  and Arkadiy Garber
+* Why the MK-Test?
+* Intuition behind the test
+* Running the test on a large set of genes from Listeria monocytogenes
+[Slides](https://github.com/biovcnet/topic-pop-gen-and-comparative-genomics/blob/master/Lesson-2/TeX/lesson-mkt.pdf) | [Tutorial](https://biovcnet.github.io/_pages/lesson-mktest) | [Video presentation]()
+
+
+
 
 
 # Extended resources and publications
