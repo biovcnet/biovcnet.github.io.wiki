@@ -71,7 +71,7 @@ Instructor(s): Dr. Benjamin Tully
 ---
 
 # Lesson 2 -- An introduction to Conda
-Date posted: XX May 2020  
+Date posted: 9 May 2020  
 Author(s): Dr. Michael D. Lee  
 Instructor(s): Dr. Benjamin Tully  
 
