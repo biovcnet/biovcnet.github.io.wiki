@@ -5,6 +5,7 @@
 # Overview
 
 * **[Lesson 1](#lesson-1-----comparative-genomics-using-dnds)**: Comparative Genomics using dN/dS
+* **[Lesson 2](#lesson-2-----An-Extremely-Brief-Introduction-to-the-McDonald-Kreitman-Test-for-Selection)**: An Extremely Brief Introduction to the McDonald-Kreitman Test for Selection
 
 # Lessons
 ## Lesson 1 --  Comparative Genomics using dN/dS
