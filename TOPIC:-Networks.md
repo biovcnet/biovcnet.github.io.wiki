@@ -113,7 +113,7 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
  * Barabasi-Albert Algorithm
  * Stochastic Block Models
 
-[Content](https://biovcnet.github.io/_pages/NetworkScience_randomnetworks) | [Video presentation]()
+[Content](https://biovcnet.github.io/_pages/NetworkScience_randomnetworks) | [Video presentation](https://www.youtube.com/watch?v=7awE4UfHWoo)
 
 Primary tools/programs used:  
 - [igraph](https://igraph.org/r/)
