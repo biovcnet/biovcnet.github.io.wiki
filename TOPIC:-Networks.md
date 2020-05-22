@@ -102,6 +102,23 @@ Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
 Primary tools/programs used:  
 - [igraph](https://igraph.org/r/)
 
+### Lesson 3.2: Random Network Models
+Date posted:  
+Author(s): Dr. Jake L. Weissman 
+Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
+
+ * An introduction to random network models
+ * Degree distributions
+ * Erdos-Reyni Networks
+ * Barabasi-Albert Algorithm
+ * Stochastic Block Models
+
+[Content](https://biovcnet.github.io/_pages/NetworkScience_randomnetworks) | [Video presentation]()
+
+Primary tools/programs used:  
+- [igraph](https://igraph.org/r/)
+- [randnet](https://cran.r-project.org/web/packages/randnet/index.html)
+
 # Extended Resources and Publications
 * Course: [Understanding and Exploring Network Epidemiology in the Time of Coronavirus](http://www.combine.umd.edu/network-epidemiology/)
 * Textbook (free):[Network Science by Barabasi](http://networksciencebook.com/)
