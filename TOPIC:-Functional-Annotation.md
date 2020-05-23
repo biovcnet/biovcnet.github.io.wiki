@@ -8,6 +8,7 @@
 * **[Lesson 3](#Lesson-3----Function-from-position-sensitive-models)**: Function from position-sensitive models
 * **[Lesson 4](#Lesson-4----HMM-based-annotation---FeGene-Introduction)**: HMM-based annotation - FeGene Introduction
 * **[Lesson 5](#Lesson-5----Targeted-HMM-based-annotation)**: Targeted HMM-based annotation
+* **[Lesson 6](#Lesson-6----Kyoto-Encyclopedia-of-Genes-and-Genomes---KEGG)**: Kyoto Encyclopedia of Genes and Genomes - KEGG
 
 # Lessons
 ## Lesson 1 -- How to predict open reading frames on DNA
@@ -140,6 +141,31 @@ Instructor(s): Arkadiy Garber
 * Designing and calibrating custom HMM profiles
 
 [Content](https://github.com/biovcnet/topic-functional-annotation/tree/master/Lesson-5#walkthrough-1) | [Video presentation](https://www.youtube.com/watch?v=LKX678JzRfU) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/bvcn-binder-hmmgenie/master?urlpath=lab)  
+
+---
+
+## Lesson 6 -- Kyoto Encyclopedia of Genes and Genomes - KEGG 
+### Introductory material
+Date posted: 23 May 2020   
+Author(s): Arkadiy Garber and Dr. Ben Tully   
+Instructor(s): Arkadiy Garber and Dr. Ben Tully   
+* Introduction and interpreting KEGG pathways
+* Annotating proteins using BLASTKOALA, GHOSTKOALA, and KOFAMKOALA
+* Description of KEGG-Decoder
+
+[Content](https://github.com/biovcnet/topic-functional-annotation/blob/master/Lesson-6/Lesson-6-Annotation-with-KEGG.pdf) | [Video presentation](https://www.youtube.com/watch?v=TUjxP_8d-MY)
+
+### Interactive material
+### Tutorial: KEGG-Decoder
+Date posted: 23 May 2020   
+Author(s): Arkadiy Garber and Dr. Ben Tully   
+Instructor(s): Dr. Ben Tully   
+* Demonstration of MagicCave for using existing HMM profiles
+
+[Content](https://github.com/biovcnet/topic-functional-annotation/tree/master/Lesson-6) | [Video presentation](https://www.youtube.com/watch?v=zhvHgVkURwg) | [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/Arkadiy-Garber/bvcn-binder-kegg-koala/master?urlpath=lab)  
+
+Primary tools/programs used:
+ * [KEGG-Decoder](https://github.com/bjtully/BioData/tree/master/KEGGDecoder)
 
 ---
 
