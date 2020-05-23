@@ -13,6 +13,7 @@ Otherwise, see:
 * **[Lesson 2](#lesson-2----immutable-data-types)**: Immutable Data types
 * **[Lesson 3](#lesson-3----mutable-data-types)**: Mutable Data types
 * **[Lesson 4](#Lesson-4----Live-Coding-Demo-1)**: Live Coding Demo 1
+* **[Lesson 5](#Lesson-5----Live-Coding-Demo-2)**: Live Coding Demo 2
 
 ---
 
@@ -91,6 +92,17 @@ Instructor(s):  Ashley Cohen
 
 ---
 
+## Lesson 5 -- Live Coding Demo 2
+
+### Interactive material
+### Parsing the columns of the GenBank Assembly file 
+Date posted:  23 May 2020  
+Author(s):  Dr. Ben Tully   
+Instructor(s):  Dr. Ben Tully   
+
+[Content](https://github.com/biovcnet/python/tree/master/Lesson5LiveDemo) | [Video Presentation](https://youtu.be/gTQSRuYdIzA) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-lesson-5-live-code/master?urlpath=lab)
+
+---
 
 # **Extended Resources and Publications**
 
