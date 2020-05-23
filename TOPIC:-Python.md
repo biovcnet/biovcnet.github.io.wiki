@@ -100,7 +100,7 @@ Date posted:  23 May 2020
 Author(s):  Dr. Ben Tully   
 Instructor(s):  Dr. Ben Tully   
 
-[Content](https://github.com/biovcnet/python/tree/master/Lesson5LiveDemo) | [Video Presentation](https://youtu.be/gTQSRuYdIzA) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-lesson-5-live-code/master?urlpath=lab)
+[Content](https://github.com/biovcnet/python/tree/master/Lesson5LiveDemo) | [Video Presentation](https://youtu.be/wxZxad8gaFw) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-lesson-5-live-code/master?urlpath=lab)
 
 ---
 
