@@ -103,8 +103,8 @@ Primary tools/programs used:
 - [igraph](https://igraph.org/r/)
 
 ### Lesson 3.2: Random Network Models
-Date posted:  
-Author(s): Dr. Jake L. Weissman 
+Date posted: 22 May 2020  
+Author(s): Dr. Jake L. Weissman  
 Instructor(s): Dr. Joy Buongiorno, Dr. Jacob A. Cram, Dr. Jake L. Weissman
 
  * An introduction to random network models
