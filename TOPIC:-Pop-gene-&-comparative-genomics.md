@@ -48,7 +48,7 @@ Instructor(s):  Dr. Jake L. Weissman  and Arkadiy Garber
 * Intuition behind the test
 * Running the test on a large set of genes from Listeria monocytogenes
 
-[Slides](https://github.com/biovcnet/topic-pop-gen-and-comparative-genomics/blob/master/Lesson-2/TeX/lesson-mkt.pdf) | [Tutorial](https://biovcnet.github.io/_pages/lesson-mktest) | [Video presentation]()
+[Slides](https://github.com/biovcnet/topic-pop-gen-and-comparative-genomics/blob/master/Lesson-2/TeX/lesson-mkt.pdf) | [Tutorial](https://biovcnet.github.io/_pages/lesson-mktest) | [Video presentation](https://www.youtube.com/watch?v=73hhXirGP3k)
 
 
 
