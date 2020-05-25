@@ -9,6 +9,7 @@
 
 * **[Lesson 1](#lesson-1----introduction-to-amplicons)**: Introduction to Amplicons
 * **[Lesson 2](#lesson-2----a-longer-discussion-of-amplicons)**: A longer discussion of Amplicons
+* **[Lesson 3a](#lesson-3a----qiime2--dada2)**: Analyzing amplicon data with DADA2 in Qiime2
 
 
 # Lessons
@@ -73,10 +74,11 @@ Discussion of particular questions can be found at the following times in the le
 ### Lesson 3a -- QIIME2 + DADA2
 **For this Lesson you will need a [Cyverse account and the JupyterLab+QIIME2 app in VICE/ Discovery Environment](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/setting.up.md)**
 
-Date posted:   
+Date posted: 25 May 2020   
 Author(s): Dr. Liz Suter  
 Instructor(s):  Dr. Liz Suter
 
+[Content](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/analysis.md) | [Video presentation](https://youtu.be/2kvdLbbKcJc)
 ---
 
 
