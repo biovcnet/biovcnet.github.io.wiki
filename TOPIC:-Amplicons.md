@@ -77,8 +77,10 @@ Discussion of particular questions can be found at the following times in the le
 Date posted: 25 May 2020   
 Author(s): Dr. Liz Suter  
 Instructor(s):  Dr. Liz Suter
+* Example analysis of 16S rRNA amplicon data using DADA2 as implemented in Qiime2
 
 [Content](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/analysis.md) | [Video presentation](https://youtu.be/2kvdLbbKcJc)
+
 ---
 
 
