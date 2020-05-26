@@ -72,7 +72,10 @@ Discussion of particular questions can be found at the following times in the le
 ## Lesson 3 -- Pipelines for 16S rRNA Analyses *under development*
 
 ### Lesson 3a -- QIIME2 + DADA2
-**For this Lesson you will need a [Cyverse account and the JupyterLab+QIIME2 app in VICE/ Discovery Environment](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/setting.up.md)**
+**Prerequirements:**
+
+- [Prepare the Happy Belly data for QIIME2](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/organize.data.md)  
+- [Set up the Cyverse Discovery Environment](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/setting.up.md) | [Video](https://youtu.be/zNdho4gwZ9M)
 
 Date posted: 25 May 2020   
 Author(s): Dr. Liz Suter  
