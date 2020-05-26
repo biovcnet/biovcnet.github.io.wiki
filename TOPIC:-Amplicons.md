@@ -79,7 +79,7 @@ Author(s): Dr. Liz Suter
 Instructor(s):  Dr. Liz Suter
 * Example analysis of 16S rRNA amplicon data using DADA2 as implemented in Qiime2
 
-[Content](https://github.com/biovcnet/topic-amplicons/blob/master/Lesson03a/analysis.md) | [Video presentation](https://youtu.be/2kvdLbbKcJc)
+[Content](https://github.com/biovcnet/topic-amplicons/tree/master/Lesson03a) | [Video presentation](https://youtu.be/2kvdLbbKcJc)
 
 ---
 
