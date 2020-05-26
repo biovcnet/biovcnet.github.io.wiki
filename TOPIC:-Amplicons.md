@@ -69,7 +69,7 @@ Discussion of particular questions can be found at the following times in the le
 
 ---
 
-## Lesson 3 -- Pipelines for 16S rRNA Analyses *under development*
+## Lesson 3 -- Pipelines for 16S rRNA Analyses 
 
 ### Lesson 3a -- QIIME2 + DADA2
 **Prerequirements:**
