@@ -11,6 +11,7 @@
 * **[Lesson 4](#Lesson-4----Dealing-with-NA)**: Dealing with NA
 * **[Lesson 5](#Lesson-5----Introduction-to-Plotting-in-R)**: Introduction to Plotting
 * **[Lesson 6](#lesson-6----plotting--data-wrangling-part-ii)**: Plotting & Data Wrangling Part II
+* **[Lesson 7](#lesson-7----correlations-and-linear-models)**: Correlations and linear models
 
 # Lessons
 
@@ -118,6 +119,25 @@ Instructor(s): Dr. Sarah Hu
 
 [Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-6) | [Video presentation](https://www.youtube.com/watch?v=Ot8helWh2uM&feature=youtu.be)
 
+---
+
+## Lesson 7 -- Correlations and linear models
+
+### Interactive material Part 1
+Date posted: 26 May 2020  
+Author(s): Dr. Jacob Cram  
+Instructor(s): Dr. Jacob Cram  
+
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-7) | [Video presentation](https://youtu.be/_23Dw9klihY)
+
+### Interactive material Part 2
+Date posted: 6 June 2020  
+Author(s): Dr. Jacob Cram  
+Instructor(s): Dr. Jacob Cram  
+
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-7) | [Video presentation](https://youtu.be/NHkTz8coIco)
+
+---
 
 # Extended Resources and Publications
 * R cheatsheets for [base R](https://rstudio.com/wp-content/uploads/2016/05/base-r.pdf)
