@@ -105,7 +105,7 @@ Instructor(s):  Dr. Ben Tully
 
 ---
 
-## Lesson 5 -- Live Coding Demo 3
+## Lesson 6 -- Live Coding Demo 3
 
 ### Interactive material
 ### Aggregating taxon and combining OTU count data 
