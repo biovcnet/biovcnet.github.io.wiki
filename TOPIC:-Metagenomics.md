@@ -170,7 +170,7 @@ Author(s):  Dr. Daan Speth
 Instructor(s):  Dr. Daan Speth  
 
 * Introduction to the principles of metagenome binning
-* Highlighted tools: Metabat, Binsanity, DAS Tool
+* Highlighted tools: Metabat, BinSanity, DAS Tool
 * Discussion of alternative approaches for community deconvolution  
 
 [Content]() | [Video presentation](https://youtu.be/g4T1xwO9yvI)
@@ -181,6 +181,14 @@ Author(s):  Dr. Daan Speth
 Instructor(s):  Dr. Daan Speth  
 
 [Video presentation](https://youtu.be/q9U0uTFRsl4)
+
+Primary tools/programs used:
+* [MetaBat](https://bitbucket.org/berkeleylab/metabat/src/master/)
+    * [Citation](https://peerj.com/articles/7359/)
+* [BinSanity](https://github.com/edgraham/BinSanity/)
+    * [Citation](https://peerj.com/articles/3035/)
+* [DAS Tool](https://github.com/cmks/DAS_Tool)
+    * [Citation](https://www.nature.com/articles/s41564-018-0171-1)
 
 ---
 
