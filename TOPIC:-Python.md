@@ -14,6 +14,7 @@ Otherwise, see:
 * **[Lesson 3](#lesson-3----mutable-data-types)**: Mutable Data types
 * **[Lesson 4](#Lesson-4----Live-Coding-Demo-1)**: Live Coding Demo 1
 * **[Lesson 5](#Lesson-5----Live-Coding-Demo-2)**: Live Coding Demo 2
+* **[Lesson 6](#Lesson-6----Live-Coding-Demo-3)**: Live Coding Demo 3
 
 ---
 
@@ -101,6 +102,18 @@ Author(s):  Dr. Ben Tully
 Instructor(s):  Dr. Ben Tully   
 
 [Content](https://github.com/biovcnet/python/tree/master/Lesson5LiveDemo) | [Video Presentation](https://youtu.be/wxZxad8gaFw) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-lesson-5-live-code/master?urlpath=lab)
+
+---
+
+## Lesson 5 -- Live Coding Demo 3
+
+### Interactive material
+### Aggregating taxon and combining OTU count data 
+Date posted:  6 June 2020  
+Author(s):  Ashley Cohen   
+Instructor(s):  Ashley Cohen   
+
+[Content](https://github.com/biovcnet/python/tree/master/Lesson6LiveDemo) | [Video Presentation](https://youtu.be/B26-OqGGo0c) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-lesson-6-live-code/master?urlpath=lab)
 
 ---
 
