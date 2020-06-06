@@ -58,6 +58,20 @@ Primary tools/programs used:
 - [SparCC](https://doi.org/10.1371/journal.pcbi.1002687)
 - [igraph](https://igraph.org/r/)
 
+### Lesson 1.4: Extended Local Similarity Analysis Method for Time-Series
+Date posted: 6 June 2020  
+Author(s): Dr. Jacob A. Cram  
+Instructor(s): Dr. Jacob A. Cram 
+
+* Building time-lagged networks with eLSA
+
+[Video presentation](https://youtu.be/inCIU0deMoU)
+
+Primary tools/programs used:
+
+* [eLSA](https://bitbucket.org/charade/elsa/wiki/Home)
+    * [Citation](https://bmcsystbiol.biomedcentral.com/articles/10.1186/1752-0509-5-S2-S15)
+
 
 ---
 
