@@ -173,7 +173,7 @@ Instructor(s):  Dr. Daan Speth
 * Highlighted tools: Metabat, BinSanity, DAS Tool
 * Discussion of alternative approaches for community deconvolution  
 
-[Content]() | [Video presentation](https://youtu.be/g4T1xwO9yvI)
+[Content](https://github.com/biovcnet/topic-metagenomics/tree/master/Lesson-6) | [Video presentation](https://youtu.be/g4T1xwO9yvI)
 
 ### Demonstration -- Overview of tools used in binning
 Date posted:  6 June 2020  
