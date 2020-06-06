@@ -9,6 +9,7 @@
 * **[Lesson 3](#lesson-3----taxonomic-classification-using-minhash-sketches)**: Taxonomic Classification using MinHash sketches
 * **[Lesson 4](#lesson-4----read-mapping-and-read-taxonomic-classification)**: Read mapping and read taxonomic classification
 * **[Lesson 5](#lesson-5----genome-and-metagenome-assembly)**: Genome and Metagenome Assembly
+* **[Lesson 6](#lesson-6----binning-metagenome-assembled-genomes)**: Binning Metagenome-assembled Genomes
 
 # Lessons
 ## Lesson 1 --  What is metagenomics?
@@ -158,6 +159,28 @@ Author(s):  Dr. Eric Collins
 Instructor(s):  Dr. Eric Collins  
 
 [Bash Script](https://github.com/biovcnet/topic-metagenomics/blob/master/Lesson-5/Demo5.1_spades.sh) | [Video presentation](https://youtu.be/DO7X9bWi684) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-assembly/master?urlpath=lab)
+
+---
+
+## Lesson 6 -- Binning Metagenome-assembled Genomes
+
+### Introductory material
+Date posted:  6 June 2020  
+Author(s):  Dr. Daan Speth
+Instructor(s):  Dr. Daan Speth  
+
+* Introduction to the principles of metagenome binning
+* Highlighted tools: Metabat, Binsanity, DAS Tool
+* Discussion of alternative approaches for community deconvolution  
+
+[Content]() | [Video presentation](https://youtu.be/g4T1xwO9yvI)
+
+### Demonstration -- Overview of tools used in binning
+Date posted:  6 June 2020  
+Author(s):  Dr. Daan Speth  
+Instructor(s):  Dr. Daan Speth  
+
+[Video presentation](https://youtu.be/q9U0uTFRsl4)
 
 ---
 
