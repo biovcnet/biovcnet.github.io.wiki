@@ -84,7 +84,17 @@ Instructor(s):  Dr. Liz Suter
 
 [Content](https://github.com/biovcnet/topic-amplicons/tree/master/Lesson03a) | [Video presentation](https://youtu.be/2kvdLbbKcJc)
 
-### Lesson 3b -- *under development*
+### Lesson 3b -- RStudio + DADA2 (using DECIPHER for taxonomic classification)
+**Prerequirements:**
+
+- [Miniconda](https://docs.conda.io/en/latest/miniconda.html) (or Anaconda) in order to use cutadapt from the command line 
+
+Date posted: 7 June 2020    
+Author(s): Dr. Christopher Trivedi  
+Instructor(s):  Dr. Christopher Trivedi
+* DADA2 pipeline in RStudio using DECIPHER and idTaxa for taxonomy assignment
+
+[Content](https://github.com/biovcnet/topic-amplicons/tree/master/Lesson03b) | Video presentation (*coming soon*)
 
 ---
 
