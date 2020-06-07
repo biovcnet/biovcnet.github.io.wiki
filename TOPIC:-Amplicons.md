@@ -87,7 +87,7 @@ Instructor(s):  Dr. Liz Suter
 ### Lesson 3b -- RStudio + DADA2 (using DECIPHER for taxonomic classification)
 **Prerequirements:**
 
-- [Miniconda](https://docs.conda.io/en/latest/miniconda.html) (or Anaconda) in order to use cutadapt from the command line 
+- [Miniconda](https://docs.conda.io/en/latest/miniconda.html) in order to use cutadapt from the command line 
 
 Date posted: 7 June 2020    
 Author(s): Dr. Christopher Trivedi  
