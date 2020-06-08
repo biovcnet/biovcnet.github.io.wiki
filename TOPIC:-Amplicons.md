@@ -10,7 +10,7 @@
 * **[Lesson 1](#lesson-1----introduction-to-amplicons)**: Introduction to Amplicons
 * **[Lesson 2](#lesson-2----a-longer-discussion-of-amplicons)**: A longer discussion of Amplicons
 * **[Lesson 3a](#lesson-3a----qiime2--dada2)**: Analyzing amplicon data with DADA2 in Qiime2
-* **[Lesson 3b](#lesson-3b----rstudio--dada2-using-decipher-for-taxonomic-classification)**:RStudio + DADA2 using DECIPHER for taxonomic classification
+* **[Lesson 3b](#lesson-3b----rstudio--dada2-using-decipher-for-taxonomic-classification)**: RStudio + DADA2 using DECIPHER for taxonomic classification
 
 
 # Lessons
