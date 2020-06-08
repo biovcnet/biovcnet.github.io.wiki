@@ -10,6 +10,7 @@
 * **[Lesson 1](#lesson-1----introduction-to-amplicons)**: Introduction to Amplicons
 * **[Lesson 2](#lesson-2----a-longer-discussion-of-amplicons)**: A longer discussion of Amplicons
 * **[Lesson 3a](#lesson-3a----qiime2--dada2)**: Analyzing amplicon data with DADA2 in Qiime2
+* **[Lesson 3b](#lesson-3b----rstudio--dada2-using-decipher-for-taxonomic-classification)**:RStudio + DADA2 using DECIPHER for taxonomic classification
 
 
 # Lessons
@@ -94,7 +95,7 @@ Author(s): Dr. Christopher Trivedi
 Instructor(s):  Dr. Christopher Trivedi
 * DADA2 pipeline in RStudio using DECIPHER and idTaxa for taxonomy assignment
 
-[Content](https://github.com/biovcnet/topic-amplicons/tree/master/Lesson03b) | Video presentation (*coming soon*)
+[Content](https://github.com/biovcnet/topic-amplicons/tree/master/Lesson03b) | [Video presentation](https://youtu.be/NzHc8HFEtlw)
 
 ---
 
