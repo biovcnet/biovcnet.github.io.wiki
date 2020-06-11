@@ -6,7 +6,7 @@
 * **[Lesson 1](#Lesson-1----How-to-predict-open-reading-frames-on-DNA)**: How to predict open reading frames on DNA?
 * **[Lesson 2](#Lesson-2----Inferring-function-from-homologous-matches)**: Inferring function from homologous matches
 * **[Lesson 3](#Lesson-3----Function-from-position-sensitive-models)**: Function from position-sensitive models
-* **[Lesson 4](#Lesson-4----HMM-based-annotation---FeGene-Introduction)**: HMM-based annotation - FeGene Introduction
+* **[Lesson 4](#Lesson-4----HMM-based-annotation---FeGenie-Introduction)**: HMM-based annotation - FeGenie Introduction
 * **[Lesson 5](#Lesson-5----Targeted-HMM-based-annotation)**: Targeted HMM-based annotation
 * **[Lesson 6](#Lesson-6----Kyoto-Encyclopedia-of-Genes-and-Genomes---KEGG)**: Kyoto Encyclopedia of Genes and Genomes - KEGG
 
@@ -86,7 +86,7 @@ Primary tools/programs used:
 
 ---
 
-## Lesson 4 -- HMM-based annotation - FeGene Introduction 
+## Lesson 4 -- HMM-based annotation - FeGenie Introduction 
 ### Introductory material
 Date posted: 5 May 2020   
 Author(s): Arkadiy Garber   
