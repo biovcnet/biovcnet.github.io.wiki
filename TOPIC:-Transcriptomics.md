@@ -7,6 +7,7 @@
 
 * **[Lesson 1](#lesson-1----introduction-to-transcriptomics)**: Introduction to Transcriptomics
 * **[Lesson 2](#lesson-2----rrna-depletion-wet-lab-and-in-silico)**: rRNA depletion methods
+* **[Lesson 3](#lesson-3----read-counting-with-htseq-count)**: Read Counting with htseq-count
 
 # Lessons
 ## Lesson 1 -- Introduction to Transcriptomics
@@ -48,6 +49,40 @@ Instructor(s): Arkadiy Garber
 Date posted: 27 April 2020  
 Author(s): Arkadiy Garber  
 Instructor(s): Arkadiy Garber  
+
+[Video presentation](https://www.youtube.com/watch?v=AKWYVTga0Ug&list=PL4K-daRUS2A9kPIMSuEIOODwt5YK3OMuv&index=14) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-assembly/master?urlpath=lab)
+
+---
+
+## Lesson 3 -- Read counting with htseq-count
+
+### Introductory Material
+Date posted: 15 June 2020  
+Author(s): Arkadiy Garber  
+Instructor(s): Arkadiy Garber  
+
+* Generating count tables: where this is in the RNA seq pipeline
+* The HTSeq framework
+* comparison to other read counting tools
+
+[Content](https://github.com/biovcnet/topic-transcriptomics/blob/master/Lesson-3-slides.pdf) | [Video presentation](https://youtu.be/7A5IgfZd0rM)
+
+### Interactive material
+Date posted: 15 Juen 2020  
+Author(s): Arkadiy Garber  
+Instructor(s): Arkadiy Garber
+
+* htseq-count
+* read mapping paramaters
+* count table output
+
+[Content](https://github.com/biovcnet/bvcn-binder-htseq) | [Video presentation](https://www.youtube.com/watch?v=AKWYVTga0Ug&list=PL4K-daRUS2A9kPIMSuEIOODwt5YK3OMuv&index=14) | [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/biovcnet/bvcn-binder-htseq/master?urlpath=lab)
+
+Primary tools/programs used:
+* [htseq-count](https://htseq.readthedocs.io/en/release_0.11.1/count.html)
+    * [Citation](https://academic.oup.com/bioinformatics/article/31/2/166/2366196)
+
+---
 
 [Video presentation](https://www.youtube.com/watch?v=GreyzZ5J0xo&feature=youtu.be) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Arkadiy-Garber/bcvn-binder-sortmerna/master?urlpath=lab)
 
