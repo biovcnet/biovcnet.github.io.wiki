@@ -76,7 +76,7 @@ Instructor(s): Arkadiy Garber
 * read mapping paramaters
 * count table output
 
-[Content](https://github.com/biovcnet/bvcn-binder-htseq) | [Video presentation](https://youtu.be/3n0ncYz5TlM) | [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/biovcnet/bvcn-binder-htseq/master?urlpath=lab)
+[Content](https://github.com/biovcnet/bvcn-binder-htseq) | [Video presentation](https://youtu.be/3n0ncYz5TlM) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/bvcn-binder-htseq/master?urlpath=lab)
 
 Primary tools/programs used:
 * [htseq-count](https://htseq.readthedocs.io/en/release_0.11.1/count.html)
