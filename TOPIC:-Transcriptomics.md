@@ -76,16 +76,13 @@ Instructor(s): Arkadiy Garber
 * read mapping paramaters
 * count table output
 
-[Content](https://github.com/biovcnet/bvcn-binder-htseq) | [Video presentation](https://www.youtube.com/watch?v=AKWYVTga0Ug&list=PL4K-daRUS2A9kPIMSuEIOODwt5YK3OMuv&index=14) | [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/biovcnet/bvcn-binder-htseq/master?urlpath=lab)
+[Content](https://github.com/biovcnet/bvcn-binder-htseq) | [Video presentation](https://youtu.be/3n0ncYz5TlM) | [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/biovcnet/bvcn-binder-htseq/master?urlpath=lab)
 
 Primary tools/programs used:
 * [htseq-count](https://htseq.readthedocs.io/en/release_0.11.1/count.html)
     * [Citation](https://academic.oup.com/bioinformatics/article/31/2/166/2366196)
 
 ---
-
-[Video presentation](https://www.youtube.com/watch?v=GreyzZ5J0xo&feature=youtu.be) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Arkadiy-Garber/bcvn-binder-sortmerna/master?urlpath=lab)
-
 
 # Extended resources and publications
 * [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - FastQC is a quality control tool for high throughput sequence data. - [Citation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
