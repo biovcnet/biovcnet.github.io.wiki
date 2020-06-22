@@ -11,7 +11,7 @@
 * **[Lesson 2](#lesson-2----a-longer-discussion-of-amplicons)**: A longer discussion of Amplicons
 * **[Lesson 3a](#lesson-3a----qiime2--dada2)**: Analyzing amplicon data with DADA2 in Qiime2
 * **[Lesson 3b](#lesson-3b----rstudio--dada2-using-decipher-for-taxonomic-classification)**: RStudio + DADA2 using DECIPHER for taxonomic classification
-
+* **[Lesson 4](#lesson-4----preparing-output-from-amplicon-pipelines-for-analysis)**: Preparing Output from Amplicon Pipelines for Analysis
 
 # Lessons
 ## Lesson 1 -- Introduction to Amplicons
@@ -99,6 +99,24 @@ Instructor(s):  Dr. Christopher Trivedi
 
 ---
 
+## Lesson 4 -- Preparing Output from Amplicon Pipelines for Analysis
+
+### Demonstration
+Date posted:  22 June 2020  
+Author(s):  Dr. Liz Suter  
+Instructor(s):  Dr. Liz Suter  
+
+* Importing files into R
+* Removing contamination
+* Checking sequencing depth with rarefaction curves
+* Removing singletons
+* Normalization
+* Exporting formatted files from R
+
+[Content](https://github.com/biovcnet/topic-amplicons/tree/master/Lesson04) | [Video presentation](https://youtu.be/LJZn25EiHDo)
+
+
+---
 
 # Extended Resources and Publications
 * [QIIME2](https://qiime2.org/), [mothur](https://mothur.org/), [DADA2](https://benjjneb.github.io/dada2/index.html), [phyloseq](https://joey711.github.io/phyloseq/), and [vegan](https://cran.r-project.org/web/packages/vegan/vignettes/intro-vegan.pdf) documentation
