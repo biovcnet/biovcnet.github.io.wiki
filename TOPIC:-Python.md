@@ -15,6 +15,7 @@ Otherwise, see:
 * **[Lesson 4](#Lesson-4----Live-Coding-Demo-1)**: Live Coding Demo 1
 * **[Lesson 5](#Lesson-5----Live-Coding-Demo-2)**: Live Coding Demo 2
 * **[Lesson 6](#Lesson-6----Live-Coding-Demo-3)**: Live Coding Demo 3
+* **[Lesson 7](#lesson-7----introduction-to-pandas-dataframes): Introduction to Pandas dataframes
 
 ---
 
@@ -114,6 +115,19 @@ Author(s):  Ashley Cohen
 Instructor(s):  Ashley Cohen   
 
 [Content](https://github.com/biovcnet/python/tree/master/Lesson6LiveDemo) | [Video Presentation](https://youtu.be/B26-OqGGo0c) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-lesson-6-live-code/master?urlpath=lab)
+
+---
+
+## Lesson 7 -- Introduction to Pandas dataframes 
+
+### Interactive material 
+Date posted:  22 June 2020  
+Author(s):  Ashley Cohen   
+Instructor(s):  Ashley Cohen   
+
+* A library developed for handling multi-dimensional data sets, which are stored as DataFrame python objects
+
+[Content](https://github.com/biovcnet/python/tree/master/Lesson7Pandas) | [Video Presentation](https://youtu.be/B26-OqGGo0c) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-Lesson-7-BinderContent/master?urlpath=lab)
 
 ---
 
