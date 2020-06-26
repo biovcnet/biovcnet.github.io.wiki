@@ -12,6 +12,7 @@
 * **[Lesson 3a](#lesson-3a----qiime2--dada2)**: Analyzing amplicon data with DADA2 in Qiime2
 * **[Lesson 3b](#lesson-3b----rstudio--dada2-using-decipher-for-taxonomic-classification)**: RStudio + DADA2 using DECIPHER for taxonomic classification
 * **[Lesson 4](#lesson-4----preparing-output-from-amplicon-pipelines-for-analysis)**: Preparing Output from Amplicon Pipelines for Analysis
+* **[Lesson 5](#lesson-5----ordination-part-1)**: Ordinations Part 1 - Linked with [Lesson 8 in Topic R]()
 
 # Lessons
 ## Lesson 1 -- Introduction to Amplicons
@@ -115,6 +116,27 @@ Instructor(s):  Dr. Liz Suter
 
 [Content](https://github.com/biovcnet/topic-amplicons/tree/master/Lesson04) | [Video presentation](https://youtu.be/LJZn25EiHDo)
 
+
+---
+
+## Lesson 5 -- Ordination Part 1
+
+### Demonstration
+Date posted:  26 June 2020  
+Author(s):  Dr. Liz Suter  
+Instructor(s):  Dr. Liz Suter  
+
+* R crossover tutorial, see Topic R Lesson 8 for more
+* Using the output from Qiime2 analysis in Lesson 4
+* Import ASV table into phyloseq
+* Explore functionality of phyloseq: making tree, re-rooting tree, bar plot of taxa
+* Ordinations with phyloseq: PCoA, weighted UniFrac PCoA, NMDS
+
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-8) | [Video presentation](https://youtu.be/OHIL1TDLLt0)
+
+Primary tools/programs used:
+* [phyloseq](https://joey711.github.io/phyloseq/)
+   * [Citation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061217)
 
 ---
 
