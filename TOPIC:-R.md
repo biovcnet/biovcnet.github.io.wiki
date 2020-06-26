@@ -12,6 +12,7 @@
 * **[Lesson 5](#Lesson-5----Introduction-to-Plotting-in-R)**: Introduction to Plotting
 * **[Lesson 6](#lesson-6----plotting--data-wrangling-part-ii)**: Plotting & Data Wrangling Part II
 * **[Lesson 7](#lesson-7----correlations-and-linear-models)**: Correlations and linear models
+* **[Lesson 8](#lesson-8----ordination-part-1)**: Ordinations Part 1 - Linked with [Lesson 5 in Topic Amplicon](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-Amplicons#lesson-5----ordination-part-1)
 
 # Lessons
 
@@ -136,6 +137,27 @@ Author(s): Dr. Jacob Cram
 Instructor(s): Dr. Jacob Cram  
 
 [Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-7) | [Video presentation](https://youtu.be/NHkTz8coIco)
+
+---
+
+## Lesson 8 -- Ordination Part 1
+
+### Demonstration
+Date posted:  26 June 2020  
+Author(s):  Dr. Liz Suter  
+Instructor(s):  Dr. Liz Suter  
+
+* Amplicons crossover tutorial, see [Topic Amplicons Lesson 5](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-Amplicons#lesson-5----ordination-part-1) for more
+* Using the output from Qiime2 analysis in [Topic Amplicons Lesson 4](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-Amplicons#lesson-4----preparing-output-from-amplicon-pipelines-for-analysis)
+* Import ASV table into phyloseq
+* Explore functionality of phyloseq: making tree, re-rooting tree, bar plot of taxa
+* Ordinations with phyloseq: PCoA, weighted UniFrac PCoA, NMDS
+
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-8) | [Video presentation](https://youtu.be/OHIL1TDLLt0)
+
+Primary tools/programs used:
+* [phyloseq](https://joey711.github.io/phyloseq/)
+   * [Citation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061217)
 
 ---
 
