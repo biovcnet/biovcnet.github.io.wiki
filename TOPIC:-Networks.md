@@ -1,3 +1,5 @@
+**Code associated will all lessons can be found on the [github page](https://github.com/biovcnet/NetworkScienceIntroduction)**
+
 ## Suggested prerequisites for this topic
 
 * [Some familiarity with R](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-R)
