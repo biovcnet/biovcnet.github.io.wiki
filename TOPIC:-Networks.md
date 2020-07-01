@@ -144,4 +144,5 @@ Primary tools/programs used:
 * [Netsci Readings (somewhat more advanced)](https://wiki.santafe.edu/index.php/Background_Readings_CSSS19#Networks)
 * Tool: [Robust Regression with Compositional Covariates](https://arxiv.org/abs/1909.04990) (may be useful for building networks with non-compositional covariates such as environmental measurements)
 * [Power-law distributions in empirical data](https://arxiv.org/abs/0706.1062) and [companion page](http://tuvalu.santafe.edu/~aaronc/powerlaws/)
+* SFI Introductory Course on Networks: [Complexity Explorer](https://www.complexityexplorer.org/explore/resources/765-network-theory)
 * SFI Graduate Course on NetSci: [CSCI 5352](http://tuvalu.santafe.edu/~aaronc/courses/5352/)
