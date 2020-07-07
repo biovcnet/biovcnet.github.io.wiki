@@ -143,7 +143,7 @@ Instructor(s):  Ashley Cohen
 * filter the OTU table
 * Examine the abundances of OTUs in relationship to relevant categorical metadata
 
-[Content](https://github.com/biovcnet/python/tree/master/Lesson8Pandas2) | [Video Presentation](https://youtu.be/afNq7AyYpqo) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-Lesson8-bindercontent/master)
+[Content](https://github.com/biovcnet/python/tree/master/Lesson8Pandas2) | [Video Presentation](https://youtu.be/mQtO5wRUObs) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-Lesson8-bindercontent/master)
 
 ---
 
