@@ -16,7 +16,7 @@ Otherwise, see:
 * **[Lesson 5](#Lesson-5----Live-Coding-Demo-2)**: Live Coding Demo 2
 * **[Lesson 6](#Lesson-6----Live-Coding-Demo-3)**: Live Coding Demo 3
 * **[Lesson 7](#lesson-7----introduction-to-pandas-dataframes)**: Introduction to Pandas dataframes
-
+* **[Lesson 8](#lesson-8----pandas-dataframes-ii)**: Pandas dataframes II
 ---
 
 ## Lesson 1 -- Introduction to Python 
@@ -128,6 +128,22 @@ Instructor(s):  Ashley Cohen
 * A library developed for handling multi-dimensional data sets, which are stored as DataFrame python objects
 
 [Content](https://github.com/biovcnet/python/tree/master/Lesson7Pandas) | [Video Presentation](https://youtu.be/afNq7AyYpqo) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-Lesson-7-BinderContent/master?urlpath=lab)
+
+---
+
+## Lesson 8 -- Pandas dataframes II
+
+### Interactive material 
+Date posted:  7 July 2020  
+Author(s):  Ashley Cohen   
+Instructor(s):  Ashley Cohen   
+
+* clean up the metadata table
+* clean up the OTU table
+* filter the OTU table
+* Examine the abundances of OTUs in relationship to relevant categorical metadata
+
+[Content](https://github.com/biovcnet/python/tree/master/Lesson8Pandas2) | [Video Presentation](https://youtu.be/afNq7AyYpqo) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-Lesson8-bindercontent/master)
 
 ---
 
