@@ -12,7 +12,7 @@
 * **[Lesson 5](#Lesson-5----Introduction-to-Plotting-in-R)**: Introduction to Plotting
 * **[Lesson 6](#lesson-6----plotting--data-wrangling-part-ii)**: Plotting & Data Wrangling Part II
 * **[Lesson 7](#lesson-7----correlations-and-linear-models)**: Correlations and linear models
-* **[Lesson 8](#lesson-8----ordination)**: Ordination - Linked with [Lesson 5 in Topic Amplicon](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-Amplicons#lesson-5----ordination-part-1)
+* **[Lesson 8](#lesson-8----ordination)**: Ordination - Linked with [Lesson 5 in Topic Amplicon](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-Amplicons#lesson-5----ordination)
 
 # Lessons
 
@@ -168,7 +168,7 @@ Date posted:  7 July 2020
 Author(s):  Dr. Sarah Hu  
 Instructor(s):  Dr. Sarah Hu  
 
-[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-8b) | [Video presentation](https://youtu.be/OHIL1TDLLt0)
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-8b) | [Video presentation](https://youtu.be/lSgwJBPW88k)
 
 ---
 
