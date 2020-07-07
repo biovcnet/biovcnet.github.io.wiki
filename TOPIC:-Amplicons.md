@@ -12,7 +12,7 @@
 * **[Lesson 3a](#lesson-3a----qiime2--dada2)**: Analyzing amplicon data with DADA2 in Qiime2
 * **[Lesson 3b](#lesson-3b----rstudio--dada2-using-decipher-for-taxonomic-classification)**: RStudio + DADA2 using DECIPHER for taxonomic classification
 * **[Lesson 4](#lesson-4----preparing-output-from-amplicon-pipelines-for-analysis)**: Preparing Output from Amplicon Pipelines for Analysis
-* **[Lesson 5](#lesson-5----ordination-part-1)**: Ordinations Part 1 - Linked with [Lesson 8 in Topic R](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-R#lesson-8----ordination-part-1)
+* **[Lesson 5](#lesson-5----ordination-part-1)**: Ordination - Linked with [Lesson 8 in Topic R](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-R#lesson-8----ordination)
 
 # Lessons
 ## Lesson 1 -- Introduction to Amplicons
@@ -119,8 +119,9 @@ Instructor(s):  Dr. Liz Suter
 
 ---
 
-## Lesson 5 -- Ordination Part 1
+## Lesson 5 -- Ordination
 
+### Lesson 5a
 ### Demonstration
 Date posted:  26 June 2020  
 Author(s):  Dr. Liz Suter  
@@ -137,6 +138,16 @@ Instructor(s):  Dr. Liz Suter
 Primary tools/programs used:
 * [phyloseq](https://joey711.github.io/phyloseq/)
    * [Citation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061217)
+
+---
+
+### Lesson 5b - Part 2
+### Demonstration
+Date posted:  7 July 2020  
+Author(s):  Dr. Sarah Hu  
+Instructor(s):  Dr. Sarah Hu  
+
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-8b) | [Video presentation](https://youtu.be/lSgwJBPW88k)
 
 ---
 
