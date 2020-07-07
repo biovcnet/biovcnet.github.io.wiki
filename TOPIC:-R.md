@@ -12,7 +12,7 @@
 * **[Lesson 5](#Lesson-5----Introduction-to-Plotting-in-R)**: Introduction to Plotting
 * **[Lesson 6](#lesson-6----plotting--data-wrangling-part-ii)**: Plotting & Data Wrangling Part II
 * **[Lesson 7](#lesson-7----correlations-and-linear-models)**: Correlations and linear models
-* **[Lesson 8](#lesson-8----ordination-part-1)**: Ordinations Part 1 - Linked with [Lesson 5 in Topic Amplicon](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-Amplicons#lesson-5----ordination-part-1)
+* **[Lesson 8](#lesson-8----ordination)**: Ordination - Linked with [Lesson 5 in Topic Amplicon](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC:-Amplicons#lesson-5----ordination-part-1)
 
 # Lessons
 
@@ -140,8 +140,9 @@ Instructor(s): Dr. Jacob Cram
 
 ---
 
-## Lesson 8 -- Ordination Part 1
+## Lesson 8 -- Ordination
 
+### Lesson 8a - Part 1
 ### Demonstration
 Date posted:  26 June 2020  
 Author(s):  Dr. Liz Suter  
@@ -158,6 +159,16 @@ Instructor(s):  Dr. Liz Suter
 Primary tools/programs used:
 * [phyloseq](https://joey711.github.io/phyloseq/)
    * [Citation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061217)
+
+---
+
+### Lesson 8b - Part 2
+### Demonstration
+Date posted:  7 July 2020  
+Author(s):  Dr. Sarah Hu  
+Instructor(s):  Dr. Sarah Hu  
+
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-8b) | [Video presentation](https://youtu.be/OHIL1TDLLt0)
 
 ---
 
