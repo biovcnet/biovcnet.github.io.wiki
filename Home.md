@@ -18,6 +18,7 @@ Also, please take note of our in-progress [BVCN Zotero collection](https://www.z
   * [Functional Annotation](TOPIC%3A-Functional-Annotation)
   * [Transcriptomics](TOPIC%3A-Transcriptomics)
   * [Networks](TOPIC%3A-Networks)
+  * [Population Genetics and Comparative Genomics](TOPIC%3A-Pop-gene-&-comparative-genomics)
   * [Python](TOPIC%3A-Python)
   * [Reproducibility Challenge](https://alexanderlabwhoi.github.io/BVCNReproducibility/intro.html)
 * [**Infrastructure Used**](infrastructure-used)
