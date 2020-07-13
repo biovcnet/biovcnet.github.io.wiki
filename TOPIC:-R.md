@@ -142,7 +142,7 @@ Instructor(s): Dr. Jacob Cram
 
 ## Lesson 8 -- Ordination
 
-### Lesson 8a - Part 1
+### Lesson 8a
 ### Demonstration
 Date posted:  26 June 2020  
 Author(s):  Dr. Liz Suter  
@@ -162,7 +162,7 @@ Primary tools/programs used:
 
 ---
 
-### Lesson 8b - Part 2
+### Lesson 8b
 ### Demonstration
 Date posted:  7 July 2020  
 Author(s):  Dr. Sarah Hu  
