@@ -141,7 +141,7 @@ Primary tools/programs used:
 
 ---
 
-### Lesson 5b - Part 2
+### Lesson 5b
 ### Demonstration
 Date posted:  7 July 2020  
 Author(s):  Dr. Sarah Hu  
