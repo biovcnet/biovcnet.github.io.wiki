@@ -168,7 +168,7 @@ Date posted:  7 July 2020
 Author(s):  Dr. Sarah Hu  
 Instructor(s):  Dr. Sarah Hu  
 
-[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-8b) | [Video presentation](https://youtu.be/lSgwJBPW88k)
+[Content](https://github.com/biovcnet/topic-R/tree/master/Lesson-8b) | [Video presentation - Part 1](https://youtu.be/lSgwJBPW88k) | [Video presentation - Part 2](https://youtu.be/1cMqmKGBP1U)
 
 ---
 
