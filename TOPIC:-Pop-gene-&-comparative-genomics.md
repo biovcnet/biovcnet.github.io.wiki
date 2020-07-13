@@ -6,6 +6,7 @@
 
 * **[Lesson 1](#lesson-1-----comparative-genomics-using-dnds)**: Comparative Genomics using dN/dS
 * **[Lesson 2](#lesson-2-----An-Extremely-Brief-Introduction-to-the-McDonald-Kreitman-Test-for-Selection)**: An Extremely Brief Introduction to the McDonald-Kreitman Test for Selection
+* **[Lesson 3](#lesson-3----phylogenetically-structured-data)**: Phylogenetically-structured Data
 
 # Lessons
 ## Lesson 1 --  Comparative Genomics using dN/dS
@@ -50,9 +51,20 @@ Instructor(s):  Dr. Jake L. Weissman  and Arkadiy Garber
 
 [Slides](https://github.com/biovcnet/topic-pop-gen-and-comparative-genomics/blob/master/Lesson-2/TeX/lesson-mkt.pdf) | [Tutorial](https://biovcnet.github.io/_pages/lesson-mktest) | [Video presentation](https://www.youtube.com/watch?v=73hhXirGP3k)
 
+---
 
+## Lesson 3 -- Phylogenetically Structured Data
+### Introduction and demonstraion
+Date posted:  13 July 2020  
+Author(s):  Dr. Jake L. Weissman  
+Instructor(s):  Dr. Jake L. Weissman
 
+* Between-species comparative studies
+* Dealing with phylogenetic structure (detecting phylogenetic signal in traits, correcting for it with PGLS)
 
+[Slides](https://github.com/biovcnet/topic-pop-gen-and-comparative-genomics/blob/master/Lesson-3/lesson-phylogenetically-structured-data_slides.pdf) | [Tutorial](https://biovcnet.github.io/_pages/lesson-phylogenetically-structured-data) | [Video presentation](https://youtu.be/Y2tHcELmhUM)
+
+---
 
 # Extended resources and publications
 
