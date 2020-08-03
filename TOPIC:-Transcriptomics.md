@@ -89,7 +89,7 @@ Primary tools/programs used:
 
 ### Interactive material
 Date posted: 2 Auguest 2020  
-Author(s): Arkadiy Garber and Dr. Alexis Marshall  
+Author(s): Arkadiy Garber Dr. Alexis Marshall, Dr. Ella Sieradzki  
 Instructor(s): Dr. Alexis Marshall  
 
 * Read QC and assessment prior to assembly
