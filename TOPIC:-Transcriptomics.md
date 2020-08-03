@@ -8,6 +8,7 @@
 * **[Lesson 1](#lesson-1----introduction-to-transcriptomics)**: Introduction to Transcriptomics
 * **[Lesson 2](#lesson-2----rrna-depletion-wet-lab-and-in-silico)**: rRNA depletion methods
 * **[Lesson 3](#lesson-3----read-counting-with-htseq-count)**: Read Counting with htseq-count
+* **[Lesson 4](#Lesson-4----RNA-assembly-with-Trinity)**: RNA assembly with Trinity
 
 # Lessons
 ## Lesson 1 -- Introduction to Transcriptomics
@@ -81,6 +82,25 @@ Instructor(s): Arkadiy Garber
 Primary tools/programs used:
 * [htseq-count](https://htseq.readthedocs.io/en/release_0.11.1/count.html)
     * [Citation](https://academic.oup.com/bioinformatics/article/31/2/166/2366196)
+
+---
+
+## Lesson 4 -- RNA assembly with Trinity
+
+### Interactive material
+Date posted: 2 Auguest 2020  
+Author(s): Arkadiy Garber and Dr. Alexis Marshall  
+Instructor(s): Dr. Alexis Marshall  
+
+* Read QC and assessment prior to assembly
+* rRNA depletion
+* Trinity
+
+[Content](https://github.com/biovcnet/bvcn-binder-trinity/blob/master/README.md) | [Video presentation](https://youtu.be/midCCiARfBA) | [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/v2/gh/biovcnet/bvcn-binder-trinity/master?urlpath=lab)
+
+Primary tools/programs used:
+* [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
+    * [Citation](http://www.nature.com/nbt/journal/vaop/ncurrent/abs/nbt.1883.html)
 
 ---
 
