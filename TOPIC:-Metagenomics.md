@@ -200,18 +200,16 @@ Date posted:  3 August 2020
 Author(s):  Dr. Daan Speth
 Instructor(s):  Dr. Daan Speth  
 
-* Introduction to the principles of metagenome binning
-* Highlighted tools: Metabat, BinSanity, DAS Tool
-* Discussion of alternative approaches for community deconvolution  
+* Exploring how to determine the quality of binning outputs  
 
-[Content](https://github.com/biovcnet/topic-metagenomics/tree/master/Lesson-7) | [Video presentation](https://youtu.be/g4T1xwO9yvI)
+[Content](https://github.com/biovcnet/topic-metagenomics/tree/master/Lesson-7) | [Video presentation](https://youtu.be/DhHQW8Yzm6c)
 
 ### Demonstration -- CheckM Evaluation
 Date posted:  3 August 2020  
 Author(s):  Dr. Daan Speth  
 Instructor(s):  Dr. Daan Speth  
 
-[Content](https://github.com/biovcnet/bvcn-binder-checkm) | [Video presentation](https://youtu.be/DO7X9bWi684) | [![Binder](https://gesis.mybinder.org/v2/gh/biovcnet/bvcn-binder-trinity/master?urlpath=lab)
+[Content](https://github.com/biovcnet/bvcn-binder-checkm) | [Video presentation](https://youtu.be/dmCxfuiPwZs) | [![Binder](https://gesis.mybinder.org/v2/gh/biovcnet/bvcn-binder-trinity/master?urlpath=lab)
 
 Primary tools/programs used:
 * [CheckM](https://github.com/Ecogenomics/CheckM)
