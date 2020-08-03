@@ -10,6 +10,7 @@
 * **[Lesson 4](#lesson-4----read-mapping-and-read-taxonomic-classification)**: Read mapping and read taxonomic classification
 * **[Lesson 5](#lesson-5----genome-and-metagenome-assembly)**: Genome and Metagenome Assembly
 * **[Lesson 6](#lesson-6----binning-metagenome-assembled-genomes)**: Binning Metagenome-assembled Genomes
+* **[Lesson 7](#lesson-7----bin-evaluation)**: Bin Evaluation
 
 # Lessons
 ## Lesson 1 --  What is metagenomics?
@@ -189,6 +190,32 @@ Primary tools/programs used:
     * [Citation](https://peerj.com/articles/3035/)
 * [DAS Tool](https://github.com/cmks/DAS_Tool)
     * [Citation](https://www.nature.com/articles/s41564-018-0171-1)
+
+---
+
+## Lesson 7 -- Bin Evaluation
+
+### Introductory material
+Date posted:  3 August 2020  
+Author(s):  Dr. Daan Speth
+Instructor(s):  Dr. Daan Speth  
+
+* Introduction to the principles of metagenome binning
+* Highlighted tools: Metabat, BinSanity, DAS Tool
+* Discussion of alternative approaches for community deconvolution  
+
+[Content](https://github.com/biovcnet/topic-metagenomics/tree/master/Lesson-7) | [Video presentation](https://youtu.be/g4T1xwO9yvI)
+
+### Demonstration -- CheckM Evaluation
+Date posted:  3 August 2020  
+Author(s):  Dr. Daan Speth  
+Instructor(s):  Dr. Daan Speth  
+
+[Content](https://github.com/biovcnet/bvcn-binder-checkm) | [Video presentation](https://youtu.be/DO7X9bWi684) | [![Binder](https://gesis.mybinder.org/v2/gh/biovcnet/bvcn-binder-trinity/master?urlpath=lab)
+
+Primary tools/programs used:
+* [CheckM](https://github.com/Ecogenomics/CheckM)
+    * [Citation](http://genome.cshlp.org/content/25/7/1043.short)
 
 ---
 
