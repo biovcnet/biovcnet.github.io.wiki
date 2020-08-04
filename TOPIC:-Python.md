@@ -17,6 +17,8 @@ Otherwise, see:
 * **[Lesson 6](#Lesson-6----Live-Coding-Demo-3)**: Live Coding Demo 3
 * **[Lesson 7](#lesson-7----introduction-to-pandas-dataframes)**: Introduction to Pandas dataframes
 * **[Lesson 8](#lesson-8----pandas-dataframes-ii)**: Pandas dataframes II
+* **[Lesson 9](#lesson-9----ordinations-part-i)**: Ordinations Part I - Jaccard and Bray-Curtis beta-diversity
+
 ---
 
 ## Lesson 1 -- Introduction to Python 
@@ -144,6 +146,21 @@ Instructor(s):  Ashley Cohen
 * Examine the abundances of OTUs in relationship to relevant categorical metadata
 
 [Content](https://github.com/biovcnet/python/tree/master/Lesson8Pandas2) | [Video Presentation](https://youtu.be/mQtO5wRUObs) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-Lesson8-bindercontent/master)
+
+---
+
+## Lesson 9 -- Ordinations Part I
+
+### Interactive material 
+Date posted:  3 August 2020  
+Author(s):  Ashley Cohen   
+Instructor(s):  Ashley Cohen   
+
+* Distance metrics - Jaccard & Bray-Curtis
+* Ordination analysis
+* Principle Coordinates Analysis
+
+[Content](https://github.com/biovcnet/python/tree/master/Lesson9OrdinationsForAmplicons_I) | [Video Presentation](https://youtu.be/mQtO5wRUObs) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-Lesson9-bindercontent/master)
 
 ---
 
