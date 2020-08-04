@@ -160,7 +160,7 @@ Instructor(s):  Ashley Cohen
 * Ordination analysis
 * Principle Coordinates Analysis
 
-[Content](https://github.com/biovcnet/python/tree/master/Lesson9OrdinationsForAmplicons_I) | [Video Presentation](https://youtu.be/mQtO5wRUObs) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-Lesson9-bindercontent/master)
+[Content](https://github.com/biovcnet/python/tree/master/Lesson9OrdinationsForAmplicons_I) | [Video Presentation](https://youtu.be/IptEPJpOTYo) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/topic-python-Lesson9-bindercontent/master)
 
 ---
 
