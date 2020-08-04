@@ -9,6 +9,7 @@
 * **[Lesson 4](#Lesson-4----HMM-based-annotation---FeGenie-Introduction)**: HMM-based annotation - FeGenie Introduction
 * **[Lesson 5](#Lesson-5----Targeted-HMM-based-annotation)**: Targeted HMM-based annotation
 * **[Lesson 6](#Lesson-6----Kyoto-Encyclopedia-of-Genes-and-Genomes---KEGG)**: Kyoto Encyclopedia of Genes and Genomes - KEGG
+* **[Lesson 7](#Lesson-7----Predicting-Secondary-Metabolites-with-AntiSMASH)**: Predicting Secondary Metabolites with AntiSMASH
 
 # Lessons
 ## Lesson 1 -- How to predict open reading frames on DNA
@@ -160,12 +161,41 @@ Instructor(s): Arkadiy Garber and Dr. Ben Tully
 Date posted: 23 May 2020   
 Author(s): Arkadiy Garber and Dr. Ben Tully   
 Instructor(s): Dr. Ben Tully   
-* Demonstration of MagicCave for using existing HMM profiles
+* Demonstration of KEGG-Decoder
 
 [Content](https://github.com/biovcnet/topic-functional-annotation/tree/master/Lesson-6) | [Video presentation](https://youtu.be/fdqVTmvT3j4) | [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/biovcnet/bvcn-binder-kegg-koala/master?urlpath=lab)  
 
 Primary tools/programs used:
  * [KEGG-Decoder](https://github.com/bjtully/BioData/tree/master/KEGGDecoder)
+
+---
+
+## Lesson 7 -- Predicting Secondary Metabolites with AntiSMASH 
+### Introductory material
+Date posted: 4 August 2020   
+Author(s): Arkadiy Garber   
+Instructor(s): Arkadiy Garber   
+* Introduction to Secondary Metabolites
+* Antimicrobials
+* Siderophores
+* Introduction to AntiSMASH
+* Overview of AntiSMASH web interface
+
+[Content](https://github.com/biovcnet/topic-functional-annotation/blob/master/Lesson-7/Lesson-7-AntiSMASH.pdf) | [Video presentation](https://youtu.be/1v4UzjE7K2g)
+
+### Interactive material
+### Tutorial: AntiSMASH
+Date posted: 4 August 2020   
+Author(s): Arkadiy Garber   
+Instructor(s): Arkadiy Garber   
+* Demonstration of how to use standalone command-line AntiSMASH
+
+[Content](https://github.com/biovcnet/topic-functional-annotation/blob/master/Lesson-7/README.md) | [Video presentation](https://youtu.be/fdqVTmvT3j4) | [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/biovcnet/bvcn-binder-antismash/master?urlpath=lab)  
+
+Primary tools/programs used:
+ * [AntiSMASH](https://antismash.secondarymetabolites.org/#!/about)
+   * [Citation](https://doi.org/10.1093/nar/gkz310)
+ * [Mike Lee's bioin_tools](https://github.com/AstrobioMike/bioinf_tools)
 
 ---
 
