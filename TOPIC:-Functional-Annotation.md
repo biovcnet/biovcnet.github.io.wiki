@@ -10,6 +10,7 @@
 * **[Lesson 5](#Lesson-5----Targeted-HMM-based-annotation)**: Targeted HMM-based annotation
 * **[Lesson 6](#Lesson-6----Kyoto-Encyclopedia-of-Genes-and-Genomes---KEGG)**: Kyoto Encyclopedia of Genes and Genomes - KEGG
 * **[Lesson 7](#Lesson-7----Predicting-Secondary-Metabolites-with-AntiSMASH)**: Predicting Secondary Metabolites with AntiSMASH
+* **[Lesson 8](#-Lesson-8----Pseudogene-prediction-using-Pseudo-Finder)*: Pseudogene prediction using Pseudo-Finder
 
 # Lessons
 ## Lesson 1 -- How to predict open reading frames on DNA
@@ -170,6 +171,32 @@ Primary tools/programs used:
 
 ---
 
+## Lesson 8 -- Pseudogene prediction using Pseudo-Finder 
+### Introductory material
+Date posted: 22 October 2020   
+Author(s): Arkadiy Garber   
+Instructor(s): Arkadiy Garber   
+* What are pseudogenes?
+* How do you detect pseudogenes?
+* Introduction to Pseudo-Finder
+* Example for determining pseudogene prevalence
+
+[Content]() | [Video presentation]()
+
+### Interactive material
+### Tutorial: Pseudo-Finder
+Date posted: 22 October 2020   
+Author(s): Arkadiy Garber   
+Instructor(s): Arkadiy Garber   
+* Demonstration of how to use Pseudo-Finder
+
+[Content]() | [Video presentation]() | [![Binder](https://mybinder.org/badge_logo.svg)]()  
+
+Primary tools/programs used:
+ * [Pseudo-Finder](https://github.com/filip-husnik/pseudofinder)
+ 
+---
+
 ## Lesson 7 -- Predicting Secondary Metabolites with AntiSMASH 
 ### Introductory material
 Date posted: 4 August 2020   
@@ -198,6 +225,8 @@ Primary tools/programs used:
  * [Mike Lee's bioin_tools](https://github.com/AstrobioMike/bioinf_tools)
 
 ---
+
+
 
  # Extended Resources and Publications
 
