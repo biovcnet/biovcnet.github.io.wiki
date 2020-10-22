@@ -219,7 +219,7 @@ Author(s): Arkadiy Garber
 Instructor(s): Arkadiy Garber   
 * Demonstration of how to use Pseudo-Finder
 
-[Content]() | [Video presentation](https://youtu.be/OWtdr6EqOYU) | [![Binder](https://mybinder.org/badge_logo.svg)]()  
+[Content](https://github.com/biovcnet/bvcn-binder-pseudofinder/blob/master/README.md) | [Video presentation](https://youtu.be/OWtdr6EqOYU) | [![Binder](https://mybinder.org/badge_logo.svg)](https://gesis.mybinder.org/binder/v2/gh/biovcnet/bvcn-binder-pseudofinder/master?urlpath=lab)  
 
 Primary tools/programs used:
  * [Pseudo-Finder](https://github.com/filip-husnik/pseudofinder)
