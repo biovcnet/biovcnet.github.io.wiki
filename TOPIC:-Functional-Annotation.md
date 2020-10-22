@@ -171,32 +171,6 @@ Primary tools/programs used:
 
 ---
 
-## Lesson 8 -- Pseudogene prediction using Pseudo-Finder 
-### Introductory material
-Date posted: 22 October 2020   
-Author(s): Arkadiy Garber   
-Instructor(s): Arkadiy Garber   
-* What are pseudogenes?
-* How do you detect pseudogenes?
-* Introduction to Pseudo-Finder
-* Example for determining pseudogene prevalence
-
-[Content]() | [Video presentation]()
-
-### Interactive material
-### Tutorial: Pseudo-Finder
-Date posted: 22 October 2020   
-Author(s): Arkadiy Garber   
-Instructor(s): Arkadiy Garber   
-* Demonstration of how to use Pseudo-Finder
-
-[Content]() | [Video presentation]() | [![Binder](https://mybinder.org/badge_logo.svg)]()  
-
-Primary tools/programs used:
- * [Pseudo-Finder](https://github.com/filip-husnik/pseudofinder)
- 
----
-
 ## Lesson 7 -- Predicting Secondary Metabolites with AntiSMASH 
 ### Introductory material
 Date posted: 4 August 2020   
@@ -226,6 +200,31 @@ Primary tools/programs used:
 
 ---
 
+## Lesson 8 -- Pseudogene prediction using Pseudo-Finder 
+### Introductory material
+Date posted: 22 October 2020   
+Author(s): Arkadiy Garber   
+Instructor(s): Arkadiy Garber   
+* What are pseudogenes?
+* How do you detect pseudogenes?
+* Introduction to Pseudo-Finder
+* Example for determining pseudogene prevalence
+
+[Content]() | [Video presentation](https://youtu.be/h8sko_KEnD4)
+
+### Interactive material
+### Tutorial: Pseudo-Finder
+Date posted: 22 October 2020   
+Author(s): Arkadiy Garber   
+Instructor(s): Arkadiy Garber   
+* Demonstration of how to use Pseudo-Finder
+
+[Content]() | [Video presentation](https://youtu.be/OWtdr6EqOYU) | [![Binder](https://mybinder.org/badge_logo.svg)]()  
+
+Primary tools/programs used:
+ * [Pseudo-Finder](https://github.com/filip-husnik/pseudofinder)
+ 
+---
 
 
  # Extended Resources and Publications
