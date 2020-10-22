@@ -10,7 +10,7 @@
 * **[Lesson 5](#Lesson-5----Targeted-HMM-based-annotation)**: Targeted HMM-based annotation
 * **[Lesson 6](#Lesson-6----Kyoto-Encyclopedia-of-Genes-and-Genomes---KEGG)**: Kyoto Encyclopedia of Genes and Genomes - KEGG
 * **[Lesson 7](#Lesson-7----Predicting-Secondary-Metabolites-with-AntiSMASH)**: Predicting Secondary Metabolites with AntiSMASH
-* **[Lesson 8](#-Lesson-8----Pseudogene-prediction-using-Pseudo-Finder)*: Pseudogene prediction using Pseudo-Finder
+* **[Lesson 8](#Lesson-8----Pseudogene-prediction-using-Pseudo-Finder)**: Pseudogene prediction using Pseudo-Finder
 
 # Lessons
 ## Lesson 1 -- How to predict open reading frames on DNA
