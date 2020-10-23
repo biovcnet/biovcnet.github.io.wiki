@@ -209,7 +209,7 @@ Date posted:  3 August 2020
 Author(s):  Dr. Daan Speth  
 Instructor(s):  Dr. Daan Speth  
 
-[Content](https://github.com/biovcnet/bvcn-binder-checkm) | [Video presentation](https://youtu.be/dmCxfuiPwZs) | [![Binder](https://gesis.mybinder.org/v2/gh/biovcnet/bvcn-binder-trinity/master?urlpath=lab)
+[Content](https://github.com/biovcnet/bvcn-binder-checkm) | [Video presentation](https://youtu.be/dmCxfuiPwZs) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/bvcn-binder-checkm/master?urlpath=lab)
 
 Primary tools/programs used:
 * [CheckM](https://github.com/Ecogenomics/CheckM)
