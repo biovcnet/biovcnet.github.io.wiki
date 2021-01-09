@@ -51,7 +51,7 @@ Date posted: 27 April 2020
 Author(s): Arkadiy Garber  
 Instructor(s): Arkadiy Garber  
 
-[Video presentation](https://www.youtube.com/watch?v=AKWYVTga0Ug&list=PL4K-daRUS2A9kPIMSuEIOODwt5YK3OMuv&index=14) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/biovcnet/metagenomics-binder-assembly/master?urlpath=lab)
+[Video presentation](https://youtu.be/GreyzZ5J0xo) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Arkadiy-Garber/bcvn-binder-sortmerna/master?urlpath=lab)
 
 ---
 
