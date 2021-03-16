@@ -1,10 +1,10 @@
 
 # Welcome to the BVCN wiki!
-This is the wiki for the [**B**ioinformatics **V**irtual **C**oordination **N**etwork (BVCN)](https://biovcnet.github.io/). Many research laboratories are currently shutting down due to concerns about the COVID-19 pandemic. This leaves academics at all levels in a difficult position - where research in the lab may not resume for many months. We are a group of bioinformaticians and computational biologists committed to helping wet-lab biologists pick up some computational skills/begin computational projects during this global crisis.
+This is the wiki for the [**B**ioinformatics **V**irtual **C**oordination **N**etwork (BVCN)](https://biovcnet.github.io/). The group was started in March 2020 in response to the COVID-19 pandemic. As research laboratories were shutting, we, a group of bioinformaticians and computational biologists, sought to formalize training to helping wet-lab biologists pick up some computational skills/begin computational projects during the global crisis.
 
 Please see [here](https://biovcnet.github.io/_pages/get-involved/) if you'd like to be involved by either helping or participating or both!
 
-Also, please take note of our in-progress [BVCN Zotero collection](https://www.zotero.org/groups/2485079/bvcn) curated by Haley Sapers. This reference collection contains resources that have been presented or been part of BVCN lessons.
+Also, please take note of our [BVCN Zotero collection](https://www.zotero.org/groups/2485079/bvcn) curated by Haley Sapers. This reference collection contains resources that have been presented or been part of BVCN lessons.
 
 ---
 
