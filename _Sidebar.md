@@ -11,7 +11,7 @@
   * [**Population genetics and comparative genomics**](TOPIC%3A-Pop-gene-&-comparative-genomics)
   * [**Reproducibility Challenge**](https://alexanderlabwhoi.github.io/BVCNReproducibility/intro.html)
 * [**BVCN Conference 2021**](https://github.com/biovcnet/biovcnet.github.io/wiki/BVCN-Conference-Tutorials-and-Examples)
-  * [Steinegger Presentation]()
+  * [**Steinegger Tutorial**]()
 * [**Infrastructure Used**](infrastructure-used)
   * [**Jupyter**](Infrastructure%3A-Jupyter)
   * [**MyBinder**](Infrastructure%3A-MyBinder)
