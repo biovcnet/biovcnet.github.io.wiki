@@ -13,7 +13,7 @@
 * [**BVCN Conference 2021**](https://github.com/biovcnet/biovcnet.github.io/wiki/BVCN-Conference-Tutorials-and-Examples)
   * [**MMseqs2**](https://github.com/biovcnet/biovcnet.github.io/wiki/BVCN-Conference-Tutorials-and-Examples#deep-dive-into-metagenomics-using-mmseqs2)
   * [**Galaxy for microbiome**](https://github.com/biovcnet/biovcnet.github.io/wiki/BVCN-Conference-Tutorials-and-Examples#galaxy-for-microbiome---metatranscriptomics-analysis-using-microbiome-rna-seq-data)
-  * [**Tweedieverse**](https://github.com/biovcnet/biovcnet.github.io/wiki/BVCN-Conference-Tutorials-and-Examples#using-tweedieverse-for-differential-abundance-analysis-of-microbiome-data)
+  * [**Tweedieverse**](https://github.com/biovcnet/biovcnet.github.io/wiki/BVCN-Conference-Tutorials-and-Examples#tweedieverse---a-single-home-for-microbiome-multi-omics-differential-analysis)
 * [**Infrastructure Used**](infrastructure-used)
   * [**Jupyter**](Infrastructure%3A-Jupyter)
   * [**MyBinder**](Infrastructure%3A-MyBinder)
