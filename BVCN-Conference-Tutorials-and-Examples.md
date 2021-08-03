@@ -26,14 +26,20 @@ The tutorial can be found online:
 
 The tutorial can be run on the European Galaxy server ([usegalaxy.eu](https://usegalaxy.eu/)).
 
-# Using Tweedieverse for differential abundance analysis of microbiome data
+# Tweedieverse - A single home for microbiome multi-omics differential analysis
 
-During his presentation - "Tweedieverse - A Single Home for Microbiome Multi-omics Differential Analysis" (see [YouTube video](https://youtu.be/YV_KRtMfqr0)) - at the BVCN conference in 2021, Dr. Mallick discussed using the R package Tweedieverse for exploring microbiome data and has created a Binder tutorial to test out the package!
+During his talk at the 2021 BVCN Conference - "Tweedieverse - A single home for microbiome multi-omics differential analysis" (see [YouTube video](https://www.youtube.com/watch?v=YV_KRtMfqr0)) - Dr. Mallick mentioned three complementary tools related to differential abundance analysis and synthetic benchmarking.
 
-The tutorials are available [here](https://github.com/himelmallick/TweedieLabs/) and can be launched using the button below. Once loaded, double-click the corresponding .Rmd files in the R/ directory and click the Knit button to get started.
+The corresponding tutorials can be found online:
+
+- [SparseDOSSA](https://www.bioconductor.org/packages/release/bioc/vignettes/sparseDOSSA/inst/doc/sparsedossa-vignette.html)
+- [MaAsLin2](https://github.com/biobakery/biobakery/wiki/maaslin2)
+- [Tweedieverse](http://htmlpreview.github.io/?https://github.com/himelmallick/TweedieLabs/blob/main/R/Tweedieverse_microbiome.html)
+
+Among these, the Tweedieverse tutorial is Binder-compatible and can be launched using the button below. 
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/himelmallick/TweedieLabs/main?urlpath=rstudio)
 
-- [Tweediverse as a standalone program](https://github.com/himelmallick/Tweedieverse)
-- [sparseDOSSA as a standalone program](https://github.com/biobakery/sparseDOSSA)
-- [MaAsLin 2 as a standalone program](https://github.com/biobakery/biobakery/wiki/maaslin2) 
+**Note**: Launching Binder can take a few minutes. Once loaded, double-click the `Tweedieverse_microbiome.Rmd` file in the `R/` directory and click the `Knit` button to get started.
+
+The companion slides can be downloaded from [here](https://www.dropbox.com/s/ab1a9u9lhyzo5g4/BVCN_2021_Mallick.pdf?dl=0).
